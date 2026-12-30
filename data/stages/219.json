@@ -1,0 +1,1298 @@
+{
+  "stage": 219,
+  "title": "对峙关中",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=9",
+  "locators": {
+    "g219_cao_guding_slot": {
+      "region": [
+        0.125,
+        0.5,
+        0.19947916666666668,
+        0.6592592592592592
+      ],
+      "template": "ui/227888c2feb31f33a92b26b9c9e1eb41f2c43998104347813c0244228e7f83a0.webp",
+      "max_distance": 0.073
+    },
+    "g219_cao_guding_table": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.5395833333333333,
+        0.5851851851851851
+      ],
+      "template": "ui/1d3b63d5cd0cb82592e6d78224c262f68bfe0dec89b5fe96d996e062cd0350e1.webp",
+      "max_distance": 0.084
+    },
+    "g219_cao_selected_guding": {
+      "region": [
+        0.0359375,
+        0.49722222222222223,
+        0.184375,
+        0.5546296296296296
+      ],
+      "template": "ui/da15a905234d105abed0caf3b875e1ddd039d55b5a13a2df121db0618115e297.webp",
+      "max_distance": 0.084
+    },
+    "g219_cao_selected_wine": {
+      "region": [
+        0.0671875,
+        0.5,
+        0.1609375,
+        0.5388888888888889
+      ],
+      "template": "ui/5355e2702285354db9bff949bdb5dfcf9b671969ccafff1dbe9018501438ab8b.webp",
+      "max_distance": 0.083
+    },
+    "g219_cao_selected_wine_step2_0231": {
+      "region": [
+        0.04010416666666667,
+        0.49166666666666664,
+        0.184375,
+        0.5527777777777778
+      ],
+      "template": "ui/9760ec0fb7a68e7e02e95662fe56c6d21e3270406b75ee6aeaa0466d05c50a38.webp",
+      "max_distance": 0.084
+    },
+    "g219_cao_snatch_available": {
+      "region": [
+        0.059895833333333336,
+        0.26851851851851855,
+        0.159375,
+        0.46574074074074073
+      ],
+      "template": "ui/e4412d59a97658e4f52729244ea08e3a44ad3d7b2843a0083ea0f8d80c646ac5.webp",
+      "max_distance": 0.116,
+      "alternates": [
+        {
+          "template": "ui/g219_cao_snatch_new.png",
+          "max_distance": 0.2
+        }
+      ]
+    },
+    "g219_cao_snatch_selected": {
+      "region": [
+        0.0671875,
+        0.5,
+        0.1609375,
+        0.5388888888888889
+      ],
+      "template": "ui/a60b285e21f6dc54db4df20ebb2f1650d23ae14ba2b56e27ea837b0134d611f2.webp",
+      "max_distance": 0.083
+    },
+    "g219_cao_wine_table": {
+      "region": [
+        0.46041666666666664,
+        0.40925925925925927,
+        0.5395833333333333,
+        0.5601851851851852
+      ],
+      "template": "ui/3acc6cf2a4038604e632c9b839dba231c05a508934f05c2e84d02e8b711072fa.webp",
+      "max_distance": 0.092
+    },
+    "g219_caocao_barbarian": {
+      "region": [
+        0.46458333333333335,
+        0.38796296296296295,
+        0.5338541666666666,
+        0.5388888888888889
+      ],
+      "template": "ui/1d3e3676aff0b8a78480a296173f5efe8120085503cc3083ed9d43f197f82c56.webp",
+      "max_distance": 0.101
+    },
+    "g219_d2_jink_auto": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/5bad90865e789f351ad744d3bdc8ccd9fd60300b9ca91fb853788455aa902f6b.webp",
+      "max_distance": 0.07
+    },
+    "g219_guding_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7555555555555555,
+        0.24895833333333334,
+        0.8361111111111111
+      ],
+      "template": "ui/dbbd32c87c1c35b7505c066618d90267f0aece3b444def29d9bf495e50dfb88b.webp",
+      "max_distance": 0.07
+    },
+    "g219_guding_ready_after_wine": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/e9238075a8b73cea719ccc434d41625df1932fe04f8e8ae4ba6b91603a5f6293.webp",
+      "max_distance": 0.07
+    },
+    "g219_guding_received": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/cb5397d4a54d36df302a0aec0bce87abb059d94522bc275d327eb16c9827eb71.webp",
+      "max_distance": 0.07
+    },
+    "g219_han_available_duel": {
+      "region": [
+        0.4473958333333333,
+        0.08333333333333333,
+        0.55,
+        0.2916666666666667
+      ],
+      "template": "ui/80194f7f9b1defab42916d1e5b7de0370bfdd2cb06da5964d10c9a1a3586c81b.webp",
+      "max_distance": 0.116
+    },
+    "g219_han_available_huomo_fire": {
+      "region": [
+        0.4473958333333333,
+        0.08333333333333333,
+        0.55,
+        0.2916666666666667
+      ],
+      "template": "ui/3a7d772d5e85fce676263a229259922e8d6ef1d9464a2f5b396d2d67c462f2ee.webp",
+      "max_distance": 0.116
+    },
+    "g219_han_chain_available": {
+      "region": [
+        0.4473958333333333,
+        0.08333333333333333,
+        0.55,
+        0.2916666666666667
+      ],
+      "template": "ui/100f4de312f9a9eccec0bf68fc62426ca7354acdbd6a85d14fa60ffb56df3ae2.webp",
+      "max_distance": 0.116
+    },
+    "g219_han_chain_equipped": {
+      "region": [
+        0.4354166666666667,
+        0.125,
+        0.5645833333333333,
+        0.17685185185185184
+      ],
+      "template": "ui/787f3b00367f41cd3d98f9d228e62551cc7908e322710ef9d5c04a9f6153605a.webp",
+      "max_distance": 0.062
+    },
+    "g219_han_chain_final_selected": {
+      "region": [
+        0.4588541666666667,
+        0.30462962962962964,
+        0.5364583333333334,
+        0.34629629629629627
+      ],
+      "template": "ui/0d24c5d9bf138650799fad8666028b7ad195eecd7adbbd0e20da1983fb007da7.webp",
+      "max_distance": 0.083
+    },
+    "g219_han_chain_first_selected": {
+      "region": [
+        0.4588541666666667,
+        0.30462962962962964,
+        0.5364583333333334,
+        0.34629629629629627
+      ],
+      "template": "ui/c532bd287a20360a2ea97d1254af201c2c3f7486295bec1863770e7cafb0eaf4.webp",
+      "max_distance": 0.083
+    },
+    "g219_han_duel_selected": {
+      "region": [
+        0.4588541666666667,
+        0.30462962962962964,
+        0.5364583333333334,
+        0.34629629629629627
+      ],
+      "template": "ui/fca62e170cbd30dc19937ac2d7ffc5b8fe6b2f56e6e58224019dff0a1e784208.webp",
+      "max_distance": 0.083
+    },
+    "g219_han_dying": {
+      "region": [
+        0.359375,
+        0.7083333333333334,
+        0.64375,
+        0.7296296296296296
+      ],
+      "template": "ui/41674dc590b7db0782109d29344a70aba063ef06741a6a1c9f8a6d2f93ff98c1.webp",
+      "max_distance": 0.076
+    },
+    "g219_han_fire_selected": {
+      "region": [
+        0.4588541666666667,
+        0.30462962962962964,
+        0.5364583333333334,
+        0.34629629629629627
+      ],
+      "template": "ui/4b2d55d6a8e061373cb80095c4c07b125ed4d3cc5211b18665745ffb3106b525.webp",
+      "max_distance": 0.083
+    },
+    "g219_hujia_reply_for_cao": {
+      "region": [
+        0.41041666666666665,
+        0.7083333333333334,
+        0.5880208333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/ad854a492843c76ddc3419d247a0871d6e7a607966230aeb2bfd431eb92f1ddd.webp",
+      "max_distance": 0.071
+    },
+    "g219_hujia_slash_d7": {
+      "region": [
+        0.46041666666666664,
+        0.40370370370370373,
+        0.5395833333333333,
+        0.5231481481481481
+      ],
+      "template": "ui/10ea1ec0449e88efdbb3ba12c412337c7a58a967e540c4882dbb671d8243bdba.webp",
+      "max_distance": 0.096
+    },
+    "g219_huomo_chooser_title": {
+      "region": [
+        0.453125,
+        0.21574074074074073,
+        0.5572916666666666,
+        0.26851851851851855
+      ],
+      "template": "ui/f8c278266218eedd121176e14e5605f2101a4c6af5d7da11dbe18ef1bdd31d6a.webp",
+      "max_distance": 0.088
+    },
+    "g219_huomo_fire_option": {
+      "region": [
+        0.39739583333333334,
+        0.42685185185185187,
+        0.49270833333333336,
+        0.4925925925925926
+      ],
+      "template": "ui/741d7d22e61eabb50daa6d1e9b06cb290461b0057c2793cdb6dab5d37a878b29.webp",
+      "max_distance": 0.067
+    },
+    "g219_huomo_fire_target_text": {
+      "region": [
+        0.3625,
+        0.7083333333333334,
+        0.665625,
+        0.7296296296296296
+      ],
+      "template": "ui/d3e91468cf3725f9a6d0bb3aaf7bd815ac916e8c0d4b016f3e3fec7b3c431fe8.webp",
+      "max_distance": 0.086
+    },
+    "g219_huomo_for_fire": {
+      "region": [
+        0.7625,
+        0.8388888888888889,
+        0.8385416666666666,
+        0.8981481481481481
+      ],
+      "template": "ui/28dcc65ed69c189d788f841e012f1509073327270a57dad024e71b2168f86be9.webp",
+      "max_distance": 0.095
+    },
+    "g219_huomo_for_wine": {
+      "region": [
+        0.7625,
+        0.8388888888888889,
+        0.8385416666666666,
+        0.8981481481481481
+      ],
+      "template": "ui/e28d722fdb20d940594817f8bd69baff49c3434325a2538be355cb9caaa10698.webp",
+      "max_distance": 0.09
+    },
+    "g219_huomo_pick_black_card": {
+      "region": [
+        0.18333333333333332,
+        0.7083333333333334,
+        0.825,
+        0.7296296296296296
+      ],
+      "template": "ui/f094b6811130c9c23fc4734b838f23496fdae58965d325fee5c8cecb2962de02.webp",
+      "max_distance": 0.083
+    },
+    "g219_huomo_virtual_fire_slash": {
+      "region": [
+        0.090625,
+        0.8564814814814815,
+        0.1578125,
+        0.9555555555555556
+      ],
+      "template": "ui/98da78aef49aee03ca9a398d22790fc35d33e3879a34c6a1fbbc76891170928e.webp",
+      "max_distance": 0.091
+    },
+    "g219_huomo_virtual_fire_slash_selected": {
+      "region": [
+        0.090625,
+        0.8564814814814815,
+        0.1578125,
+        0.9555555555555556
+      ],
+      "template": "ui/da535a8bff7f0d4deac3a83f8af0f7f4bf5e328f185af9aeaed9d35dad33d2f7.webp",
+      "max_distance": 0.091
+    },
+    "g219_huomo_wine_option": {
+      "region": [
+        0.525,
+        0.5361111111111111,
+        0.6203125,
+        0.6037037037037037
+      ],
+      "template": "ui/fbc0989e257cfca8032287851fd9140793570e61d5a2af14c47a122b6e705714.webp",
+      "max_distance": 0.066
+    },
+    "g219_huomo_wine_play": {
+      "region": [
+        0.22916666666666666,
+        0.7083333333333334,
+        0.7635416666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/f13a68976aa33df7bc150ae5d0c3831157c3847e31dad5c2c2e9a303663cd807.webp",
+      "max_distance": 0.085
+    },
+    "g219_iron_chain_sj": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/83ffbaeac2a7ece67a68120a5306af8810d4dad30b72a7adbfedf9861d926e74.webp",
+      "max_distance": 0.07
+    },
+    "g219_iron_chain_sj_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/7aeae8c4adc30cd55120708be6c0909f00a807b6cf697db70f3ce914b9fa95c7.webp",
+      "max_distance": 0.07
+    },
+    "g219_iron_chain_target_selection": {
+      "region": [
+        0.26979166666666665,
+        0.7083333333333334,
+        0.7578125,
+        0.7296296296296296
+      ],
+      "template": "ui/508e02a1621af1f65d67f7b47fb45c63d94c80add40ca95e1afb5e784aae6448.webp",
+      "max_distance": 0.093
+    },
+    "g219_ma_chain_available": {
+      "region": [
+        0.8567708333333334,
+        0.27037037037037037,
+        0.9546875,
+        0.46574074074074073
+      ],
+      "template": "ui/7d6d32801f27f99c3d6c575f20190583ea045b78e7a73e5e41f84791532469e0.webp",
+      "max_distance": 0.116
+    },
+    "g219_ma_chain_equipped": {
+      "region": [
+        0.840625,
+        0.3074074074074074,
+        0.9692708333333333,
+        0.3648148148148148
+      ],
+      "template": "ui/dc1a570a8a5cb8a68a9febeab858be8767090681f19fd60a91e5d9c664769253.webp",
+      "max_distance": 0.067
+    },
+    "g219_ma_chain_final_selected": {
+      "region": [
+        0.8583333333333333,
+        0.49722222222222223,
+        0.95625,
+        0.5388888888888889
+      ],
+      "template": "ui/51db06599719db70e80f4bf7fe998c9ef46084f959c542fd99845ff3c4144cf3.webp",
+      "max_distance": 0.083
+    },
+    "g219_ma_defeated": {
+      "region": [
+        0.8520833333333333,
+        0.22685185185185186,
+        0.959375,
+        0.5027777777777778
+      ],
+      "template": "ui/6db121d4833ea40042e197736b9846af85ea063eadc8d7c7509ffd03ee6e0b58.webp",
+      "max_distance": 0.102
+    },
+    "g219_ma_dying": {
+      "region": [
+        0.3416666666666667,
+        0.7083333333333334,
+        0.6682291666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/d6d6b2270bad2e1706c30ec79ec4ef4cfa38b958692f84c1b6ebeda5b1c1c3a7.webp",
+      "max_distance": 0.077
+    },
+    "g219_ma_dying_portrait": {
+      "region": [
+        0.8567708333333334,
+        0.27037037037037037,
+        0.9546875,
+        0.46574074074074073
+      ],
+      "template": "ui/57d82c3665e5074b187492216bfa81126d63fd48b006bf2f07ab151137bca544.webp",
+      "max_distance": 0.116
+    },
+    "g219_original_swords_label": {
+      "region": [
+        0.884375,
+        0.8907407407407407,
+        0.9734375,
+        0.9398148148148148
+      ],
+      "template": "ui/cddc38c7d02f626f020287224486db0f5c61908e7efccdb6287b233925000b53.webp",
+      "max_distance": 0.071
+    },
+    "g219_reward_duel_diamond_a": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/6707f1ff06028476074512b2fa32a456abe43af799a895303e39aeb361d0b5b4.webp",
+      "max_distance": 0.07
+    },
+    "g219_reward_duel_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7527777777777778,
+        0.346875,
+        0.8333333333333334
+      ],
+      "template": "ui/0f304c9cfb1e7450b9be406c9d47cd71f4f235ef2a6896af991bf7249715f6c4.webp",
+      "max_distance": 0.07
+    },
+    "g219_reward_duel_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7527777777777778,
+        0.346875,
+        0.8333333333333334
+      ],
+      "template": "ui/a1082e1e75b4a0a28dc4d6a2aeeab9308d72c321783f7d2650647052469e2ce6.webp",
+      "max_distance": 0.07
+    },
+    "g219_self_available_zuoding": {
+      "region": [
+        0.8640625,
+        0.6814814814814815,
+        0.9947916666666666,
+        0.9796296296296296
+      ],
+      "template": "ui/4269ef462630d2a95ad9d5675841fc3ae017c52ec55c5d52a0245abd8eef8dc1.webp",
+      "max_distance": 0.084
+    },
+    "g219_self_selected_zuoding": {
+      "region": [
+        0.8869791666666667,
+        0.9555555555555556,
+        0.978125,
+        0.9944444444444445
+      ],
+      "template": "ui/73dde717199bdc55b1aabd9c6d212a0f233ef68fb675cb7223e3ea16a2a805a6.webp",
+      "max_distance": 0.083,
+      "alternates": [
+        {
+          "template": "ui/g219_zy_sel_new.png",
+          "max_distance": 0.18
+        }
+      ]
+    },
+    "g219_snatch_d3": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/d83c9abdea3dfbe0a7251a62f7b25ef4e6782b9e21c3da28e42f1df2ab75c8c1.webp",
+      "max_distance": 0.07
+    },
+    "g219_snatch_d3_after_target": {
+      "region": [
+        0.17291666666666666,
+        0.7527777777777778,
+        0.24895833333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/ea985d1993f9884e06fb7f5efaae601fa43bef88f4cf284f30425dcbdaa6d9cd.webp",
+      "max_distance": 0.07
+    },
+    "g219_snatch_d3_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7527777777777778,
+        0.24895833333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/0d0118ba4b670d9844684307c2460ff750b48d5382a313d0bcfe522f9d16d4aa.webp",
+      "max_distance": 0.07
+    },
+    "g219_snatch_panel": {
+      "region": [
+        0.41770833333333335,
+        0.13240740740740742,
+        0.5791666666666667,
+        0.19814814814814816
+      ],
+      "template": "ui/c6e4c301fbea5b23887dd3e22c24735d03ee0475b6c861ddb912a042e38c02af.webp",
+      "max_distance": 0.09
+    },
+    "g219_spade2_swords_equipped": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4453125,
+        0.8490740740740741
+      ],
+      "template": "ui/f79e63e2bcee322b41bc9761d74874fc1d85dca6165d785c95440fc1d3059442.webp",
+      "max_distance": 0.07
+    },
+    "g219_spade2_vine_equipped_for_fire": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/88725e376b9b44cea606c9e62d7c300b8adc76f345e3829eabc81e6983d7cd6e.webp",
+      "max_distance": 0.07
+    },
+    "g219_spade2_vine_equipped_keep": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/aa726395d4f526249551ad384eb9b269eba65945760194a3901d36c0d278be33.webp",
+      "max_distance": 0.07
+    },
+    "g219_spade_a_guding_equipped_keep": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/82742bf301baf1a2e3ac5681c76220c0768533b054cb56e17638a059dd739df5.webp",
+      "max_distance": 0.07
+    },
+    "g219_swords_as_wine_source": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/dbc636dca322756d594f6186cd4b46b245be6717e0a15bdb4f0202cab26b6928.webp",
+      "max_distance": 0.07
+    },
+    "g219_vine_as_fire_source": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/7d193a3a1d7e2e20ba5ce90b3404eaaaab68e1d56741fac24a1d0a4e03a54927.webp",
+      "max_distance": 0.07
+    },
+    "g219_zuoding_cao_draw": {
+      "region": [
+        0.2552083333333333,
+        0.7166666666666667,
+        0.5390625,
+        0.7444444444444445
+      ],
+      "template": "ui/2355689fc51c449df5d9a2c1f3d32c961d854d2bb2cd74352f91dfa13193ead9.webp",
+      "max_distance": 0.084
+    },
+    "g219_zuoding_cao_draw_step2_0231": {
+      "region": [
+        0.2703125,
+        0.7175925925925926,
+        0.74375,
+        0.7444444444444445
+      ],
+      "template": "ui/a47b18613c2b9d23b9a347196db6f40948d4934057142ee6084b4774450ba7f5.webp",
+      "max_distance": 0.084
+    },
+    "g219_zuoding_choose": {
+      "region": [
+        0.2786458333333333,
+        0.7083333333333334,
+        0.7005208333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/14bee38343d86c4c2cade9cdaa3481f6ffc0d2c503bc3f71ec7d62be4a3fa428.webp",
+      "max_distance": 0.091
+    },
+    "g219_zuoding_choose_live0614d": {
+      "region": [
+        0.21927083333333333,
+        0.7148148148148148,
+        0.7776041666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/f08ac4997fa57b15248d3f8798383dec7e7b5ea4a482b82c2768fc867d1d8ade.webp",
+      "max_distance": 0.084
+    },
+    "g219_zuoding_self_draw": {
+      "region": [
+        0.37395833333333334,
+        0.7083333333333334,
+        0.6114583333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/60d341a2d57f5afaa9894820a7cad072fbc0b3cba2f4cd202d2ff3c074c4d9a6.webp",
+      "max_distance": 0.073,
+      "alternates": [
+        {
+          "template": "ui/g219_zuoding_prompt_new.png",
+          "max_distance": 0.14
+        }
+      ]
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g219_native_snatch_picker": {
+      "countdown_layout": "card_picker"
+    },
+    "g219_native_weapon_occupied": {
+      "region": [
+        0.14010416666666667,
+        0.5092592592592593,
+        0.159375,
+        0.5259259259259259
+      ],
+      "min_brightness": 0.55
+    },
+    "g219_native_hand_picker_empty": {
+      "region": [
+        0.13645833333333332,
+        0.2712962962962963,
+        0.21458333333333332,
+        0.4601851851851852
+      ],
+      "max_brightness": 0.38
+    },
+    "g219_native_slot2_after_snatch": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g219_native_huomo_choice": {
+      "countdown_layout": "skill_choice"
+    },
+    "g219_native_huomo_wine_ready": {
+      "region": [
+        0.53125,
+        0.49907407407407406,
+        0.5651041666666666,
+        0.5462962962962963
+      ],
+      "min_brightness": 0.57
+    },
+    "g219_native_huomo_fire_ready": {
+      "region": [
+        0.4036458333333333,
+        0.38796296296296295,
+        0.4375,
+        0.4351851851851852
+      ],
+      "min_brightness": 0.57
+    },
+    "g219_huomo_equipped_weapon_live_20261212": {
+      "region": [
+        0.3734375,
+        0.7592592592592593,
+        0.4630208333333333,
+        0.9046296296296297
+      ],
+      "template": "ui/f5920af47300737277291c7008e4df928c3cf9c17d675fa0b2aa7049f5146a0a.webp",
+      "max_distance": 0.085
+    },
+    "g219_huomo_cost_prompt_live_20261212": {
+      "region": [
+        0.19114583333333332,
+        0.7148148148148148,
+        0.7953125,
+        0.75
+      ],
+      "template": "ui/358538ba1f91752afa00519c2da3b2033a46ea4249b8843bd410b1484ac115ca.webp",
+      "max_distance": 0.085
+    },
+    "g219_huomo_equipped_vine_live_20261212": {
+      "region": [
+        0.07135416666666666,
+        0.7592592592592593,
+        0.16770833333333332,
+        0.9046296296296297
+      ],
+      "template": "ui/3acd2c7b77a6beea1b5084041dfbe496f50cbe9b3b000c988df14550d46e59f6.webp",
+      "max_distance": 0.085
+    }
+  },
+  "actions": [
+    {
+      "label": "曹操装备古锭刀时确认佐定，摸牌对象已是曹操",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_zuoding_cao_draw",
+        "g219_cao_guding_table",
+        "g219_cao_selected_guding",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "曹操饮酒时确认第二次佐定，摸牌对象仍是曹操",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_zuoding_cao_draw",
+        "g219_cao_wine_table",
+        "g219_cao_selected_wine",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g219_zuoding_cao_draw_step2_0231",
+          "g219_cao_wine_table",
+          "g219_cao_selected_wine_step2_0231",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "曹操使用南蛮时发动的佐定，选择右下钟繇本人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_self_available_zuoding",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_zuoding_choose",
+        "g219_caocao_barbarian",
+        "g219_self_available_zuoding"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g219_zuoding_choose_live0614d",
+          "g219_caocao_barbarian",
+          "g219_self_available_zuoding"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_zuoding_self_draw",
+        "g219_self_selected_zuoding",
+        "g219_caocao_barbarian"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "佐定已选钟繇本人，确认让自己摸方块2闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_zuoding_self_draw",
+        "g219_self_selected_zuoding",
+        "g219_caocao_barbarian",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "曹操护驾要求代出闪时，确认自动抬起的方块2闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_hujia_reply_for_cao",
+        "g219_d2_jink_auto",
+        "g219_hujia_slash_d7",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "进入自己回合，选择第二槽方块3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_snatch_d3",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_snatch_d3"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "进入自己回合，选择第二槽方块3顺手牵羊",
+        "count": 2,
+        "slot": 2,
+        "card": "方块3顺手牵羊",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "为顺手牵羊选择最左曹操",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_cao_snatch_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_snatch_d3_raised",
+        "g219_cao_snatch_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_snatch_d3_after_target",
+        "g219_cao_snatch_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对左侧曹操已选中，确认顺手牵羊",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_snatch_d3_after_target",
+        "g219_cao_snatch_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "顺手面板取曹操装备区的黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g219_native_snatch_picker",
+        "g219_native_weapon_occupied",
+        "g219_native_hand_picker_empty"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_native_slot2_after_snatch"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.14895833333333333,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "weapon",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "取回古锭刀之后点活墨",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_huomo_for_wine",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_guding_received",
+        "g219_original_swords_label",
+        "g219_huomo_for_wine"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g219_huomo_pick_black_card",
+        "g219_spade2_swords_equipped",
+        "g219_spade2_vine_equipped_keep"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "活墨选第四槽已装备的黑桃2雌雄双股剑，保留藤甲",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_huomo_equipped_weapon_live_20261212",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_huomo_equipped_weapon_live_20261212",
+        "g219_huomo_cost_prompt_live_20261212"
+      ],
+      "skip_if": [
+        "g219_huomo_chooser_title",
+        "g219_swords_as_wine_source",
+        "g219_huomo_wine_option"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "活墨选项点右下的酒",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.5723958333333333,
+        0.5259259259259259
+      ],
+      "expect": [
+        "g219_native_huomo_choice",
+        "g219_native_huomo_wine_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_huomo_wine_play"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用活墨转化的酒",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_huomo_wine_play",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "饮酒后选择第二槽黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_guding_ready_after_wine",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_guding_ready_after_wine"
+      ],
+      "recorded_hand_slot": {
+        "step": 14,
+        "label": "饮酒后选择第二槽黑桃A古锭刀",
+        "count": 2,
+        "slot": 2,
+        "card": "黑桃A古锭刀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_guding_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "古锭刀装备后选择第一槽黑桃J铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_iron_chain_sj",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_iron_chain_sj"
+      ],
+      "recorded_hand_slot": {
+        "step": 16,
+        "label": "古锭刀装备后选择第一槽黑桃J铁索连环",
+        "count": 1,
+        "slot": 1,
+        "card": "黑桃J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "铁索第一目标选择正上韩遂",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_han_chain_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_iron_chain_sj_raised",
+        "g219_iron_chain_target_selection",
+        "g219_han_chain_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_iron_chain_sj_raised",
+        "g219_han_chain_first_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "韩遂已选中，铁索第二目标选择右侧SP马超",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_ma_chain_available",
+      "expect": [
+        "battle_active_confirm",
+        "g219_iron_chain_sj_raised",
+        "g219_iron_chain_target_selection",
+        "g219_han_chain_first_selected",
+        "g219_ma_chain_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_iron_chain_sj_raised",
+        "g219_iron_chain_target_selection",
+        "g219_han_chain_final_selected",
+        "g219_ma_chain_final_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只在韩遂和SP马超均被选中后确认铁索",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_iron_chain_sj_raised",
+        "g219_iron_chain_target_selection",
+        "g219_han_chain_final_selected",
+        "g219_ma_chain_final_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "两名反贼已连环，第二次发动活墨",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_huomo_for_fire",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_han_chain_equipped",
+        "g219_ma_chain_equipped",
+        "g219_huomo_for_fire"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g219_huomo_pick_black_card",
+        "g219_spade2_vine_equipped_for_fire",
+        "g219_spade_a_guding_equipped_keep"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "活墨选第一槽已装备的黑桃2藤甲，保留古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_huomo_equipped_vine_live_20261212",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_huomo_equipped_vine_live_20261212",
+        "g219_huomo_cost_prompt_live_20261212"
+      ],
+      "skip_if": [
+        "g219_huomo_chooser_title",
+        "g219_huomo_fire_option",
+        "g219_vine_as_fire_source"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在活墨面板第二行左侧选择火杀",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.44479166666666664,
+        0.4148148148148148
+      ],
+      "expect": [
+        "g219_native_huomo_choice",
+        "g219_native_huomo_fire_ready"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g219_huomo_fire_target_text",
+        "g219_huomo_virtual_fire_slash"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "藤甲转化的火杀待选目标，点击正上韩遂",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_han_available_huomo_fire",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_huomo_fire_target_text",
+        "g219_han_available_huomo_fire"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_huomo_fire_target_text",
+        "g219_huomo_virtual_fire_slash_selected",
+        "g219_han_fire_selected"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g219_huomo_virtual_fire_slash"
+      ]
+    },
+    {
+      "label": "确认活墨火杀打韩遂并等待传导",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_huomo_fire_target_text",
+        "g219_han_fire_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g219_huomo_virtual_fire_slash_selected"
+      ]
+    },
+    {
+      "label": "等连环火伤传到SP马超，取消其求桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g219_ma_dying",
+        "battle_disabled_confirm",
+        "g219_ma_dying_portrait",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_reward_duel_diamond_a",
+        "g219_ma_defeated"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "SP马超已阵亡，选择击杀奖励中的第三槽方块A决斗",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_reward_duel_diamond_a",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g219_ma_defeated",
+        "g219_reward_duel_diamond_a"
+      ],
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "SP马超已阵亡，选择击杀奖励中的第三槽方块A决斗",
+        "count": 3,
+        "slot": 3,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "决斗待选目标，点正上韩遂",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g219_han_available_duel",
+      "expect": [
+        "battle_disabled_confirm",
+        "g219_reward_duel_raised",
+        "g219_ma_defeated",
+        "g219_han_available_duel"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g219_reward_duel_selected",
+        "g219_han_duel_selected",
+        "g219_ma_defeated"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对韩遂已选，提交方块A决斗",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g219_reward_duel_selected",
+        "g219_han_duel_selected",
+        "g219_ma_defeated",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "韩遂濒死时取消求桃并等待胜利",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g219_han_dying",
+        "battle_disabled_confirm",
+        "g219_ma_defeated",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "recipe"
+}

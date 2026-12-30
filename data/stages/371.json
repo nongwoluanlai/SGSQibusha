@@ -1,0 +1,713 @@
+{
+  "stage": 371,
+  "title": "小注大来",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=171",
+  "locators": {
+    "g371_ally_hanzhan_selected": {
+      "region": [
+        0.8640625,
+        0.5055555555555555,
+        0.9958333333333333,
+        0.5361111111111111
+      ],
+      "template": "ui/caffb768775221ddb5daf15ebdf829e30cc152f2fd46f4a64e876763dc30a3cd.webp",
+      "max_distance": 0.11
+    },
+    "g371_axe_response_prompt": {
+      "region": [
+        0.2640625,
+        0.7138888888888889,
+        0.7375,
+        0.7425925925925926
+      ],
+      "template": "ui/13b3bfffa63a038d62527243c9bd79d9d1b737e855dd091909f2ad1e7f018107.webp",
+      "max_distance": 0.115
+    },
+    "g371_diamond5_axe_ready": {
+      "region": [
+        0.171875,
+        0.762962962962963,
+        0.2640625,
+        0.8287037037037037
+      ],
+      "template": "ui/fa8b63cedc899b2f7909fbc401a343a1b9feded2f586da539cfa604013dbbe59.webp",
+      "max_distance": 0.084
+    },
+    "g371_diamond5_axe_up": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.26614583333333336,
+        0.8018518518518518
+      ],
+      "template": "ui/e42938b50aaddb78d7ade750e666f8b092ca98903a057575927e19956cfdd7e6.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond6_slash_for_axe": {
+      "region": [
+        0.18125,
+        0.7657407407407407,
+        0.26614583333333336,
+        0.8231481481481482
+      ],
+      "template": "ui/22d6e3307fa448be1f951be5ce20702e9af3f397850d6270a25c4291b1fcd324.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond6_slash_for_axe_both": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.26614583333333336,
+        0.8018518518518518
+      ],
+      "template": "ui/95694076b87b5d09c98bdc918a6812297a6855e471bf8ec38f14b7765b9aca5e.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond6_slash_raised_first": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.26614583333333336,
+        0.8018518518518518
+      ],
+      "template": "ui/457d7e5a5fab1226415ede4d9fc7b817b4810fc32d1fe6fa1dad4041427f3d52.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond7_slash_ready": {
+      "region": [
+        0.2869791666666667,
+        0.7657407407407407,
+        0.371875,
+        0.8231481481481482
+      ],
+      "template": "ui/98a59d4f7dd2438fd4b2050c03b50835065de0fc7c94642e9e8d989a00f1ad37.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond9_wine_ready": {
+      "region": [
+        0.07708333333333334,
+        0.7657407407407407,
+        0.1625,
+        0.8231481481481482
+      ],
+      "template": "ui/352643e79e3f9cd8ed9cae5c9312fa60e2d83222f302238d1f11abc42ea23c6c.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond9_wine_up": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.1625,
+        0.8018518518518518
+      ],
+      "template": "ui/969e57da89d0f6ee6bae03b1caa6a4f28908a3ad2e34d85725543a1f0d711251.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond_a_duel_after_slash": {
+      "region": [
+        0.07708333333333334,
+        0.7657407407407407,
+        0.1625,
+        0.8231481481481482
+      ],
+      "template": "ui/808a83c79879eba17ae5e20d5b986d8560fb8d13f2c6e90bae3d344d19a9ee84.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond_j_jink": {
+      "region": [
+        0.07708333333333334,
+        0.7657407407407407,
+        0.1625,
+        0.8231481481481482
+      ],
+      "template": "ui/8466a5f8952b878f053a2640456910796cba55243aa8849ef784f0e2a96a39e6.webp",
+      "max_distance": 0.095
+    },
+    "g371_diamond_j_jink_up": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.1625,
+        0.8018518518518518
+      ],
+      "template": "ui/55d491309345529da0c0259fbb26d5933f1fed1f0219cdbc49eedcd1e29d5928.webp",
+      "max_distance": 0.095
+    },
+    "g371_empty_hand_after_duel": {
+      "region": [
+        0.8755208333333333,
+        0.937037037037037,
+        0.978125,
+        0.9842592592592593
+      ],
+      "template": "ui/d7fc21fa3fa67f7a6dab15bd31e48c96f0e9f166f91acff9db45dfa55b49e585.webp",
+      "max_distance": 0.115
+    },
+    "g371_hanzhan_available": {
+      "region": [
+        0.7671875,
+        0.8333333333333334,
+        0.8505208333333333,
+        0.8962962962962963
+      ],
+      "template": "ui/49fc949022abaabd394842547bd0b9a2feb18b77ca408f5b2e7c96519feb1495.webp",
+      "max_distance": 0.12
+    },
+    "g371_hanzhan_choose_ally": {
+      "region": [
+        0.21145833333333333,
+        0.7138888888888889,
+        0.7828125,
+        0.7425925925925926
+      ],
+      "template": "ui/c4b30c6214d45e32bd64a2392e603c4d40dd1bc9785343652646eee3fd71975b.webp",
+      "max_distance": 0.115
+    },
+    "g371_stage371_victory": {
+      "region": [
+        0.3390625,
+        0.14629629629629629,
+        0.6536458333333334,
+        0.4583333333333333
+      ],
+      "template": "ui/a8433748293a9f3cee40cfbd1261f37686ac0c73583091bcc84cfcf6a9565cc1.webp",
+      "max_distance": 0.11
+    },
+    "g371_weiyan_changed_portrait": {
+      "region": [
+        0.29322916666666665,
+        0.06018518518518518,
+        0.38697916666666665,
+        0.27037037037037037
+      ],
+      "template": "ui/9287624fe706000d38f3fd21a8b287828cb8a40e0ba165f586ca990a6ebebd20.webp",
+      "max_distance": 0.135
+    },
+    "g371_weiyan_defeated": {
+      "region": [
+        0.27291666666666664,
+        0.041666666666666664,
+        0.39010416666666664,
+        0.3074074074074074
+      ],
+      "template": "ui/a0be53df3bcde95906b79fea71990969dbe7e6732eb972d619deb3f5a2dd7c42.webp",
+      "max_distance": 0.119
+    },
+    "g371_weiyan_final_dying": {
+      "region": [
+        0.35052083333333334,
+        0.7138888888888889,
+        0.6859375,
+        0.7425925925925926
+      ],
+      "template": "ui/95c1d9da02752adb06ff4410a103d8ca6619131ec993445d0b4307a885f8f9aa.webp",
+      "max_distance": 0.115
+    },
+    "g371_weiyan_first_dying": {
+      "region": [
+        0.35052083333333334,
+        0.7138888888888889,
+        0.6859375,
+        0.7425925925925926
+      ],
+      "template": "ui/91b5687cd91cad59cacb2a36cc861ef10c8aa26fea818ac9b9e95e8f986bdac7.webp",
+      "max_distance": 0.115
+    },
+    "g371_weiyan_rescued_before_play_end": {
+      "region": [
+        0.2640625,
+        0.26851851851851855,
+        0.30052083333333335,
+        0.33611111111111114
+      ],
+      "template": "ui/e0b6db78b7ec69e51419cc2872428b188b2cc36eb026e4a243ce413d25c9217a.webp",
+      "max_distance": 0.118
+    },
+    "g371_weiyan_zhanlie_selected": {
+      "region": [
+        0.2609375,
+        0.31296296296296294,
+        0.4005208333333333,
+        0.3388888888888889
+      ],
+      "template": "ui/12c956afb0cce3688ea08d1171d33aa811c63cb0d5d8ee6b1c9f78ca7f70bb30.webp",
+      "max_distance": 0.12
+    },
+    "g371_wine_animation": {
+      "region": [
+        0.9005208333333333,
+        0.7842592592592592,
+        0.9723958333333333,
+        0.8981481481481481
+      ],
+      "template": "ui/5ca82eb4e74cee48148f5f0576fab9b65b01f3cd384fe8de8ab0645118f121ef.webp",
+      "max_distance": 0.145
+    },
+    "g371_zhanlie_auto_selected_slash": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.1625,
+        0.8018518518518518
+      ],
+      "template": "ui/71abd1e96915ddf6e876bc04529fd8787a81b95d555ed1d9a26d9da08a3c7d6d.webp",
+      "max_distance": 0.095
+    },
+    "g371_zhanlie_slash_played": {
+      "region": [
+        0.46458333333333335,
+        0.3907407407407407,
+        0.5364583333333334,
+        0.47685185185185186
+      ],
+      "template": "ui/03fdf11e4cf80bebbbf3506b1ec693b37af5e17f00ad2351fdd04b103d663cea.webp",
+      "max_distance": 0.12
+    },
+    "g371_zhanlie_slash_with_weiyan_targeted": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.1625,
+        0.8018518518518518
+      ],
+      "template": "ui/6eced14272cf9b1483d8ff1ac326cec0a6d375a6eaba1c461e08caea1f110f29.webp",
+      "max_distance": 0.095
+    },
+    "g371_zhanlie_target_prompt": {
+      "region": [
+        0.27291666666666664,
+        0.7138888888888889,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/3dacdb9d39f20474e8b3309eb2e7e40c9d359511888e42aad60bcb06c7f89773.webp",
+      "max_distance": 0.115
+    },
+    "g371_zhenfeng_panel_cancel_choice": {
+      "region": [
+        0.6213541666666667,
+        0.6175925925925926,
+        0.7536458333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/dbeb267b3e23e9a27236d52f22683ea3a2041be5ac464cc95ab23f0f6ee5e76c.webp",
+      "max_distance": 0.1
+    },
+    "g371_zhenfeng_prompt": {
+      "region": [
+        0.3020833333333333,
+        0.7138888888888889,
+        0.7270833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/0846a92620b60bab93475d73dcacce6e16cac1b0f67e4a645986823417d501e7.webp",
+      "max_distance": 0.115
+    },
+    "g371_zhenfeng_selected_button": {
+      "region": [
+        0.7671875,
+        0.7444444444444445,
+        0.8536458333333333,
+        0.812962962962963
+      ],
+      "template": "ui/195dd8a05feb8b9d97a65a59d02e85fb28fdb15a155145f8cf3d907f3815a8f6.webp",
+      "max_distance": 0.11
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "zhenfeng_offer_988": {
+      "region": [
+        0.4864583333333333,
+        0.6305555555555555,
+        0.5427083333333333,
+        0.6759259259259259
+      ],
+      "green_button": 0.25
+    },
+    "zhenfeng_offer_1326": {
+      "region": [
+        0.6625,
+        0.6305555555555555,
+        0.71875,
+        0.6759259259259259
+      ],
+      "green_button": 0.25
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第二槽方块5贯石斧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g371_diamond5_axe_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g371_diamond5_axe_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g371_diamond5_axe_ready"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择第二槽方块5贯石斧",
+        "count": 3,
+        "slot": 2,
+        "card": "♦5贯石斧",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认装备贯石斧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g371_diamond5_axe_up",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择首槽方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g371_diamond9_wine_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g371_diamond9_wine_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "选择首槽方块9酒",
+        "count": 2,
+        "slot": 1,
+        "card": "♦9酒",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认先喝方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g371_diamond9_wine_up",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "喝酒后启用右下酣战",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g371_hanzhan_available",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g371_hanzhan_available"
+      ]
+    },
+    {
+      "label": "酣战指定最右农民队友",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.928125,
+        0.3490740740740741
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g371_hanzhan_choose_ally"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g371_hanzhan_choose_ally",
+          "g371_ally_hanzhan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对右边队友已选中，确认酣战",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g371_hanzhan_choose_ally",
+        "g371_ally_hanzhan_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "酣战结算后把方块7杀拖向左上势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.33489583333333334,
+          0.862037037037037
+        ],
+        "end": [
+          0.3328125,
+          0.16944444444444445
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g371_diamond7_slash_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "酣战结算后把方块7杀拖向左上势魏延",
+        "count": 4,
+        "slot": 3,
+        "card": "♦7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "魏延出闪后，为贯石斧点第2槽方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g371_diamond6_slash_for_axe",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g371_axe_response_prompt",
+        "g371_diamond6_slash_for_axe"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "魏延出闪后，为贯石斧点第2槽方块6杀",
+        "count": 3,
+        "slot": 2,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "方块6杀已抬起，再选首槽方块J闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g371_diamond_j_jink",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g371_axe_response_prompt",
+        "g371_diamond6_slash_raised_first",
+        "g371_diamond_j_jink"
+      ],
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "方块6杀已抬起，再选首槽方块J闪",
+        "count": 3,
+        "slot": 1,
+        "card": "♦J闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "核对两张材料，确认贯石斧使酒杀命中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g371_axe_response_prompt",
+        "g371_diamond6_slash_for_axe_both",
+        "g371_diamond_j_jink_up",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "把最后的方块A决斗拖向左上势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.12291666666666666,
+          0.8648148148148148
+        ],
+        "end": [
+          0.3328125,
+          0.16944444444444445
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g371_diamond_a_duel_after_slash"
+      ],
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "把最后的方块A决斗拖向左上势魏延",
+        "count": 1,
+        "slot": 1,
+        "card": "♦A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "地主变身后第一次濒死，取消求桃",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g371_weiyan_first_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g371_weiyan_changed_portrait",
+          "g371_weiyan_rescued_before_play_end",
+          "g371_empty_hand_after_duel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "振锋选择取消",
+      "tap": [
+        0.690625,
+        0.6518518518518519
+      ],
+      "expect": [
+        "battle_countdown",
+        "zhenfeng_offer_988",
+        "zhenfeng_offer_1326"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g371_zhenfeng_prompt",
+        "g371_zhenfeng_panel_cancel_choice",
+        "g371_zhenfeng_selected_button"
+      ],
+      "skip_if": [
+        "battle_idle"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "变身与求桃结算后，结束出牌进入战烈",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g371_weiyan_changed_portrait",
+        "g371_weiyan_rescued_before_play_end",
+        "g371_empty_hand_after_duel",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "战烈虚拟杀已自动抬起，选择左上势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g371_zhanlie_target_prompt",
+        "g371_zhanlie_auto_selected_slash"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g371_zhanlie_target_prompt",
+          "g371_zhanlie_slash_with_weiyan_targeted",
+          "g371_weiyan_zhanlie_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认战烈对势魏延，额外效果数为0",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g371_zhanlie_target_prompt",
+        "g371_zhanlie_slash_with_weiyan_targeted",
+        "g371_weiyan_zhanlie_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消最后一次求桃，等待小注大来胜利",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g371_weiyan_final_dying",
+        "g371_zhanlie_slash_played",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g371_weiyan_defeated"
+        ],
+        [
+          "g371_stage371_victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

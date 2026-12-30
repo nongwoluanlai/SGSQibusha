@@ -1,0 +1,470 @@
+{
+  "stage": 438,
+  "title": "贞洁烈女",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=38",
+  "locators": {
+    "g438_diamond_10_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/29cc3563ec7dd8456075cb11758a4988ddf0647bf4eeb9da08c51b13d9a7a746.webp",
+      "max_distance": 0.095,
+      "auxiliary": true
+    },
+    "g438_diamond_10_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/fe91354f59e4184c3baa4dd3560c76edae6d18c9c0a36d5010b3ad5741335473.webp",
+      "max_distance": 0.095,
+      "auxiliary": true
+    },
+    "g438_diamond_9_wine_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/6d62c45c69c8ad4245977137d7e0d9c6e6a7036abef1906b25c3c6f693b8f762.webp",
+      "max_distance": 0.095
+    },
+    "g438_diamond_9_wine_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/6b3344615190f85451b2c3d7a4aaa82cf54229f7711a286563b792b4cc3a5579.webp",
+      "max_distance": 0.095
+    },
+    "g438_diamond_q_peach_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/cdbb693390c46166cc7bec9886a53f0a9515f356adae5734e23bd9ff217fb2cd.webp",
+      "max_distance": 0.095
+    },
+    "g438_discard_first_face_down_card": {
+      "region": [
+        0.11770833333333333,
+        0.2916666666666667,
+        0.215625,
+        0.44814814814814813
+      ],
+      "template": "ui/7a2e0cbd7c3873113fb53e711f9e62b1e3ceda1fc5ffdba7628622fca630fc4c.webp",
+      "max_distance": 0.095
+    },
+    "g438_discard_hands_row_label": {
+      "region": [
+        0.0765625,
+        0.28425925925925927,
+        0.11041666666666666,
+        0.45092592592592595
+      ],
+      "template": "ui/a09770bd960669cc57c1b2d158ef59bcfd9df6a316f3207db937fa717f5f218d.webp",
+      "max_distance": 0.095
+    },
+    "g438_discard_ice_sword_stays_equipped": {
+      "region": [
+        0.11614583333333334,
+        0.49444444444444446,
+        0.21302083333333333,
+        0.6037037037037037
+      ],
+      "template": "ui/4e2a979c8fb7fb994b2bb2752c3f4f383d7f46da1801881745cbbf6fb4fa5424.webp",
+      "max_distance": 0.095
+    },
+    "g438_discard_no_second_card": {
+      "region": [
+        0.2203125,
+        0.2916666666666667,
+        0.315625,
+        0.44537037037037036
+      ],
+      "template": "ui/ef5c79d5b6b562f9029210f81ab73b5cfe0a351e99e2bcb32214fcacb8826a0e.webp",
+      "max_distance": 0.095
+    },
+    "g438_discard_second_face_down_card": {
+      "region": [
+        0.2203125,
+        0.2916666666666667,
+        0.315625,
+        0.44537037037037036
+      ],
+      "template": "ui/9e7b8259871247d73ef07219d76714089101bfa7da12295e00c4cdd7d0557347.webp",
+      "max_distance": 0.095
+    },
+    "g438_heart_3_peach_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/d274498ad466867e33069fcd7a257b01e3b0bb5d73e825ec8cef90739e7e1522.webp",
+      "max_distance": 0.095
+    },
+    "g438_wangyi_peach_prompt": {
+      "region": [
+        0.3375,
+        0.7027777777777777,
+        0.6640625,
+        0.7398148148148148
+      ],
+      "template": "ui/526972a43480187b57d91772a7b0e79973e2f416031909656d18337123c3e73d.webp",
+      "max_distance": 0.066,
+      "auxiliary": true
+    },
+    "g438_zhangfei_d6_slash_table": {
+      "region": [
+        0.4635416666666667,
+        0.38055555555555554,
+        0.5072916666666667,
+        0.4740740740740741
+      ],
+      "template": "ui/308fcb30de6f039f79ae15b7676643b88d4e9555ef4b40ee4e84e661d802121e.webp",
+      "max_distance": 0.095
+    },
+    "g438_zhangfei_d6_slash_table_step2_0231": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.5385416666666667,
+        0.5879629629629629
+      ],
+      "template": "ui/40419f7628ed5cf390b8914be042009aa065d3850dd957e10ff6d17679029b4b.webp",
+      "max_distance": 0.084
+    },
+    "g438_zhangfei_d7_slash_right_table": {
+      "region": [
+        0.5015625,
+        0.38055555555555554,
+        0.5557291666666667,
+        0.4685185185185185
+      ],
+      "template": "ui/5b719b95e0b22572de0f2e7971ba977716187d56459b0d816c38c08902991d73.webp",
+      "max_distance": 0.062,
+      "auxiliary": true
+    },
+    "g438_zhangfei_dead": {
+      "region": [
+        0.44427083333333334,
+        0.06759259259259259,
+        0.5645833333333333,
+        0.27870370370370373
+      ],
+      "template": "ui/867a62df1829b57891f122dcf44588a654f805beea85fa71db45f2aeeb9cac6b.webp",
+      "max_distance": 0.103,
+      "auxiliary": true
+    },
+    "g438_zhangfei_dying_prompt": {
+      "region": [
+        0.35052083333333334,
+        0.7055555555555556,
+        0.6583333333333333,
+        0.737037037037037
+      ],
+      "template": "ui/175d4d1449214215279809eb624b67114a57d2983d5585303efc8d7c765ae6a0.webp",
+      "max_distance": 0.068,
+      "auxiliary": true
+    },
+    "g438_zhangfei_orange_target": {
+      "region": [
+        0.4265625,
+        0.2916666666666667,
+        0.5744791666666667,
+        0.3592592592592593
+      ],
+      "template": "ui/9ea90f41c867314f3cb7c37128f4646ee851706629078c19cd318880c4ed69d3.webp",
+      "max_distance": 0.081,
+      "auxiliary": true
+    },
+    "g438_zhangfei_rescue_mark": {
+      "region": [
+        0.475,
+        0.10185185185185185,
+        0.5338541666666666,
+        0.27314814814814814
+      ],
+      "template": "ui/4911713f144fb82a192ae37137e92dc50da530604fcd8e215250d60d36e2ac87.webp",
+      "max_distance": 0.092,
+      "auxiliary": true
+    },
+    "g438_zhenlie_prompt": {
+      "region": [
+        0.4119791666666667,
+        0.7027777777777777,
+        0.59375,
+        0.737037037037037
+      ],
+      "template": "ui/1881f9814129d9fabc8330467c22b470773a2672ddbaca981c45edbf8312f28f.webp",
+      "max_distance": 0.095
+    },
+    "g438_zhenlie_prompt_step2_0231": {
+      "region": [
+        0.221875,
+        0.7185185185185186,
+        0.7588541666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/f12850232e4706338d1b422062680e209384b97a1862846ca0fc3cf77f073443.webp",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g438_table_picker_wide_skill_table_progress": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "g438_table_picker_240_363_30_present": {
+      "region": [
+        0.109375,
+        0.24166666666666667,
+        0.140625,
+        0.30462962962962964
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "actions": [
+    {
+      "label": "方块6杀进入第一次贞烈询问，确认发动",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g438_zhenlie_prompt",
+        "g438_zhangfei_d6_slash_table"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g438_zhenlie_prompt_step2_0231",
+          "g438_zhangfei_d6_slash_table_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g438_wangyi_peach_prompt",
+          "g438_diamond_q_peach_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认首槽方块Q桃已抬起，第一次濒死自救",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g438_wangyi_peach_prompt",
+        "g438_diamond_q_peach_raised"
+      ]
+    },
+    {
+      "label": "贞烈弃张飞手牌区1/3方块8杀",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g438_table_picker_wide_skill_table_progress",
+        "g438_table_picker_240_363_30_present"
+      ],
+      "auxiliary": [
+        "g438_discard_hands_row_label",
+        "g438_discard_second_face_down_card",
+        "g438_discard_ice_sword_stays_equipped",
+        "g438_discard_first_face_down_card"
+      ],
+      "tap": [
+        0.125,
+        0.33611111111111114
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 3,
+        "layout": "wide_skill_table"
+      }
+    },
+    {
+      "label": "方块7杀进入第二次贞烈询问，确认发动",
+      "timeout": 18,
+      "settle": 0.65,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "battle_cancel_button"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认红桃3桃已抬起，第二次濒死自救",
+      "timeout": 18,
+      "settle": 0.65,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g438_heart_3_peach_raised"
+      ]
+    },
+    {
+      "label": "贞烈弃张飞手牌区1/1方块9杀",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g438_table_picker_wide_skill_table_progress",
+        "g438_table_picker_240_363_30_present"
+      ],
+      "auxiliary": [
+        "g438_discard_hands_row_label",
+        "g438_discard_no_second_card",
+        "g438_discard_ice_sword_stays_equipped",
+        "g438_discard_first_face_down_card"
+      ],
+      "tap": [
+        0.125,
+        0.33611111111111114
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "wide_skill_table"
+      }
+    },
+    {
+      "label": "选择首槽方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g438_diamond_9_wine_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "选择首槽方块9酒",
+        "count": 2,
+        "slot": 1,
+        "card": "♦9 酒",
+        "frame": 239,
+        "point": [
+          209,
+          945
+        ],
+        "players": 2
+      }
+    },
+    {
+      "label": "确认方块9酒并等待唯一剩余手牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g438_diamond_9_wine_raised"
+      ]
+    },
+    {
+      "label": "选择唯一手牌方块10杀",
+      "timeout": 18,
+      "settle": 0.4,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "选择唯一手牌方块10杀",
+        "count": 1,
+        "slot": 1,
+        "card": "♦10 杀",
+        "frame": 247,
+        "point": [
+          209,
+          945
+        ],
+        "players": 2
+      }
+    },
+    {
+      "label": "核对方块10杀已抬起且正上张飞橙框亮起，确认出杀",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "张飞进入濒死后取消求桃",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

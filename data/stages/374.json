@@ -1,0 +1,995 @@
+{
+  "stage": 374,
+  "title": "有备无患",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=174",
+  "locators": {
+    "g374_black_j_chain_ready": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.16354166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/e17b8a8a76366dd3f90658c34b766f05ca852fed9b832d242dbf21fe3523196b.webp",
+      "max_distance": 0.087
+    },
+    "g374_chain_already_played": {
+      "region": [
+        0.4635416666666667,
+        0.4009259259259259,
+        0.5291666666666667,
+        0.47129629629629627
+      ],
+      "template": "ui/d7598eaca63162d623d1b010e1fa3938f99688b56dc8bd970656b2256852546f.webp",
+      "max_distance": 0.145
+    },
+    "g374_chain_up": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.16354166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/e6216c453292a5a1644b4824b4300f08292a0336aab7e859586d1d073daa2d0c.webp",
+      "max_distance": 0.087
+    },
+    "g374_chain_up_both_targets": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.16354166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/e9040da9581329fff7c9c89660d382431c275342ac09cb3feb41b41b0fb405a3.webp",
+      "max_distance": 0.087
+    },
+    "g374_chain_up_east_target": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.16354166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/c6e32a0703091af9524185829fac5d922dc5905f759f6adbe0bc5b1dcd395c3a.webp",
+      "max_distance": 0.087
+    },
+    "g374_choose_two_for_chain": {
+      "region": [
+        0.22604166666666667,
+        0.7138888888888889,
+        0.7609375,
+        0.7425925925925926
+      ],
+      "template": "ui/50734e7c69cef02a2e9a45f0c69756599955132ce20d48a8b55928ec87ce68c9.webp",
+      "max_distance": 0.115
+    },
+    "g374_daring_skill_ready": {
+      "region": [
+        0.7614583333333333,
+        0.8361111111111111,
+        0.8494791666666667,
+        0.8981481481481481
+      ],
+      "template": "ui/64b70b496771b0ac1c60a00cc7062903d3dec787a34a9963ff1bfa4416162ef7.webp",
+      "max_distance": 0.119
+    },
+    "g374_daring_slash_target_prompt": {
+      "region": [
+        0.34479166666666666,
+        0.7138888888888889,
+        0.6744791666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/133cbd977f85a96595cd6c1f7091e98f7e43790580101b4aedb19d92ed551bb0.webp",
+      "max_distance": 0.115
+    },
+    "g374_daring_weapon_to_slash": {
+      "region": [
+        0.20260416666666667,
+        0.7138888888888889,
+        0.8078125,
+        0.7425925925925926
+      ],
+      "template": "ui/e829ae690cdd9a8e8fd9302fc91f4780dd081fec002998859d510e32a0a72b3c.webp",
+      "max_distance": 0.115
+    },
+    "g374_dengzhi_chain_nullify": {
+      "region": [
+        0.4484375,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/2c92214a1726c850a1991c33cd8fdb7cb7729f7efbcc26be289eea71082aef03.webp",
+      "max_distance": 0.115
+    },
+    "g374_dengzhi_chained": {
+      "region": [
+        0.2760416666666667,
+        0.14074074074074075,
+        0.3828125,
+        0.19814814814814816
+      ],
+      "template": "ui/a93da59d8e0fb6af3f1e29a96db6edaf5667f1953d7fe979de07e5a99ad2df8c.webp",
+      "max_distance": 0.125
+    },
+    "g374_dengzhi_daring_target_selected": {
+      "region": [
+        0.314,
+        0.324,
+        0.409,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g374_dengzhi_defeated": {
+      "region": [
+        0.265625,
+        0.03611111111111111,
+        0.39010416666666664,
+        0.31296296296296294
+      ],
+      "template": "ui/da72156f94ccfeec7acda7ef06b659afa94ef4d56d7693e74673481b609020fa.webp",
+      "max_distance": 0.122
+    },
+    "g374_dengzhi_final_dying_after_lightning": {
+      "region": [
+        0.34739583333333335,
+        0.7138888888888889,
+        0.6682291666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/fbd9d3b8a663f55361ae50aa2baf462e1bee76dd04dc0f10c79d1355faca91c9.webp",
+      "max_distance": 0.115
+    },
+    "g374_dengzhi_selected_second": {
+      "region": [
+        0.314,
+        0.324,
+        0.409,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g374_dengzhi_three_cards_left": {
+      "region": [
+        0.2671875,
+        0.2814814814814815,
+        0.2994791666666667,
+        0.34074074074074073
+      ],
+      "template": "ui/d348565c69b9c7776f5e7544e0ad009615bfb162e46cee92e1f483408afaa527.webp",
+      "max_distance": 0.1
+    },
+    "g374_diamond6_slash_on_table": {
+      "region": [
+        0.45625,
+        0.3962962962962963,
+        0.5348958333333333,
+        0.46574074074074073
+      ],
+      "template": "ui/6bb3eed5b677cf1b3aeb053aa57d4b0f5146f4a34b0b09c437c56cdba8dae0a8.webp",
+      "max_distance": 0.14
+    },
+    "g374_diamond6_slash_ready": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.16354166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/8279922a6a01eb0debfb68f89bb681613ea79ab48d8a75b48ea1fb5b50a05bc0.webp",
+      "max_distance": 0.087
+    },
+    "g374_diamond9_wine_raised": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.16354166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/c4195c9111b3d37fdedfc638816184a57f4d3e77d0b01c1e2b627972833bfa79.webp",
+      "max_distance": 0.087
+    },
+    "g374_diamond9_wine_ready": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.16354166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/41a043fbd95365fc256c38bbe0014bcc8faf27fe8ec9c7cb1aff9d0b8b3a50ae.webp",
+      "max_distance": 0.087
+    },
+    "g374_diamondq_nullify_after_lightning": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.16354166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/e7517f95b3b141a1aba143651bf9ccd98d04e37ba120e7a6f83a4154ec97708f.webp",
+      "max_distance": 0.112
+    },
+    "g374_diamondq_nullify_keep_at_end_play": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.16354166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/aa60614b7c76ddb7d2156a5633c1d4934e6a69a6b52e8dab6bdf7050e86ef898.webp",
+      "max_distance": 0.1
+    },
+    "g374_equipped_ice_sword_daring_candidate": {
+      "region": [
+        0.28802083333333334,
+        0.7657407407407407,
+        0.3734375,
+        0.9222222222222223
+      ],
+      "template": "ui/872d240ca247b93604377c2dac8765c0b34b3a84cdc62ab24099e5bb486150da.webp",
+      "max_distance": 0.087
+    },
+    "g374_five_cards_before_discard": {
+      "region": [
+        0.5338541666666666,
+        0.21574074074074073,
+        0.6213541666666667,
+        0.29444444444444445
+      ],
+      "template": "ui/d1a49393d08faa37fa9009ee8ec7648f2938372c323ca507633590ddd909158e.webp",
+      "max_distance": 0.098
+    },
+    "g374_four_cards_after_discard": {
+      "region": [
+        0.5322916666666667,
+        0.2212962962962963,
+        0.6203125,
+        0.28888888888888886
+      ],
+      "template": "ui/1a1a82e20942bc04c79351b010529cee02704da730dd66af8b2f800183b1c652.webp",
+      "max_distance": 0.1
+    },
+    "g374_ice_first_hidden_card": {
+      "region": [
+        0.125,
+        0.23148148148148148,
+        0.20677083333333332,
+        0.4351851851851852
+      ],
+      "template": "ui/aac5e6ff7941899043da3879b2bda6ee20e8458b8a88c609ac9474eee703f680.webp",
+      "max_distance": 0.123
+    },
+    "g374_ice_second_hidden_card": {
+      "region": [
+        0.125,
+        0.23148148148148148,
+        0.20677083333333332,
+        0.4351851851851852
+      ],
+      "template": "ui/911152c8e37a5e91f67cf025379528ca2594c4b88611e33a9c990bf603858f52.webp",
+      "max_distance": 0.123
+    },
+    "g374_ice_sword_choose_hidden_panel": {
+      "region": [
+        0.43854166666666666,
+        0.13240740740740742,
+        0.56875,
+        0.20833333333333334
+      ],
+      "template": "ui/25f08ab0d4354f3dacded929b2550e6d76979e7502243141b3ed6d4bbe11c745.webp",
+      "max_distance": 0.105
+    },
+    "g374_ice_sword_daring_virtual_slash": {
+      "region": [
+        0.28802083333333334,
+        0.7472222222222222,
+        0.3734375,
+        0.8981481481481481
+      ],
+      "template": "ui/6de5d79a0f4a97ebcb1072c31d235da8bf30f4923f1e53e4dde8d7d495fdb413.webp",
+      "max_distance": 0.087
+    },
+    "g374_ice_sword_daring_with_dengzhi_selected": {
+      "region": [
+        0.28802083333333334,
+        0.7472222222222222,
+        0.3734375,
+        0.8981481481481481
+      ],
+      "template": "ui/fb3414c13a6609386ca23fd27f6e827b4ef72350e2516adec27d5ae72969cb19.webp",
+      "max_distance": 0.087
+    },
+    "g374_ice_sword_equipped": {
+      "region": [
+        0.9036458333333334,
+        0.8962962962962963,
+        0.9901041666666667,
+        0.9398148148148148
+      ],
+      "template": "ui/1451ca7b284e96b4a6d1234eb17767ac50826975abbab0581b016ca02138b5ae.webp",
+      "max_distance": 0.13
+    },
+    "g374_ice_sword_offer_cancel_damage": {
+      "region": [
+        0.21145833333333333,
+        0.7138888888888889,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/60860ad94bb9d4ac36fa16f83a20eaf6b11adb6103f167ad27fa02f198e2019b.webp",
+      "max_distance": 0.115
+    },
+    "g374_lightning_panel_upper_cancel": {
+      "region": [
+        0.6140625,
+        0.44814814814814813,
+        0.690625,
+        0.5074074074074074
+      ],
+      "template": "ui/0870cdbd58b7128e9b7cdee6c79254b59a57cb55761fb043a003363faf79283a.webp",
+      "max_distance": 0.123
+    },
+    "g374_sp_machao_chain_nullify": {
+      "region": [
+        0.45,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/bc10738575957860f3da4e8d09ab4915de52cc641fd2300d873c0db1afb51ffc.webp",
+      "max_distance": 0.115
+    },
+    "g374_sp_machao_chained": {
+      "region": [
+        0.615625,
+        0.14074074074074075,
+        0.7239583333333334,
+        0.19814814814814816
+      ],
+      "template": "ui/ec00d32e39b9fa596628444b94bf74b53bead34bac36216910ec802b19ad7bd5.webp",
+      "max_distance": 0.125
+    },
+    "g374_sp_machao_lightning_panel": {
+      "region": [
+        0.44583333333333336,
+        0.07314814814814814,
+        0.5598958333333334,
+        0.15925925925925927
+      ],
+      "template": "ui/dfc3da2fdda6925be617a12786c3ed0548efc847a721f47c9c211a66628fc293.webp",
+      "max_distance": 0.105
+    },
+    "g374_sp_machao_selected_after_dengzhi": {
+      "region": [
+        0.63,
+        0.324,
+        0.72,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g374_sp_machao_selected_first": {
+      "region": [
+        0.63,
+        0.324,
+        0.72,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g374_sp_machao_spade_a_lightning_on_panel": {
+      "region": [
+        0.3609375,
+        0.1925925925925926,
+        0.43854166666666666,
+        0.4009259259259259
+      ],
+      "template": "ui/5af8e2e7973b33d58a64bdcd0f820971592a0ee6cde328e3600dfa14dbdb6b72.webp",
+      "max_distance": 0.116
+    },
+    "g374_spade2_ice_sword_ready": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/46481eba0d369d56d22f8b39ad4a390799c7f6c59797dd53a3537b986e8b09f8.webp",
+      "max_distance": 0.084
+    },
+    "g374_spade2_ice_sword_up": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.16354166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/62e0a204d7edd1fadb9ffad080203ab9db325a74c8d80b53d691ef5104ce191b.webp",
+      "max_distance": 0.087
+    },
+    "g374_spade6_lightning_judge_check": {
+      "region": [
+        0.5510416666666667,
+        0.18981481481481483,
+        0.6390625,
+        0.39814814814814814
+      ],
+      "template": "ui/da1e8bc644d63241a4fba275befc10d92d26f39023dd79da5f10418ba20c10d9.webp",
+      "max_distance": 0.105
+    },
+    "g374_spadej_nullify_before_end": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2677083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/ede1a2bc8a88888108c62ab3d1a3bb0baef4cceb4e4658c2ec57be6a1abe9519.webp",
+      "max_distance": 0.11
+    },
+    "g374_spadej_nullify_for_zhuji": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2677083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/b9ab6df0216c4f596f070e96a62ecdb93fd39ad2851fe1eb4f88d0dddae7f90b.webp",
+      "max_distance": 0.087
+    },
+    "g374_spadej_nullify_up_for_zhuji": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2677083333333333,
+        0.8046296296296296
+      ],
+      "template": "ui/2dd98cfc3f502ebc1b1b54d2419afe63f222670e8beb32b63ef4da042b885af8.webp",
+      "max_distance": 0.087
+    },
+    "g374_stage374_victory_title": {
+      "region": [
+        0.3328125,
+        0.13240740740740742,
+        0.6640625,
+        0.46574074074074073
+      ],
+      "template": "ui/b30b3ba0653084b34e260923f476fa29aa525046def135723a2369589f58bda9.webp",
+      "max_distance": 0.114
+    },
+    "g374_zhuji_choose_reward": {
+      "region": [
+        0.41041666666666665,
+        0.6898148148148148,
+        0.5807291666666666,
+        0.7314814814814815
+      ],
+      "template": "ui/15d2d7a7fad7cd85c24704225886ecc1151e955858195cfd17980ab23ec9a7c0.webp",
+      "max_distance": 0.12
+    },
+    "g374_zhuji_middle_recover_hp": {
+      "region": [
+        0.44427083333333334,
+        0.5935185185185186,
+        0.5614583333333333,
+        0.6694444444444444
+      ],
+      "template": "ui/8cd956e133098010b4f4549175acb4482b3d294f95aa71f05adfaf54d7d4b0e1.webp",
+      "max_distance": 0.104
+    },
+    "g374_zhuji_same_color_discard_prompt": {
+      "region": [
+        0.23177083333333334,
+        0.7138888888888889,
+        0.78125,
+        0.7425925925925926
+      ],
+      "template": "ui/a02e879000f966a23bbced52d48cd7661b85b7c4ef6f0299b2b6d78d25f77b5e.webp",
+      "max_distance": 0.115
+    },
+    "g374_zhuji_spear_auto_equipped": {
+      "region": [
+        0.8901041666666667,
+        0.8935185185185185,
+        0.9901041666666667,
+        0.9425925925925925
+      ],
+      "template": "ui/04160ca262859e77bd5cf390949dfe44133687eecf30b94ef5ffae6bcce9c0de.webp",
+      "max_distance": 0.133
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g374_native_upper_judgment": {
+      "countdown_layout": "judgment",
+      "countdown_control_row": "upper"
+    },
+    "zhuji_choice_620": {
+      "region": [
+        0.28958333333333336,
+        0.6203703703703703,
+        0.35625,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    },
+    "zhuji_choice_960": {
+      "region": [
+        0.4666666666666667,
+        0.6203703703703703,
+        0.5333333333333333,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    },
+    "zhuji_choice_1300": {
+      "region": [
+        0.64375,
+        0.6203703703703703,
+        0.7104166666666667,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    }
+  },
+  "actions": [
+    {
+      "label": "选择黑桃2寒冰剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g374_spade2_ice_sword_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g374_spade2_ice_sword_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g374_spade2_ice_sword_ready"
+        ]
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "确认装备寒冰剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g374_spade2_ice_sword_up",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "选首槽黑色J铁索连环，保留无懈可击",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g374_black_j_chain_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g374_black_j_chain_ready"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "铁索首先选右上SP马超",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6682291666666667,
+        0.17962962962962964
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g374_chain_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g374_chain_up_east_target",
+          "g374_sp_machao_selected_first"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g374_choose_two_for_chain"
+      ]
+    },
+    {
+      "label": "SP马超已选中，再把左上邓芝横置",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.3328125,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g374_chain_up_east_target",
+        "g374_sp_machao_selected_first"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g374_chain_up_east_target",
+          "g374_dengzhi_selected_second",
+          "g374_sp_machao_selected_after_dengzhi"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g374_choose_two_for_chain"
+      ]
+    },
+    {
+      "label": "核对两人均有选中边框，再确认铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g374_chain_up_both_targets",
+        "g374_dengzhi_selected_second",
+        "g374_sp_machao_selected_after_dengzhi",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "取消铁索对SP马超生效前的无懈询问",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g374_chain_already_played",
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g374_sp_machao_chain_nullify"
+      ]
+    },
+    {
+      "label": "取消铁索对邓芝生效前的无懈询问",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g374_chain_already_played",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g374_dengzhi_chain_nullify",
+        "g374_chain_already_played"
+      ]
+    },
+    {
+      "label": "把方块6杀从首槽拖向左上邓芝",
+      "timeout": 18,
+      "settle": 0.35,
+      "swipe": {
+        "start": [
+          0.12135416666666667,
+          0.8564814814814815
+        ],
+        "end": [
+          0.3328125,
+          0.17685185185185184
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g374_diamond6_slash_ready"
+      ],
+      "auxiliary": [
+        "g374_dengzhi_chained",
+        "g374_sp_machao_chained"
+      ]
+    },
+    {
+      "label": "确认寒冰剑，以拆牌替换杀的伤害",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g374_ice_sword_offer_cancel_damage",
+        "g374_diamond6_slash_on_table"
+      ]
+    },
+    {
+      "label": "寒冰剑第一轮点最左盖牌，拆红桃6桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g374_ice_first_hidden_card",
+      "expect": [
+        "g374_ice_sword_choose_hidden_panel",
+        "g374_five_cards_before_discard",
+        "g374_ice_first_hidden_card"
+      ],
+      "skip_if": [
+        [
+          "g374_ice_sword_choose_hidden_panel",
+          "g374_four_cards_after_discard"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": []
+    },
+    {
+      "label": "手牌降为四张后再点最左盖牌，拆方块Q桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g374_ice_second_hidden_card",
+      "expect": [
+        "g374_ice_sword_choose_hidden_panel",
+        "g374_four_cards_after_discard",
+        "g374_ice_second_hidden_card"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g374_dengzhi_three_cards_left"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": []
+    },
+    {
+      "label": "双拆后选择方块9酒",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": "g374_diamond9_wine_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g374_diamond9_wine_ready"
+      ],
+      "auxiliary": [
+        "g374_dengzhi_three_cards_left"
+      ]
+    },
+    {
+      "label": "确认饮酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g374_diamond9_wine_raised",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "用酒后发动敢决",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.80546875,
+        0.8671296296296296
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g374_ice_sword_equipped",
+        "g374_daring_skill_ready"
+      ]
+    },
+    {
+      "label": "在已装备的候选里选择黑桃2寒冰剑转杀",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": "g374_equipped_ice_sword_daring_candidate",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g374_equipped_ice_sword_daring_candidate"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g374_daring_slash_target_prompt",
+          "g374_ice_sword_daring_virtual_slash"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g374_daring_weapon_to_slash"
+      ]
+    },
+    {
+      "label": "敢决转杀目标选左上邓芝",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.3328125,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g374_ice_sword_daring_virtual_slash"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g374_ice_sword_daring_with_dengzhi_selected",
+          "g374_dengzhi_daring_target_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g374_daring_slash_target_prompt"
+      ]
+    },
+    {
+      "label": "确认对左上邓芝使用敢决杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g374_ice_sword_daring_with_dengzhi_selected",
+        "g374_dengzhi_daring_target_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "邓芝结算结束，保留两张无懈后结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g374_diamondq_nullify_keep_at_end_play",
+        "g374_spadej_nullify_before_end",
+        "battle_idle"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "筑墼选第二槽黑桃J无懈，保留方块Q无懈",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": "g374_spadej_nullify_for_zhuji",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g374_spadej_nullify_for_zhuji"
+      ],
+      "auxiliary": [
+        "g374_zhuji_same_color_discard_prompt"
+      ]
+    },
+    {
+      "label": "确认弃黑桃J无懈，等待自动装备丈八",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g374_spadej_nullify_up_for_zhuji",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g374_zhuji_same_color_discard_prompt"
+      ]
+    },
+    {
+      "label": "筑墼选择回复体力",
+      "tap": [
+        0.5,
+        0.6527777777777778
+      ],
+      "expect": [
+        "battle_countdown",
+        "zhuji_choice_620",
+        "zhuji_choice_960",
+        "zhuji_choice_1300"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g374_zhuji_choose_reward",
+        "g374_zhuji_middle_recover_hp"
+      ]
+    },
+    {
+      "label": "闪电判定时点上方取消，保留无懈",
+      "expect": [
+        "g374_native_upper_judgment",
+        "judgment_upper_cancel"
+      ],
+      "auxiliary": [
+        "g374_sp_machao_lightning_panel",
+        "g374_sp_machao_spade_a_lightning_on_panel",
+        "g374_zhuji_spear_auto_equipped",
+        "g374_lightning_panel_upper_cancel"
+      ],
+      "timeout": 22,
+      "settle": 0,
+      "tap": [
+        0.6505208333333333,
+        0.4842592592592593
+      ],
+      "fixed_control": "judgment_upper_cancel"
+    },
+    {
+      "label": "雷击与后续出牌完成，最后取消邓芝濒死求桃",
+      "timeout": 35,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g374_dengzhi_defeated"
+        ],
+        [
+          "g374_stage374_victory_title"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g374_dengzhi_final_dying_after_lightning",
+        "g374_diamondq_nullify_after_lightning"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

@@ -1,0 +1,1643 @@
+{
+  "stage": 244,
+  "title": "蓄势待发",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=44",
+  "locators": {
+    "g244_zuoxing_picker_countdown": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "g244_dismantle_choice_available": {
+      "region": [
+        0.398,
+        0.324,
+        0.485,
+        0.359
+      ],
+      "min_brightness": 0.53
+    },
+    "g244_weapon_tile_available": {
+      "region": [
+        0.140625,
+        0.526,
+        0.16458333333333333,
+        0.61
+      ],
+      "min_brightness": 0.52
+    },
+    "g244_black5_jueying_in_jushou_equip": {
+      "region": [
+        0.32864583333333336,
+        0.5101851851851852,
+        0.42083333333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/52967720d4fdfba7b58401c8d4c3a42665623d2ec3e3e7129726aebcb3ee39a8.webp",
+      "max_distance": 0.077
+    },
+    "g244_cai_yong_defeated": {
+      "region": [
+        0.45625,
+        0.06759259259259259,
+        0.546875,
+        0.30462962962962964
+      ],
+      "template": "ui/604a90846964eb355c495465ed4443424d08a966cbf38680e35a343bec30ed2e.webp",
+      "max_distance": 0.076
+    },
+    "g244_cai_yong_needs_one_peach": {
+      "region": [
+        0.36666666666666664,
+        0.7111111111111111,
+        0.5994791666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/133feaec52f570e7d019f8899f2d01e56d4ec945ab4f9b02b5e29d7933b7f968.webp",
+      "max_distance": 0.073
+    },
+    "g244_club2_slash_drawn": {
+      "region": [
+        0.2869791666666667,
+        0.7574074074074074,
+        0.3776041666666667,
+        0.8361111111111111
+      ],
+      "template": "ui/85cefe787662b421a940f1c912f95502c0f40de6c2e37a5a874698460ccaefa4.webp",
+      "max_distance": 0.08
+    },
+    "g244_club2_slash_ready": {
+      "region": [
+        0.5916666666666667,
+        0.7555555555555555,
+        0.6880208333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/7e72d878c0b175bb42f72544828a545d74a6c30ccc21408bc7a533829fb03e32.webp",
+      "max_distance": 0.077
+    },
+    "g244_club3_slash_ready": {
+      "region": [
+        0.490625,
+        0.7574074074074074,
+        0.584375,
+        0.8490740740740741
+      ],
+      "template": "ui/5daffa9624f7d6b468e82bfdf4fb7947470fd4d20ab18367a5a5ea6d1d319ee6.webp",
+      "max_distance": 0.076
+    },
+    "g244_club4_slash_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.41302083333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/f0cfc327c993a46c22dffd4cc55c85c8a59cd006022ce3446b4151f71e9f53b9.webp",
+      "max_distance": 0.054
+    },
+    "g244_club5_slash_drawn": {
+      "region": [
+        0.5973958333333333,
+        0.7574074074074074,
+        0.6911458333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/e5eeab4509643ef1c917829f9c897bbeeaa28925774c37015c846441d4fb2aca.webp",
+      "max_distance": 0.08
+    },
+    "g244_club5_slash_ready": {
+      "region": [
+        0.278125,
+        0.7555555555555555,
+        0.37604166666666666,
+        0.8407407407407408
+      ],
+      "template": "ui/c8c0be87369bdbeaaa24b1c0134835197566e5fc0a01af6d67713b0d28e9ff85.webp",
+      "max_distance": 0.078
+    },
+    "g244_club5_table_shift_after_peach": {
+      "region": [
+        0.4166666666666667,
+        0.3962962962962963,
+        0.44114583333333335,
+        0.45555555555555555
+      ],
+      "template": "ui/a7cbee16df94cdda23762564e393adc2e6c3a39257c82448375ab3142d5ad060.webp",
+      "max_distance": 0.051
+    },
+    "g244_club6_slash_ready": {
+      "region": [
+        0.17708333333333334,
+        0.7527777777777778,
+        0.27239583333333334,
+        0.8462962962962963
+      ],
+      "template": "ui/0c49158a14c3db5ec20b18ac10dbec9001a2a66e00dad49822c2c02c70e12683.webp",
+      "max_distance": 0.078
+    },
+    "g244_club6_slash_second_after_judgments": {
+      "region": [
+        0.159375,
+        0.7527777777777778,
+        0.24427083333333333,
+        0.8388888888888889
+      ],
+      "template": "ui/847557aef77f05474b6c9d804ac0e82c241f350fb5b01003aa98588b17f7159f.webp",
+      "max_distance": 0.077
+    },
+    "g244_club7_slash_leftmost_after_judgments": {
+      "region": [
+        0.07135416666666666,
+        0.7527777777777778,
+        0.15364583333333334,
+        0.8388888888888889
+      ],
+      "template": "ui/145581ffe8e00556af287819b692314c515e3b51e257967427087d161b5cad32.webp",
+      "max_distance": 0.077
+    },
+    "g244_club7_slash_ready": {
+      "region": [
+        0.07604166666666666,
+        0.7555555555555555,
+        0.1078125,
+        0.8305555555555556
+      ],
+      "template": "ui/591617f19724335f7252839954520c5a41d4f9a8136264f8896ca58e3179542e.webp",
+      "max_distance": 0.049
+    },
+    "g244_club_q_nullification_raised_live0614e": {
+      "region": [
+        0.071875,
+        0.7444444444444445,
+        0.16875,
+        0.8333333333333334
+      ],
+      "template": "ui/3ad27f1d067d674ec7c2afb47b4a6d1eb6476510ba9eed90127816372760a8a9.webp",
+      "max_distance": 0.084
+    },
+    "g244_crossbow_available_to_snatch_later": {
+      "region": [
+        0.1203125,
+        0.5055555555555555,
+        0.21302083333333333,
+        0.7240740740740741
+      ],
+      "template": "ui/3784a6f8e5f1c131a11454f52017d1174754298ce6f1ec55883bf1c2e0a46308.webp",
+      "max_distance": 0.075
+    },
+    "g244_diamond3_snatch_ready": {
+      "region": [
+        0.5958333333333333,
+        0.7555555555555555,
+        0.6854166666666667,
+        0.8462962962962963
+      ],
+      "template": "ui/c5431c092a0b24cf1fb4aeba9b4cd1a41e56cad1318e524fe898e189d4780a2f.webp",
+      "max_distance": 0.08
+    },
+    "g244_diamond_a_crossbow_in_hand": {
+      "region": [
+        0.696875,
+        0.7574074074074074,
+        0.7864583333333334,
+        0.8388888888888889
+      ],
+      "template": "ui/e5887e74eedd2e40027fade7930815143865e93674190b396228247d380cb5eb.webp",
+      "max_distance": 0.08
+    },
+    "g244_diamond_a_crossbow_raised": {
+      "region": [
+        0.696875,
+        0.7296296296296296,
+        0.7864583333333334,
+        0.7944444444444444
+      ],
+      "template": "ui/2657ac762a17055a3168875faa3ab6b1e7488a8defd6ad9a4ca380ff906c447d.webp",
+      "max_distance": 0.079
+    },
+    "g244_dismantle_jushou_panel": {
+      "region": [
+        0.4192708333333333,
+        0.15092592592592594,
+        0.6010416666666667,
+        0.20555555555555555
+      ],
+      "template": "ui/06c5bbd5eb65ae9ab2171325cb1184d72292db3829082d1569e46651e39e1152.webp",
+      "max_distance": 0.076
+    },
+    "g244_first_savage_and_previous_lightning": {
+      "region": [
+        0.4166666666666667,
+        0.3962962962962963,
+        0.5817708333333333,
+        0.49444444444444446
+      ],
+      "template": "ui/7957e92febd16e5105a7cf301636b797d2276a2628b963d4545757bc269074d8.webp",
+      "max_distance": 0.076
+    },
+    "g244_first_savage_and_previous_lightning_step2_0231": {
+      "region": [
+        0.4588541666666667,
+        0.3962962962962963,
+        0.5390625,
+        0.5222222222222223
+      ],
+      "template": "ui/590c88fed6393e3a66ea8c96d4ed325b257dc4cf92728bcf1f98fe54581c9528.webp",
+      "max_distance": 0.084
+    },
+    "g244_guojia_own_crossbow": {
+      "region": [
+        0.9526041666666667,
+        0.8824074074074074,
+        0.9864583333333333,
+        0.924074074074074
+      ],
+      "template": "ui/998a4fd2fb1ea794a9fb164edfc62059c0be5cabaf303b539086ecce2b0f5389.webp",
+      "max_distance": 0.084
+    },
+    "g244_guojia_selected": {
+      "region": [
+        0.8791666666666667,
+        0.9740740740740741,
+        0.9833333333333333,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.068
+    },
+    "g244_huishi_choice_six_seven": {
+      "region": [
+        0.07708333333333334,
+        0.7555555555555555,
+        0.275,
+        0.8462962962962963
+      ],
+      "template": "ui/a6d4b6f49844d9e65d4ea8d13dc345a5f8c3a05b1902f0c89f228a234a8893d0.webp",
+      "max_distance": 0.081,
+      "alternates": [
+        {
+          "template": "ui/g244_six_seven_new.png",
+          "max_distance": 0.16
+        }
+      ]
+    },
+    "g244_huishi_confirm_start": {
+      "region": [
+        0.18072916666666666,
+        0.7111111111111111,
+        0.7708333333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/3e3eb07f2cfff6e7d4b94a1352ac57be49dbf4bf1bee918c071f9affaf6d7e83.webp",
+      "max_distance": 0.074
+    },
+    "g244_huishi_draw_four_button": {
+      "region": [
+        0.6640625,
+        0.825925925925926,
+        0.7489583333333333,
+        0.9009259259259259
+      ],
+      "template": "ui/f263f64eb42fd346b72ff8a1695380f613e96befbb87c5fcba6e8f937a6d607b.webp",
+      "max_distance": 0.077
+    },
+    "g244_huishi_draw_four_orange_confirm": {
+      "region": [
+        0.3828125,
+        0.6092592592592593,
+        0.5572916666666666,
+        0.7111111111111111
+      ],
+      "template": "ui/f8e285a40049fdd43a53b8278c0ea71f025b686e61d1a4665be78f98ec3ec3fa.webp",
+      "max_distance": 0.09
+    },
+    "g244_huishi_draw_four_target_prompt": {
+      "region": [
+        0.240625,
+        0.7111111111111111,
+        0.7958333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/58b3310e1a8ae2deff77611ef0db8efee7309117db2ded07232dba380a14419e.webp",
+      "max_distance": 0.075
+    },
+    "g244_huishi_judgment_button": {
+      "region": [
+        0.7651041666666667,
+        0.8277777777777777,
+        0.8473958333333333,
+        0.8981481481481481
+      ],
+      "template": "ui/e7baa51e983250fa07bc759b74015958864c52ddec26659bf086c74a6dabd925.webp",
+      "max_distance": 0.078
+    },
+    "g244_huishi_judgment_title": {
+      "region": [
+        0.4484375,
+        0.15925925925925927,
+        0.5598958333333334,
+        0.23425925925925925
+      ],
+      "template": "ui/e3890e6e64edec2894a290ea19dbc8bbb748e0b3cedd3d31e8f56d6852a393e7.webp",
+      "max_distance": 0.075
+    },
+    "g244_huishi_keep_or_give_label": {
+      "region": [
+        0.3463541666666667,
+        0.7111111111111111,
+        0.6552083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/1b55750e2e260f3fe9e610df7e03b3a64c31fef8466a2f46b8b4be308b8092ea.webp",
+      "max_distance": 0.069
+    },
+    "g244_judge_club6_slash": {
+      "region": [
+        0.4765625,
+        0.26296296296296295,
+        0.5645833333333333,
+        0.4398148148148148
+      ],
+      "template": "ui/0aa88e24f0ad8aeeac027b3fb8bb155c7d0798c78201ca3233f9a3f98f9fc80c.webp",
+      "max_distance": 0.074
+    },
+    "g244_jushou_after_horse_lost": {
+      "region": [
+        0.065625,
+        0.42407407407407405,
+        0.17083333333333334,
+        0.5231481481481481
+      ],
+      "template": "ui/e6e04f18a42cf188246a0885dd6b46088cbd52e375d4b265c8430bf4b9954c69.webp",
+      "max_distance": 0.086
+    },
+    "g244_jushou_defeated": {
+      "region": [
+        0.07291666666666667,
+        0.2759259259259259,
+        0.1546875,
+        0.5027777777777778
+      ],
+      "template": "ui/03b4dc8dda993b424353158240409afa780f6476aca821d2f83ae5cc1b7d51e2.webp",
+      "max_distance": 0.089
+    },
+    "g244_jushou_diamond_a_crossbow": {
+      "region": [
+        0.1234375,
+        0.5101851851851852,
+        0.20989583333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/6b1441db044e5ffdef9e27cf6504b0dad3b383faab9152eefbce52121f1d18b0.webp",
+      "max_distance": 0.078
+    },
+    "g244_jushou_dying_club4_slash": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.48385416666666664,
+        0.4583333333333333
+      ],
+      "template": "ui/51ada1ab8d3201966ad7f6ea29cce060ccf3c3d1c3f3fa901239fd9f13812a1a.webp",
+      "max_distance": 0.038
+    },
+    "g244_jushou_dying_club5_slash": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.48385416666666664,
+        0.4583333333333333
+      ],
+      "template": "ui/564e5c95f390d1a96060e77bc6624a7ec029a3c50120c442448057ac05619b4d.webp",
+      "max_distance": 0.038
+    },
+    "g244_jushou_keep_diamond3_jink": {
+      "region": [
+        0.16875,
+        0.2601851851851852,
+        0.20572916666666666,
+        0.4351851851851852
+      ],
+      "template": "ui/4f070e7ceaec455e0aac45b7a9ba96cb4837c74654906796558c360a1a0b7646.webp",
+      "max_distance": 0.078
+    },
+    "g244_jushou_lightning_cancel_prompt": {
+      "region": [
+        0.27708333333333335,
+        0.5685185185185185,
+        0.6588541666666666,
+        0.6157407407407407
+      ],
+      "template": "ui/aceb68a40848a6f7c33bba0d2c7078c2b6f7071df97995de64ef6ede3c00eb1c.webp",
+      "max_distance": 0.084
+    },
+    "g244_jushou_lightning_judgment": {
+      "region": [
+        0.3489583333333333,
+        0.1824074074074074,
+        0.4427083333333333,
+        0.4009259259259259
+      ],
+      "template": "ui/69ab28d83156533a21cd941f0dcf13b9330cd03e3fabc165ae9b31a912a9d8dd.webp",
+      "max_distance": 0.076
+    },
+    "g244_jushou_needs_one_peach": {
+      "region": [
+        0.3651041666666667,
+        0.7083333333333334,
+        0.5953125,
+        0.7425925925925926
+      ],
+      "template": "ui/238fd67538502de7beb502bbafce298236a11bf589dfca08c45ebace274885eb.webp",
+      "max_distance": 0.068
+    },
+    "g244_jushou_selected": {
+      "region": [
+        0.05677083333333333,
+        0.5055555555555555,
+        0.17395833333333333,
+        0.5472222222222223
+      ],
+      "selected_glow": 0.086
+    },
+    "g244_jushou_sibei_induced_second_dying_log": {
+      "region": [
+        0.35208333333333336,
+        0.3388888888888889,
+        0.6552083333333333,
+        0.37777777777777777
+      ],
+      "template": "ui/33723129427b090d07db1207fb0cd57977b4471ae6b75919ec23d9bd9bb4b380.webp",
+      "max_distance": 0.083
+    },
+    "g244_keep_judged_cards_for_ourselves": {
+      "region": [
+        0.5177083333333333,
+        0.612037037037037,
+        0.6598958333333333,
+        0.687037037037037
+      ],
+      "template": "ui/aea323d892aab54c55f6de6f53ed7359076d5ba93b670aa1e261dfba05cf8f6d.webp",
+      "max_distance": 0.076
+    },
+    "g244_lightning_dialog_cancel": {
+      "region": [
+        0.6026041666666667,
+        0.4527777777777778,
+        0.6916666666666667,
+        0.512962962962963
+      ],
+      "template": "ui/9868da0dc7de3e7a3cb7aa8fc39f76e8b158b7bb1b41c7af079a302e74a42eaa.webp",
+      "max_distance": 0.069
+    },
+    "g244_lord_yiji_needs_peach": {
+      "region": [
+        0.34010416666666665,
+        0.7111111111111111,
+        0.6083333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/61e75179490bc9e4870d5817a4a82402000b7a2dfd72eea520354aad6a75bb33.webp",
+      "max_distance": 0.069
+    },
+    "g244_nullification_on_self": {
+      "region": [
+        0.359375,
+        0.7111111111111111,
+        0.5848958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/64cf6408a720f81a56c0432f53f461cdc9450e84b1b94a4e3988c8e92e502687.webp",
+      "max_distance": 0.069
+    },
+    "g244_nullification_on_self_step2_0231": {
+      "region": [
+        0.19010416666666666,
+        0.7175925925925926,
+        0.7609375,
+        0.7444444444444445
+      ],
+      "template": "ui/123e89b4e41becab313e1460e24ac2950cf3c149c072a2c8475f8a8d14586173.webp",
+      "max_distance": 0.084
+    },
+    "g244_savage_ask_for_slash": {
+      "region": [
+        0.309375,
+        0.7111111111111111,
+        0.6494791666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/a2167c37c5acdc33da645e7139afb1363abb403799a91bf82b5ec5eb9d95895a.webp",
+      "max_distance": 0.066
+    },
+    "g244_savage_fills_next_slot_after_club3": {
+      "region": [
+        0.490625,
+        0.7601851851851852,
+        0.5854166666666667,
+        0.8435185185185186
+      ],
+      "template": "ui/4b985197487a64e06c6ba3b2a068716a9b50c42c28b76f4b6dccd24458082cd5.webp",
+      "max_distance": 0.072
+    },
+    "g244_savage_fills_next_slot_after_club6": {
+      "region": [
+        0.17708333333333334,
+        0.7601851851851852,
+        0.26927083333333335,
+        0.8518518518518519
+      ],
+      "template": "ui/cc4c3dd02bd48b930a8be4a32ddbb957ebe66e20ffb9b25496c7830757c98cc4.webp",
+      "max_distance": 0.071
+    },
+    "g244_savage_nullification_on_cai_yong": {
+      "region": [
+        0.36354166666666665,
+        0.7111111111111111,
+        0.6026041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/9c24749cd7b44aec5c0d1f68f6f725df86286de69eb032bbba15c6cee3e76b70.webp",
+      "max_distance": 0.071
+    },
+    "g244_savage_nullification_on_lord_yiji": {
+      "region": [
+        0.3651041666666667,
+        0.7111111111111111,
+        0.5890625,
+        0.7425925925925926
+      ],
+      "template": "ui/86d06d5a38a398207ae02822f453453f52927d2115cac2e5af99f2a9a477a6ea.webp",
+      "max_distance": 0.07
+    },
+    "g244_savage_nullification_on_lord_yiji_live0614e": {
+      "region": [
+        0.23385416666666667,
+        0.7157407407407408,
+        0.765625,
+        0.7472222222222222
+      ],
+      "template": "ui/3e6d27bc170597d8155b529dd38eb4c1ef2c10a193381766f00a3e92f3295a42.webp",
+      "max_distance": 0.084
+    },
+    "g244_second_nullification_on_self": {
+      "region": [
+        0.359375,
+        0.7111111111111111,
+        0.5848958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/0b9b2338d257cc308fa2983603906d04aca1aeb00316dc310225f9786b60b3c4.webp",
+      "max_distance": 0.053
+    },
+    "g244_second_savage_nullification_on_lord_yiji": {
+      "region": [
+        0.3651041666666667,
+        0.7111111111111111,
+        0.5890625,
+        0.7425925925925926
+      ],
+      "template": "ui/63f886f5244d2901a43a1d2d869acb43b066e1506ebb106ef2409bf3ac0d8e34.webp",
+      "max_distance": 0.07
+    },
+    "g244_small_judgment_repeat_button": {
+      "region": [
+        0.4427083333333333,
+        0.5231481481481481,
+        0.5541666666666667,
+        0.5990740740740741
+      ],
+      "template": "ui/25cdd2b97d2b03ca833b9a4f667e541181a5aa1e4c3194d33cc838de4f0b967f.webp",
+      "max_distance": 0.079
+    },
+    "g244_snatch_jushou_panel": {
+      "region": [
+        0.41770833333333335,
+        0.15092592592592594,
+        0.6026041666666667,
+        0.20833333333333334
+      ],
+      "template": "ui/20148ade747409fe9e79733fcbdd26a8678cfae1091134e64f53d2060870d394.webp",
+      "max_distance": 0.079
+    },
+    "g244_spade7_savage_rank": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.4822916666666667,
+        0.4527777777777778
+      ],
+      "template": "ui/4f7878bb2554faf8de8f092700a2f067f46e5bfd875258d12a6340e8b5541d12.webp",
+      "max_distance": 0.051
+    },
+    "g244_spade7_savage_rank_live0614e": {
+      "region": [
+        0.459375,
+        0.4,
+        0.5401041666666667,
+        0.5888888888888889
+      ],
+      "template": "ui/ba42cf5b3930043c8bf993ad2441f43bf60848304283f3c475c915a9d688d686.webp",
+      "max_distance": 0.084
+    },
+    "g244_spade_k_savage_on_table": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.48072916666666665,
+        0.46111111111111114
+      ],
+      "template": "ui/c3f6441f5000c98956df32f23785716e885cbcb312bda23df183d7e7a39cd405.webp",
+      "max_distance": 0.038
+    },
+    "g244_spade_q_nullification_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.16979166666666667,
+        0.8074074074074075
+      ],
+      "template": "ui/b3b7cb5f76c74a6e2bcb263a5ca70c16374a926910722d5d3dcd3bc4d8b204a7.webp",
+      "max_distance": 0.072
+    },
+    "g244_tianyi_grant_zuoxing_to_one": {
+      "text": [
+        "佐幸"
+      ],
+      "region": [
+        0.5786458333333333,
+        0.7055555555555556,
+        0.6541666666666667,
+        0.7564814814814815
+      ],
+      "scale": 1.7
+    },
+    "g244_victory_stage_244": {
+      "region": [
+        0.54375,
+        0.16111111111111112,
+        0.9234375,
+        0.42407407407407405
+      ],
+      "template": "ui/71f94032a2892867c63ec19157c06de65dd168c0f42a3c9fcb397f759821dac1.webp",
+      "max_distance": 0.086
+    },
+    "g244_virtual_dismantle_no_suit": {
+      "region": [
+        0.6953125,
+        0.7296296296296296,
+        0.7864583333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/125c1ab42c3691e5ea1b938517a51d4347b7a70dcf1eed3dbdb8143c9b7c7b4c.webp",
+      "max_distance": 0.072
+    },
+    "g244_xinying_spade7_step2_0231": {
+      "region": [
+        0.0453125,
+        0.3824074074074074,
+        0.16979166666666667,
+        0.4203703703703704
+      ],
+      "template": "ui/754ea166f204195f5643cc7e4faec6d999ab8bc7e69f82f1cb736d359a855357.webp",
+      "max_distance": 0.084
+    },
+    "g244_zuoxing_button": {
+      "region": [
+        0.7651041666666667,
+        0.7398148148148148,
+        0.8473958333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/06a337899797a7e595436f6d5aae5d82a830b645064ffd24efb56a17f130dca2.webp",
+      "max_distance": 0.078
+    },
+    "g244_zuoxing_dismantle_choice": {
+      "region": [
+        0.3932291666666667,
+        0.31296296296296294,
+        0.49114583333333334,
+        0.3907407407407407
+      ],
+      "template": "ui/749f400ba9279aea81321aac220c3e6e11b5bb906599e93ff6ebdc353d371e7f.webp",
+      "max_distance": 0.078
+    },
+    "g244_zuoxing_virtual_dismantle_target_prompt": {
+      "region": [
+        0.30520833333333336,
+        0.7111111111111111,
+        0.7067708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/4163a8a5c5d196c57ff2ac232ac5bef6062b709a039034d98beb2687dc3f9104.webp",
+      "max_distance": 0.076
+    },
+    "g244_zuoxing_virtual_trick_picker": {
+      "region": [
+        0.44583333333333336,
+        0.20833333333333334,
+        0.5645833333333333,
+        0.28888888888888886
+      ],
+      "template": "ui/f58934f3b1c5b97ed23ead1f1fc79f1fbeef3de5df201003b5b69f429ea2c031.webp",
+      "max_distance": 0.079
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g244_room_flat_1_8": {
+      "hand_slot_ready": {
+        "count": 8,
+        "slot": 1,
+        "layout": "narrow"
+      }
+    },
+    "g244_room_flat_8_8": {
+      "hand_slot_ready": {
+        "count": 8,
+        "slot": 8,
+        "layout": "narrow"
+      }
+    },
+    "g244_room_up_8_8": {
+      "hand_slot_selected": {
+        "count": 8,
+        "slot": 8,
+        "layout": "narrow"
+      }
+    },
+    "g244_room_flat_2_7": {
+      "hand_slot_ready": {
+        "count": 7,
+        "slot": 2,
+        "layout": "narrow"
+      }
+    },
+    "g244_room_flat_2_6": {
+      "hand_slot_ready": {
+        "count": 6,
+        "slot": 2,
+        "layout": "narrow"
+      }
+    },
+    "g244_room_flat_2_5": {
+      "hand_slot_ready": {
+        "count": 5,
+        "slot": 2,
+        "layout": "standard"
+      }
+    },
+    "g244_room_flat_2_4": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 2,
+        "layout": "standard"
+      }
+    },
+    "g244_room_flat_2_3": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 2,
+        "layout": "standard"
+      }
+    },
+    "g244_room_flat_2_2": {
+      "hand_slot_ready": {
+        "count": 2,
+        "slot": 2,
+        "layout": "standard"
+      }
+    },
+    "table_picker_plus_one_overlap_present": {
+      "region": [
+        0.346875,
+        0.5,
+        0.3645833333333333,
+        0.5462962962962963
+      ],
+      "min_brightness": 0.54
+    },
+    "table_picker_weapon_overlap_present": {
+      "region": [
+        0.13541666666666666,
+        0.5,
+        0.15364583333333334,
+        0.5462962962962963
+      ],
+      "min_brightness": 0.54
+    }
+  },
+  "actions": [
+    {
+      "label": "取消沮授闪电判定前的无懈，保留梅花Q",
+      "timeout": 26,
+      "settle": 0,
+      "tap": "judgment_upper_cancel",
+      "expect": [
+        "judgment_countdown",
+        "judgment_upper_cancel"
+      ],
+      "auxiliary": [
+        "g244_lightning_dialog_cancel",
+        "g244_jushou_lightning_judgment",
+        "g244_jushou_lightning_cancel_prompt"
+      ]
+    },
+    {
+      "label": "第一张黑桃7南蛮命中自己前取消无懈",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_first_savage_and_previous_lightning",
+        "g244_nullification_on_self",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g244_first_savage_and_previous_lightning_step2_0231",
+          "g244_nullification_on_self_step2_0231",
+          "battle_active_confirm",
+          "g244_xinying_spade7_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "第一张南蛮要求自己出杀时取消",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_spade7_savage_rank",
+        "g244_savage_ask_for_slash",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "guide_cancel",
+          "g244_spade7_savage_rank_live0614e",
+          "g244_savage_nullification_on_lord_yiji_live0614e",
+          "battle_active_confirm",
+          "g244_club_q_nullification_raised_live0614e"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一张南蛮指向右侧界伊籍时保留无懈",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_spade7_savage_rank",
+        "g244_savage_nullification_on_lord_yiji",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g244_spade7_savage_rank_live0614e",
+          "g244_savage_nullification_on_lord_yiji_live0614e",
+          "battle_active_confirm",
+          "g244_club_q_nullification_raised_live0614e"
+        ]
+      ]
+    },
+    {
+      "label": "界伊籍第一次求桃取消，等待他的自救",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_lord_yiji_needs_peach",
+        "g244_spade7_savage_rank",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "第一张南蛮指向蔡邕时取消无懈，保留给下一轮",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_savage_nullification_on_cai_yong",
+        "g244_spade7_savage_rank",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "第二张黑桃K南蛮指向自己时取消无懈",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_second_nullification_on_self",
+        "g244_spade_k_savage_on_table",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第二张南蛮要求自己出杀时取消",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_spade_k_savage_on_table",
+        "g244_savage_ask_for_slash",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "黑桃K南蛮指向右侧界伊籍时确认自动选中的黑桃Q无懈",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g244_spade_k_savage_on_table",
+        "g244_second_savage_nullification_on_lord_yiji",
+        "g244_spade_q_nullification_selected"
+      ]
+    },
+    {
+      "label": "天翊觉醒后点右下自己获得佐幸",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9291666666666667,
+        0.8277777777777777
+      ],
+      "expect": [
+        "battle_countdown",
+        "g244_tianyi_grant_zuoxing_to_one",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g244_tianyi_grant_zuoxing_to_one",
+        "g244_guojia_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对自己已框选，确认自己获得佐幸",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g244_tianyi_grant_zuoxing_to_one",
+        "g244_guojia_selected"
+      ]
+    },
+    {
+      "label": "发动位于下排左边的辉逝",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g244_huishi_draw_four_button",
+      "expect": [
+        "g244_huishi_draw_four_button",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_zuoxing_button"
+      ]
+    },
+    {
+      "label": "在辉逝摸四张牌的窗口选神郭嘉自己",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9291666666666667,
+        0.8277777777777777
+      ],
+      "expect": [
+        "g244_huishi_draw_four_target_prompt",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g244_huishi_draw_four_target_prompt",
+        "g244_huishi_draw_four_orange_confirm",
+        "g244_guojia_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认辉逝给自己摸梅花2至梅花5的四张杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g244_huishi_draw_four_orange_confirm",
+      "expect": [
+        "g244_huishi_draw_four_orange_confirm",
+        "g244_huishi_draw_four_target_prompt",
+        "g244_guojia_selected"
+      ]
+    },
+    {
+      "label": "发动下排右侧的慧识判定",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g244_huishi_judgment_button",
+      "expect": [
+        "g244_huishi_judgment_button",
+        "g244_club2_slash_drawn",
+        "g244_club5_slash_drawn",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认开始慧识判定",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g244_huishi_confirm_start"
+      ]
+    },
+    {
+      "label": "判出梅花6杀后确认再判一次",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "judgment_lower_confirm",
+      "judgment_countdown": "first",
+      "expect": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm"
+      ],
+      "auxiliary": [
+        "g244_small_judgment_repeat_button",
+        "g244_huishi_judgment_title",
+        "g244_judge_club6_slash"
+      ]
+    },
+    {
+      "label": "点击右侧留给自己，留下判出的梅花6和梅花7杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g244_keep_judged_cards_for_ourselves",
+      "expect": [
+        "g244_keep_judged_cards_for_ourselves",
+        "g244_huishi_keep_or_give_label",
+        "g244_huishi_choice_six_seven"
+      ]
+    },
+    {
+      "label": "两张新杀到手后发动佐幸打开锦囊列表",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g244_zuoxing_button",
+      "expect": [
+        "g244_zuoxing_button",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g244_club7_slash_leftmost_after_judgments",
+        "g244_club6_slash_second_after_judgments"
+      ]
+    },
+    {
+      "label": "佐幸选上排第二个过河拆桥",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.44479166666666664,
+        0.3509259259259259
+      ],
+      "expect": [
+        "g244_zuoxing_picker_countdown",
+        "g244_dismantle_choice_available"
+      ],
+      "auxiliary": [
+        "g244_zuoxing_dismantle_choice",
+        "g244_zuoxing_virtual_trick_picker"
+      ]
+    },
+    {
+      "label": "虚拟过河拆桥指定左侧沮授",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.375
+      ],
+      "expect": [
+        "g244_zuoxing_virtual_dismantle_target_prompt",
+        "g244_virtual_dismantle_no_suit",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g244_zuoxing_virtual_dismantle_target_prompt",
+        "g244_virtual_dismantle_no_suit",
+        "g244_jushou_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对沮授已框选后确认过河拆桥",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g244_zuoxing_virtual_dismantle_target_prompt",
+        "g244_virtual_dismantle_no_suit",
+        "g244_jushou_selected"
+      ]
+    },
+    {
+      "label": "只拆沮授的黑桃5绝影，保留他的方片A诸葛连弩",
+      "timeout": 20,
+      "settle": 0,
+      "expect": [
+        "table_picker_timer",
+        "table_picker_plus_one_overlap_present",
+        "g244_weapon_tile_available"
+      ],
+      "auxiliary": [
+        "g244_black5_jueying_in_jushou_equip",
+        "g244_dismantle_jushou_panel",
+        "g244_crossbow_available_to_snatch_later"
+      ],
+      "tap": [
+        0.353125,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "plus_one",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "将方片3顺手牵羊拖到左侧沮授",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.1125,
+          0.375
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.10520833333333333,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_1_8"
+      ],
+      "auxiliary": [
+        "g244_diamond3_snatch_ready",
+        "g244_jushou_after_horse_lost"
+      ],
+      "fixed_hand_slot": {
+        "count": 8,
+        "slot": 1,
+        "layout": "narrow"
+      },
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "将方片3顺手牵羊拖到左侧沮授",
+        "count": 8,
+        "slot": 1,
+        "card": "方块3顺手牵羊",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "narrow",
+        "players": 4
+      }
+    },
+    {
+      "label": "只取沮授装备区方片A诸葛连弩，保留其手里的闪",
+      "timeout": 20,
+      "settle": 0,
+      "expect": [
+        "table_picker_timer",
+        "table_picker_weapon_overlap_present"
+      ],
+      "auxiliary": [
+        "g244_jushou_diamond_a_crossbow",
+        "g244_snatch_jushou_panel",
+        "g244_jushou_keep_diamond3_jink"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "weapon",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择刚取来的方片A诸葛连弩",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g244_room_flat_8_8",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_8_8"
+      ],
+      "auxiliary": [
+        "g244_diamond_a_crossbow_in_hand"
+      ]
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g244_room_up_8_8"
+      ]
+    },
+    {
+      "label": "梅花2杀先拖到沮授，让他耗去方片3闪",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.1125,
+          0.375
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.18541666666666667,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_2_7"
+      ],
+      "auxiliary": [
+        "g244_club2_slash_ready",
+        "g244_guojia_own_crossbow"
+      ],
+      "fixed_hand_slot": {
+        "count": 7,
+        "slot": 2,
+        "layout": "narrow"
+      },
+      "recorded_hand_slot": {
+        "step": 28,
+        "label": "梅花2杀先拖到沮授，让他耗去方片3闪",
+        "count": 7,
+        "slot": 2,
+        "card": "梅花2杀",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "narrow",
+        "players": 4
+      }
+    },
+    {
+      "label": "梅花3杀拖到左侧沮授",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.1125,
+          0.375
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.20104166666666667,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_2_6"
+      ],
+      "auxiliary": [
+        "g244_club3_slash_ready",
+        "g244_guojia_own_crossbow"
+      ],
+      "fixed_hand_slot": {
+        "count": 6,
+        "slot": 2,
+        "layout": "narrow"
+      },
+      "recorded_hand_slot": {
+        "step": 29,
+        "label": "梅花3杀拖到左侧沮授",
+        "count": 6,
+        "slot": 2,
+        "card": "梅花3杀",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "narrow",
+        "players": 4
+      }
+    },
+    {
+      "label": "梅花4杀拖到左侧沮授，等求桃",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.1125,
+          0.375
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.20729166666666668,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_2_5"
+      ],
+      "auxiliary": [
+        "g244_club4_slash_ready",
+        "g244_guojia_own_crossbow",
+        "g244_savage_fills_next_slot_after_club3"
+      ],
+      "fixed_hand_slot": {
+        "count": 5,
+        "slot": 2,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 30,
+        "label": "梅花4杀拖到左侧沮授，等求桃",
+        "count": 5,
+        "slot": 2,
+        "card": "梅花4杀",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "取消梅花4杀后沮授的求桃，等蔡邕救援",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_jushou_needs_one_peach",
+        "g244_jushou_dying_club4_slash",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "他被蔡邕救起后用梅花5杀打沮授",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.1125,
+          0.375
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.20729166666666668,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_2_4"
+      ],
+      "auxiliary": [
+        "g244_club5_slash_ready",
+        "g244_guojia_own_crossbow"
+      ],
+      "fixed_hand_slot": {
+        "count": 4,
+        "slot": 2,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 32,
+        "label": "他被蔡邕救起后用梅花5杀打沮授",
+        "count": 4,
+        "slot": 2,
+        "card": "梅花5杀",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "取消梅花5杀伤害后的第一次求桃",
+      "timeout": 20,
+      "settle": 1.8,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_jushou_needs_one_peach",
+        "g244_jushou_dying_club5_slash",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "矢北额外失去体力后再取消沮授的求桃",
+      "timeout": 35,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_jushou_needs_one_peach",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g244_jushou_defeated",
+        "g244_club6_slash_ready",
+        "battle_idle"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g244_jushou_sibei_induced_second_dying_log",
+        "g244_club5_table_shift_after_peach"
+      ]
+    },
+    {
+      "label": "沮授阵亡后，梅花6杀拖到正上方蔡邕引出闪",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.5,
+          0.17222222222222222
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.20729166666666668,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_2_3"
+      ],
+      "auxiliary": [
+        "g244_club6_slash_ready",
+        "g244_jushou_defeated",
+        "g244_guojia_own_crossbow"
+      ],
+      "fixed_hand_slot": {
+        "count": 3,
+        "slot": 2,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 35,
+        "label": "沮授阵亡后，梅花6杀拖到正上方蔡邕引出闪",
+        "count": 3,
+        "slot": 2,
+        "card": "梅花6杀",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "梅花7杀再次拖到正上方蔡邕",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.5,
+          0.17222222222222222
+        ],
+        "milliseconds": 470,
+        "start": [
+          0.20729166666666668,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g244_room_flat_2_2"
+      ],
+      "auxiliary": [
+        "g244_club7_slash_ready",
+        "g244_jushou_defeated",
+        "g244_guojia_own_crossbow",
+        "g244_savage_fills_next_slot_after_club6"
+      ],
+      "fixed_hand_slot": {
+        "count": 2,
+        "slot": 2,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 36,
+        "label": "梅花7杀再次拖到正上方蔡邕",
+        "count": 2,
+        "slot": 2,
+        "card": "梅花7杀",
+        "note": "官服续跑实机核对牌序和槽位",
+        "layout": "standard",
+        "players": 4
+      }
+    },
+    {
+      "label": "取消蔡邕求桃，保留南蛮入侵并等待胜利",
+      "timeout": 35,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g244_cai_yong_needs_one_peach",
+        "g244_jushou_defeated",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g244_jushou_defeated",
+          "g244_cai_yong_defeated"
+        ],
+        [
+          "g244_victory_stage_244"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

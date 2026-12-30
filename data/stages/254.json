@@ -1,0 +1,983 @@
+{
+  "stage": 254,
+  "title": "淳朴严训",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=54",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "s254_battle_victory": {
+      "region": [
+        0.3489583333333333,
+        0.125,
+        0.6510416666666666,
+        0.3675925925925926
+      ],
+      "template": "ui/ca8363ca95b9ac161893d697199df38618a4311e3e46c93622b5a544ce9183a2.webp",
+      "max_distance": 0.128
+    },
+    "s254_chain_target_or_recast_prompt": {
+      "region": [
+        0.2640625,
+        0.7157407407407408,
+        0.6916666666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/b604e912fd72194201265043dcfc4335978384a801a63fb30c4d428f813e5a6a.webp",
+      "max_distance": 0.084
+    },
+    "s254_cuike_card_panel": {
+      "region": [
+        0.4546875,
+        0.12777777777777777,
+        0.5572916666666666,
+        0.18981481481481483
+      ],
+      "template": "ui/38c800d8bbf246970109135811accacbf747d0f4e104fb14f8c1355141df3aee.webp",
+      "max_distance": 0.09
+    },
+    "s254_cuike_chain_and_discard_prompt": {
+      "region": [
+        0.23125,
+        0.7157407407407408,
+        0.5161458333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/80444a8dad39526515591c2aa00461547dc6cf06dbcc8203a47c4aaa7f19c457.webp",
+      "max_distance": 0.084
+    },
+    "s254_diamond3_snatch_after_horse_removed": {
+      "region": [
+        0.28229166666666666,
+        0.7601851851851852,
+        0.3572916666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/f6e157e4544b965abfc2ea7655ff739498bc614e6a766a6d9769e39233fad9f5.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond3_snatch_at_distance": {
+      "region": [
+        0.38645833333333335,
+        0.7601851851851852,
+        0.4609375,
+        0.8148148148148148
+      ],
+      "template": "ui/043f4cd8dba80b3a79ef36ab1d688ddb7e79df74712378c137acd7c42a5d595c.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond3_snatch_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3572916666666667,
+        0.7944444444444444
+      ],
+      "template": "ui/d747b325a65d5acff7ec8186d8f8197d50a2f6de6b4581eb5c6b6ec8be39691a.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond_2_jink_both_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7398148148148148,
+        0.14895833333333333,
+        0.7944444444444444
+      ],
+      "template": "ui/af1c67eb6c09ad4baf85533e88eabd7ef80a5cc822ce18813758ded6de9e9ae5.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond_2_jink_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.14895833333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/70228b804804b46c0abf39c9f25426e3f8c3812526fd0b97cc4f4408882af0ba.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond_j_jink_both_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.253125,
+        0.7944444444444444
+      ],
+      "template": "ui/f997b93f3f1c0741525692c2beb0a644c1933daac8ea2f18041428ea9f666342.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond_j_jink_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.253125,
+        0.7944444444444444
+      ],
+      "template": "ui/7eadf2be51dca6818b8160d3f189d645d74aa4e3ecb52be9df8c06a3227a4c10.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamond_j_jink_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7601851851851852,
+        0.253125,
+        0.8148148148148148
+      ],
+      "template": "ui/2b8b361ee1550b6c0aeb662abffc43eca8ba9762cbf64c0b90a62b66eb0c7e9a.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamonda_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7398148148148148,
+        0.14895833333333333,
+        0.7944444444444444
+      ],
+      "template": "ui/312b4e3eaf2e84931fb91f9d09fdb161e8517303f4bd6da56d2ecc15ece88610.webp",
+      "max_distance": 0.066
+    },
+    "s254_diamonda_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.14895833333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/2ee59614bdf1b52394a36c6a059c6837beb689edb75f25f14d7a6ee5eb7e22d4.webp",
+      "max_distance": 0.066
+    },
+    "s254_duel_target_prompt": {
+      "region": [
+        0.23333333333333334,
+        0.7157407407407408,
+        0.75625,
+        0.7444444444444445
+      ],
+      "template": "ui/0a2ce54eb7906b65e4b7e022039c3d05bdb4ae50321acd91fb3b42fb468e2e08.webp",
+      "max_distance": 0.083
+    },
+    "s254_ex_nihilo_prompt": {
+      "region": [
+        0.39166666666666666,
+        0.7157407407407408,
+        0.6083333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/ca0069c38393fd54307ab4e47c57b1ba3c1572a9fdf5d339cbf0190bba9fc3fe.webp",
+      "max_distance": 0.085
+    },
+    "s254_heart6_indulgence_in_judgment": {
+      "region": [
+        0.6026041666666667,
+        0.47962962962962963,
+        0.6911458333333333,
+        0.7083333333333334
+      ],
+      "template": "ui/cbb39630f6cf063767a2f7bfa1178050cd48a279f1d3ae87f4ce379c00d8a43a.webp",
+      "max_distance": 0.084
+    },
+    "s254_heart7_ex_nihilo_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3572916666666667,
+        0.7944444444444444
+      ],
+      "template": "ui/bc388cba7a27bc80b5d81530240e70511119828d02a2334bb96caabd8a4d918a.webp",
+      "max_distance": 0.066
+    },
+    "s254_heart7_ex_nihilo_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7601851851851852,
+        0.3572916666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/95ff60a4d0b795af50925f42c476c0b5fa5335509204a3115f1200630d3de86b.webp",
+      "max_distance": 0.066
+    },
+    "s254_heartk_claw_horse_remains": {
+      "region": [
+        0.32708333333333334,
+        0.47962962962962963,
+        0.4239583333333333,
+        0.7027777777777777
+      ],
+      "template": "ui/1a41a17ff7ac48c5bda656db8b93f9ade45033aed6df22023d42e83495b893cf.webp",
+      "max_distance": 0.091
+    },
+    "s254_heartk_claw_horse_remains_live0614f": {
+      "region": [
+        0.3385416666666667,
+        0.48148148148148145,
+        0.4276041666666667,
+        0.7064814814814815
+      ],
+      "template": "ui/4c62ff337d9a81ee8024ad0f60d55e823ac9bdad397551c20ff39b72706b3543.webp",
+      "max_distance": 0.084
+    },
+    "s254_landlord_lu_kang_dying": {
+      "region": [
+        0.3625,
+        0.7157407407407408,
+        0.6390625,
+        0.7444444444444445
+      ],
+      "template": "ui/5fc711dbe75b1fadc7ca2ffb3ed30ab3854135c1b411a06996057586e5b2e7c5.webp",
+      "max_distance": 0.071
+    },
+    "s254_landlord_not_zhanhuo_target": {
+      "region": [
+        0.3182291666666667,
+        0.11203703703703703,
+        0.35625,
+        0.26296296296296295
+      ],
+      "template": "ui/7eb887278fe4f08a7e41b174f00ba29b8ee55491771ce93460e563f3b2252957.webp",
+      "max_distance": 0.104
+    },
+    "s254_no_hand_after_spear_slash": {
+      "region": [
+        0.07864583333333333,
+        0.762962962962963,
+        0.1625,
+        0.8435185185185186
+      ],
+      "template": "ui/6a290d4701bab0aed62a80bc3efc44e7a588f5cbf8e465cbcf2ba1a090ac80fa.webp",
+      "max_distance": 0.084
+    },
+    "s254_play_phase": {
+      "region": [
+        0.37864583333333335,
+        0.7157407407407408,
+        0.615625,
+        0.7444444444444445
+      ],
+      "template": "ui/4d4314625b603cb9b5590d2975f3fbf5148b57664bd1ba766f2776bc50361930.webp",
+      "max_distance": 0.084
+    },
+    "s254_recast_button": {
+      "region": [
+        0.23333333333333334,
+        0.6222222222222222,
+        0.3302083333333333,
+        0.687037037037037
+      ],
+      "template": "ui/f72355365dc28838173f678d94935436f1eb028afa00ec34301868a6e989384b.webp",
+      "max_distance": 0.078
+    },
+    "s254_right_sun_ru_selected": {
+      "region": [
+        0.8572916666666667,
+        0.5074074074074074,
+        0.9953125,
+        0.5518518518518518
+      ],
+      "selected_glow": 0.061
+    },
+    "s254_snatch_choice_panel": {
+      "region": [
+        0.4265625,
+        0.15092592592592594,
+        0.5807291666666666,
+        0.21851851851851853
+      ],
+      "template": "ui/c1e0ff11f8dde3463ecbef527566541d625a8b858fbabbe843798317200fc294.webp",
+      "max_distance": 0.082
+    },
+    "s254_snatch_target_prompt": {
+      "region": [
+        0.3125,
+        0.7157407407407408,
+        0.6828125,
+        0.7444444444444445
+      ],
+      "template": "ui/99e92f7c8476b77d28d99c343637ad37ceb0e09e06ee97fc5a216b78e1dbd3f9.webp",
+      "max_distance": 0.084
+    },
+    "s254_spadej_iron_chain_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7398148148148148,
+        0.14895833333333333,
+        0.7944444444444444
+      ],
+      "template": "ui/4414f479d0cb896b4a4de48eee8c7d3d06a193765e9c52ab82f9409811c28720.webp",
+      "max_distance": 0.066
+    },
+    "s254_spadej_iron_chain_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.14895833333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/878f7ade7339f988bd2902211a59336a086b4919e22b1e38fa56c98c14c1962b.webp",
+      "max_distance": 0.066
+    },
+    "s254_spadeq_spear_only_card_of_sun_ru": {
+      "region": [
+        0.1203125,
+        0.25277777777777777,
+        0.2140625,
+        0.4685185185185185
+      ],
+      "template": "ui/25815875f588511c4429f97dd2f00af6bad14bf7dce2805be1f7050fe0fb383a.webp",
+      "max_distance": 0.091
+    },
+    "s254_spadeq_spear_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3572916666666667,
+        0.7944444444444444
+      ],
+      "template": "ui/5f7f93c6ee58b86e18ba233d8857aa375bba3b4d870854fb0e0a886d43cd8ed0.webp",
+      "max_distance": 0.066
+    },
+    "s254_spadeq_spear_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7601851851851852,
+        0.3572916666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/779a7be1024e58c0b7f580a1ef86ddee188713bed681765f72d945bfb85a53aa.webp",
+      "max_distance": 0.066
+    },
+    "s254_spear_equip_description": {
+      "region": [
+        0.30520833333333336,
+        0.7157407407407408,
+        0.6916666666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/f64b960c48094de0a2bd994509b37a5c14def5ef28d4d33fcd1d14ece38c13cf.webp",
+      "max_distance": 0.093
+    },
+    "s254_spear_skill_ready": {
+      "region": [
+        0.778125,
+        0.7425925925925926,
+        0.8369791666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/b7610440043a791efc9913997b693c50ca316a67f726ec78d95498b6250f799f.webp",
+      "max_distance": 0.11
+    },
+    "s254_spear_two_cards_prompt": {
+      "region": [
+        0.34010416666666665,
+        0.7157407407407408,
+        0.6598958333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/596245bc3302fc9d8a54ca908c23de4bd5408d55bf8e6397b25049140a18d1ae.webp",
+      "max_distance": 0.085
+    },
+    "s254_sun_ru_ancient_blade_equipped": {
+      "region": [
+        0.8895833333333333,
+        0.42685185185185187,
+        0.9880208333333333,
+        0.46574074074074073
+      ],
+      "template": "ui/3e9e493aa398f274cea7acb36b7e1576a0a96a9aeadf6a1110c3112928646054.webp",
+      "max_distance": 0.1,
+      "alternates": [
+        {
+          "region": [
+            0.885,
+            0.398,
+            0.988,
+            0.44
+          ],
+          "template": "ui/s254_sun_ru_blade_new.png",
+          "max_distance": 0.16
+        }
+      ]
+    },
+    "s254_sun_ru_claw_horse_discarded": {
+      "region": [
+        0.4588541666666667,
+        0.3962962962962963,
+        0.5411458333333333,
+        0.575925925925926
+      ],
+      "template": "ui/4f97abba079f538a676049e0dca1bd0cc42604bf11bbadbe41b1f476a6e9ab83.webp",
+      "max_distance": 0.087
+    },
+    "s254_sun_ru_identity_with_indulgence": {
+      "region": [
+        0.8661458333333333,
+        0.27870370370370373,
+        0.8895833333333333,
+        0.4064814814814815
+      ],
+      "template": "ui/2b7f00d2e0c982c75303a6e078256bc32222fc9e60e8c4db73e475262a2e92f1.webp",
+      "max_distance": 0.131
+    },
+    "s254_sun_ru_is_chained": {
+      "region": [
+        0.8645833333333334,
+        0.3277777777777778,
+        0.9791666666666666,
+        0.36203703703703705
+      ],
+      "template": "ui/f306ef73658f0085809b4014dd37c1ba2bb7d2bdb9476481d87a506da0a1f159.webp",
+      "max_distance": 0.107
+    },
+    "s254_upper_left_landlord_selected": {
+      "region": [
+        0.2598958333333333,
+        0.31296296296296294,
+        0.403125,
+        0.3592592592592593
+      ],
+      "selected_glow": 0.059
+    },
+    "s254_zhanhuo_discard_equipment_prompt": {
+      "region": [
+        0.20989583333333334,
+        0.7157407407407408,
+        0.7546875,
+        0.7444444444444445
+      ],
+      "template": "ui/0e199afcca76bf07c80fb293f3a1a633fac5336e43e69053a4245c978b09e832.webp",
+      "max_distance": 0.08
+    },
+    "s254_zhanhuo_red_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6222222222222222,
+        0.546875,
+        0.6953703703703704
+      ],
+      "template": "ui/aa7b01cf652f3b9ad7c2659f9b174d659af25210519a1b505b358585fb82417a.webp",
+      "max_distance": 0.085
+    },
+    "s254_zhanhuo_set_fire_prompt": {
+      "region": [
+        0.32135416666666666,
+        0.7157407407407408,
+        0.6817708333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/f864988d47782e1e3af9466c859678d6a7e49636641e04f1d31d3a223d46d109.webp",
+      "max_distance": 0.085
+    },
+    "s254_zhanhuo_skill_ready": {
+      "region": [
+        0.7755208333333333,
+        0.8388888888888889,
+        0.8338541666666667,
+        0.8907407407407407
+      ],
+      "template": "ui/e1fc81320426662aa913a5ca8f0b76257c43ee61b49a69543c10a21bbb2e327b.webp",
+      "max_distance": 0.1
+    },
+    "s254_native_cuike_ref": {
+      "region": [
+        0.6015625,
+        0.48333333333333334,
+        0.6927083333333334,
+        0.5444444444444444
+      ],
+      "template": "ui/7ae1051b7d398e8f20e2938241dcf2c0a4c19fc3646ee9084274e0ba9c40a378.webp",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_192519_60edc0",
+        "frame": "stage_254_last.png"
+      }
+    },
+    "s254_native_cuike_bar": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "s254_native_indulgence_full": {
+      "region": [
+        0.6588541666666666,
+        0.49444444444444446,
+        0.6828125,
+        0.5398148148148149
+      ],
+      "min_brightness": 0.57
+    },
+    "s254_native_horse_full": {
+      "region": [
+        0.3463541666666667,
+        0.5,
+        0.3645833333333333,
+        0.5462962962962963
+      ],
+      "min_brightness": 0.57
+    },
+    "s254_fixed_3_3_flat": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 3
+      }
+    },
+    "s254_fixed_3_3_up": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 3
+      }
+    },
+    "s254_fixed_1_4_flat": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 1
+      }
+    },
+    "s254_fixed_1_4_up": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 1
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "摧克点右侧队友孙茹为连环和弃牌对象",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9291666666666667,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s254_cuike_chain_and_discard_prompt",
+        "s254_sun_ru_identity_with_indulgence"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s254_cuike_chain_and_discard_prompt",
+        "s254_right_sun_ru_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认摧克对已选孙茹发动",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_cuike_chain_and_discard_prompt",
+        "s254_right_sun_ru_selected"
+      ]
+    },
+    {
+      "label": "弃孙茹判定区红桃6乐不思蜀，保留爪黄飞电",
+      "timeout": 20,
+      "settle": 0,
+      "expect": [
+        "s254_native_cuike_bar",
+        "s254_native_indulgence_full",
+        "s254_native_horse_full"
+      ],
+      "auxiliary": [
+        "s254_cuike_card_panel",
+        "s254_heart6_indulgence_in_judgment",
+        "s254_heartk_claw_horse_remains",
+        "s254_native_cuike_ref"
+      ],
+      "tap": [
+        0.6614583333333334,
+        0.5925925925925926
+      ],
+      "fixed_picker_slot": {
+        "area": "judgment",
+        "slot": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "3/3 红桃7无中生有",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "s254_fixed_3_3_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s254_fixed_3_3_flat"
+      ],
+      "auxiliary": [
+        "s254_play_phase",
+        "s254_heart7_ex_nihilo_ready"
+      ]
+    },
+    {
+      "label": "确认无中生有，核对摸到方块2闪和方块J闪",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_fixed_3_3_up"
+      ],
+      "auxiliary": [
+        "s254_heart7_ex_nihilo_raised",
+        "s254_ex_nihilo_prompt"
+      ]
+    },
+    {
+      "label": "1/4 黑桃J铁索连环",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "s254_fixed_1_4_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s254_fixed_1_4_flat"
+      ],
+      "auxiliary": [
+        "s254_play_phase",
+        "s254_spadej_iron_chain_ready"
+      ]
+    },
+    {
+      "label": "确认点击重铸，摸方块3顺手牵羊",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "s254_recast_button",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "s254_recast_button",
+        "s254_fixed_1_4_up"
+      ],
+      "auxiliary": [
+        "s254_spadej_iron_chain_raised",
+        "s254_chain_target_or_recast_prompt"
+      ]
+    },
+    {
+      "label": "1/4 方块A决斗",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "s254_fixed_1_4_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s254_fixed_1_4_flat"
+      ],
+      "auxiliary": [
+        "s254_play_phase",
+        "s254_diamonda_duel_ready",
+        "s254_diamond3_snatch_at_distance"
+      ]
+    },
+    {
+      "label": "决斗指定左上地主陆抗",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.32864583333333336,
+        0.17222222222222222
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "s254_fixed_1_4_up"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s254_fixed_1_4_up",
+        "s254_upper_left_landlord_selected"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "s254_diamonda_duel_raised",
+        "s254_duel_target_prompt"
+      ]
+    },
+    {
+      "label": "向左上地主陆抗确认决斗，等待扣血",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_fixed_1_4_up",
+        "s254_upper_left_landlord_selected"
+      ],
+      "auxiliary": [
+        "s254_diamonda_duel_raised",
+        "s254_duel_target_prompt"
+      ]
+    },
+    {
+      "label": "确认孙茹仍连环，发动绽火",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s254_zhanhuo_skill_ready",
+      "expect": [
+        "battle_idle",
+        "s254_play_phase",
+        "s254_zhanhuo_skill_ready",
+        "s254_sun_ru_is_chained"
+      ]
+    },
+    {
+      "label": "核对孙茹已自动选中，红色确定移除她的爪黄飞电",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s254_zhanhuo_red_confirm",
+      "expect": [
+        "s254_zhanhuo_red_confirm",
+        "s254_zhanhuo_discard_equipment_prompt",
+        "s254_right_sun_ru_selected"
+      ]
+    },
+    {
+      "label": "火伤对象自动为孙茹时确定，等待释衅防止伤害",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_zhanhuo_set_fire_prompt",
+        "s254_right_sun_ru_selected",
+        "s254_landlord_not_zhanhuo_target"
+      ]
+    },
+    {
+      "label": "3/3 方块3顺手牵羊",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "s254_fixed_3_3_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s254_fixed_3_3_flat"
+      ],
+      "auxiliary": [
+        "s254_play_phase",
+        "s254_diamond3_snatch_after_horse_removed",
+        "s254_sun_ru_claw_horse_discarded"
+      ]
+    },
+    {
+      "label": "确认唯一自动选中的孙茹，顺手牵羊",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_fixed_3_3_up",
+        "s254_right_sun_ru_selected"
+      ],
+      "auxiliary": [
+        "s254_diamond3_snatch_raised",
+        "s254_snatch_target_prompt"
+      ]
+    },
+    {
+      "label": "在顺手面板取孙茹唯一的黑桃Q丈八蛇矛",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s254_spadeq_spear_only_card_of_sun_ru",
+      "expect": [
+        "s254_snatch_choice_panel",
+        "s254_spadeq_spear_only_card_of_sun_ru"
+      ]
+    },
+    {
+      "label": "3/3 黑桃Q丈八蛇矛",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "s254_fixed_3_3_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s254_fixed_3_3_flat"
+      ],
+      "auxiliary": [
+        "s254_play_phase",
+        "s254_spadeq_spear_ready"
+      ]
+    },
+    {
+      "label": "确认装备丈八蛇矛",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_fixed_3_3_up"
+      ],
+      "auxiliary": [
+        "s254_spadeq_spear_raised",
+        "s254_spear_equip_description"
+      ]
+    },
+    {
+      "label": "点击已装备的丈八蛇矛",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s254_spear_skill_ready",
+      "expect": [
+        "battle_idle",
+        "s254_play_phase",
+        "s254_spear_skill_ready"
+      ]
+    },
+    {
+      "label": "先选方块J闪作丈八的第一张转化牌",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s254_diamond_j_jink_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_diamond_j_jink_ready"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_diamond_j_jink_raised",
+        "s254_diamond_2_jink_ready"
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 20,
+        "label": "先选方块J闪作丈八的第一张转化牌",
+        "count": 2,
+        "slot": 2,
+        "card": "方块J闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "再选方块2闪作第二张转化牌",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s254_diamond_2_jink_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_diamond_j_jink_raised",
+        "s254_diamond_2_jink_ready"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_diamond_j_jink_both_selected",
+        "s254_diamond_2_jink_both_selected"
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 21,
+        "label": "再选方块2闪作第二张转化牌",
+        "count": 2,
+        "slot": 1,
+        "card": "方块2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "丈八两张闪准备后，点左上地主陆抗为目标",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.32864583333333336,
+        0.17222222222222222
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_diamond_j_jink_both_selected",
+        "s254_diamond_2_jink_both_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_upper_left_landlord_selected",
+        "s254_diamond_j_jink_both_selected",
+        "s254_diamond_2_jink_both_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以两张闪转化的杀打陆抗",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s254_spear_two_cards_prompt",
+        "s254_upper_left_landlord_selected",
+        "s254_diamond_j_jink_both_selected",
+        "s254_diamond_2_jink_both_selected"
+      ]
+    },
+    {
+      "label": "神陆逊手牌耗尽，结束出牌并等孙茹自动装备古锭刀和出杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "s254_play_phase",
+        "s254_no_hand_after_spear_slash"
+      ]
+    },
+    {
+      "label": "孙茹的杀触发古锭刀，左上陆抗濒死时取消求桃",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s254_landlord_lu_kang_dying",
+        "s254_sun_ru_ancient_blade_equipped"
+      ],
+      "skip_if": [
+        "s254_battle_victory"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

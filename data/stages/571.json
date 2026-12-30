@@ -1,0 +1,441 @@
+{
+  "stage": 571,
+  "title": "汉室国祚",
+  "source": "ext_v270",
+  "status": "replay_ready",
+  "skills": [
+    "跋扈",
+    "昭汉"
+  ],
+  "requires_manual": false,
+  "max_attempts": 1,
+  "locators": {
+    "ext571_bahu_btn": {
+      "region": [
+        0.52625,
+        0.617778,
+        0.65,
+        0.684444
+      ],
+      "template": "ui/ext571/bahu_btn.png",
+      "max_distance": 0.14
+    },
+    "ext571_lijue": {
+      "region": [
+        0.315625,
+        0.072222,
+        0.40625,
+        0.277778
+      ],
+      "template": "ui/ext571/lijue.png",
+      "max_distance": 0.16
+    },
+    "ext571_maridi": {
+      "region": [
+        0.6,
+        0.072222,
+        0.690625,
+        0.277778
+      ],
+      "template": "ui/ext571/maridi.png",
+      "max_distance": 0.16
+    },
+    "ext571_dismantle_hJ": {
+      "region": [
+        0.0975,
+        0.264444,
+        0.16875,
+        0.442222
+      ],
+      "template": "ui/ext571/dismantle_hJ.png",
+      "max_distance": 0.14
+    },
+    "ext571_hQ_dismantle_ready": {
+      "hand_template": "ui/ext571/card_hQ_dismantle.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_hQ_dismantle_raised": {
+      "hand_template": "ui/ext571/card_hQ_dismantle.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_cA_duel_ready": {
+      "hand_template": "ui/ext571/card_cA_duel.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_cA_duel_raised": {
+      "hand_template": "ui/ext571/card_cA_duel.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_dA_duel_ready": {
+      "hand_template": "ui/ext571/card_dA_duel.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_dA_duel_raised": {
+      "hand_template": "ui/ext571/card_dA_duel.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_s7_slash_ready": {
+      "hand_template": "ui/ext571/card_s7_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_s7_slash_raised": {
+      "hand_template": "ui/ext571/card_s7_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_s8_slash_ready": {
+      "hand_template": "ui/ext571/card_s8_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_s8_slash_raised": {
+      "hand_template": "ui/ext571/card_s8_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_d6_slash_ready": {
+      "hand_template": "ui/ext571/card_d6_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_d6_slash_raised": {
+      "hand_template": "ui/ext571/card_d6_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_d7_slash_ready": {
+      "hand_template": "ui/ext571/card_d7_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    },
+    "ext571_d7_slash_raised": {
+      "hand_template": "ui/ext571/card_d7_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.09,
+      "face_distance": 0.1
+    }
+  },
+  "actions": [
+    {
+      "label": "准备阶段选择跋扈",
+      "expect": [
+        "battle_countdown",
+        "ext571_bahu_btn"
+      ],
+      "tap": "ext571_bahu_btn",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "选择红桃Q过河拆桥",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext571_hQ_dismantle_ready"
+      ],
+      "tap": "ext571_hQ_dismantle_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "选择过河拆桥目标李傕",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_hQ_dismantle_raised"
+      ],
+      "tap": [
+        0.36125,
+        0.183333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认对李傕使用过河拆桥",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_hQ_dismantle_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "拆桥选择李傕红桃J杀",
+      "expect": [
+        "ext571_dismantle_hJ"
+      ],
+      "tap": "ext571_dismantle_hJ",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "选择梅花A决斗",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext571_cA_duel_ready"
+      ],
+      "tap": "ext571_cA_duel_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "选择决斗目标李傕",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_cA_duel_raised"
+      ],
+      "tap": [
+        0.36125,
+        0.183333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认对李傕使用决斗",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_cA_duel_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "决斗响应选择黑桃7杀",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_s7_slash_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext571_s7_slash_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "ext571_s7_slash_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "决斗响应确认打出黑桃7杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_s7_slash_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "选择方块A决斗",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext571_dA_duel_ready"
+      ],
+      "tap": "ext571_dA_duel_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "选择决斗目标马日磾",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_dA_duel_raised"
+      ],
+      "tap": [
+        0.645,
+        0.183333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认对马日磾使用决斗",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_dA_duel_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "决斗响应选择黑桃8杀",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_s8_slash_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext571_s8_slash_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "ext571_s8_slash_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "决斗响应确认打出黑桃8杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_s8_slash_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "马日磾濒死取消求桃",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "选择方块6杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext571_d6_slash_ready"
+      ],
+      "tap": "ext571_d6_slash_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "选择方块6杀目标李傕",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_d6_slash_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext571_d6_slash_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.36125,
+        0.183333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认对方块6杀目标李傕",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_d6_slash_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "选择方块7杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext571_d7_slash_ready"
+      ],
+      "tap": "ext571_d7_slash_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "选择方块7杀目标李傕",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext571_d7_slash_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext571_d7_slash_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.36125,
+        0.183333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认对方块7杀目标李傕",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext571_d7_slash_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "李傕濒死取消求桃",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.5,
+      "timeout": 15.0
+    }
+  ]
+}

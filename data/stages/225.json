@@ -1,0 +1,1195 @@
+{
+  "stage": 225,
+  "title": "矢志断后",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=5",
+  "locators": {
+    "g225_bow": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/c5c816b39fa87a1a577c04893e368b2df6180b5837c241316afa148899f1682b.webp",
+      "max_distance": 0.081
+    },
+    "g225_bow_table": {
+      "region": [
+        0.46197916666666666,
+        0.39814814814814814,
+        0.5354166666666667,
+        0.462037037037037
+      ],
+      "template": "ui/e3f213e124631aac93ef09a40e73961d167da0021330530f2ce678967c602c67.webp",
+      "max_distance": 0.11
+    },
+    "g225_bow_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/c5c816b39fa87a1a577c04893e368b2df6180b5837c241316afa148899f1682b.webp",
+      "max_distance": 0.081
+    },
+    "g225_chain": {
+      "region": [
+        0.071875,
+        0.7638888888888888,
+        0.15885416666666666,
+        0.8268518518518518
+      ],
+      "template": "ui/97bf6830e561fee9d4cb2a25e38a5847a87a998b69e8af6882599afb1c0eaa19.webp",
+      "max_distance": 0.084
+    },
+    "g225_chain_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/065360699fff2fd79a4c2970f81e97989398cadf17989b677b2e0628ffea9068.webp",
+      "max_distance": 0.081
+    },
+    "g225_chain_up_live0614d": {
+      "region": [
+        0.07239583333333334,
+        0.7444444444444445,
+        0.1671875,
+        0.8351851851851851
+      ],
+      "template": "ui/bd9cf45abd336b1e68e3ca33450a4231ff4b73fc084c0dccfa65eb0c7af77561.webp",
+      "max_distance": 0.084
+    },
+    "g225_chain_up_step2_0231": {
+      "region": [
+        0.07395833333333333,
+        0.7425925925925926,
+        0.16458333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/f395ca9dc4767ba54b9a0fd861171cc2ed705a692c1e5cc6fa155128137fd576.webp",
+      "max_distance": 0.084
+    },
+    "g225_d2": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/dbd36e0f1081e5bf8f508ceb7843467b361176887b6a2aa4a08530fb5c242b03.webp",
+      "max_distance": 0.081
+    },
+    "g225_d2_success": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/d973b7bf4b065953c4b2f8985bd5042f22a6c1a1e1503d3430d2579496b84f37.webp",
+      "max_distance": 0.081
+    },
+    "g225_d2_table": {
+      "region": [
+        0.4588541666666667,
+        0.3972222222222222,
+        0.5296875,
+        0.4583333333333333
+      ],
+      "template": "ui/c04a4e4d4b5afdabd578d030f75eaa83d2d746918655ebca58b02dfb0c43951c.webp",
+      "max_distance": 0.109
+    },
+    "g225_d2_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/5cf829943d8ed6a9f6fe4755997be174df52fc47366f06e489dcc6eefd708dfa.webp",
+      "max_distance": 0.081
+    },
+    "g225_deng_chained": {
+      "region": [
+        0.4348958333333333,
+        0.13796296296296295,
+        0.5635416666666667,
+        0.17685185185185184
+      ],
+      "template": "ui/11f3500ce5a331901aba04f7237c628fcbd01e4e01327f194787d6cbc215069d.webp",
+      "max_distance": 0.107
+    },
+    "g225_deng_dying": {
+      "region": [
+        0.47760416666666666,
+        0.11481481481481481,
+        0.5161458333333333,
+        0.21851851851851853
+      ],
+      "template": "ui/163fe1cffc0441fdab26cf9f4bef8c574016b22969cd65d57224425e73922f6b.webp",
+      "max_distance": 0.126
+    },
+    "g225_deng_field": {
+      "region": [
+        0.44635416666666666,
+        0.19074074074074074,
+        0.5395833333333333,
+        0.23148148148148148
+      ],
+      "template": "ui/cb85dd391262bab22ffae588fd8da4a492f495478aa857853131965a46700e7e.webp",
+      "max_distance": 0.113
+    },
+    "g225_deng_jink_panel": {
+      "region": [
+        0.121875,
+        0.2537037037037037,
+        0.20885416666666667,
+        0.31666666666666665
+      ],
+      "template": "ui/ee9e9425865a062f93c332d35646b1e000fd4bf03aa0757840868966ff624f40.webp",
+      "max_distance": 0.096
+    },
+    "g225_deng_rescue": {
+      "region": [
+        0.33541666666666664,
+        0.712037037037037,
+        0.621875,
+        0.7361111111111112
+      ],
+      "template": "ui/76d90beafac46e721f056e8bcefdc54837fffc33e484659677bb18ef773c59b7.webp",
+      "max_distance": 0.109
+    },
+    "g225_deng_selected": {
+      "region": [
+        0.42916666666666664,
+        0.075,
+        0.4354166666666667,
+        0.29814814814814816
+      ],
+      "selected_glow": 0.115
+    },
+    "g225_discard_prompt": {
+      "region": [
+        0.3067708333333333,
+        0.7083333333333334,
+        0.7104166666666667,
+        0.7361111111111112
+      ],
+      "template": "ui/68620bfb3056d5f4266eec47b5bf1f472b7903092ca7bd6289445334b1ff2cb0.webp",
+      "max_distance": 0.108
+    },
+    "g225_dismantle": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/64df22b057344a81c30936799c9289bb84c30e11663bc10a8a560adc6c90ca6a.webp",
+      "max_distance": 0.081
+    },
+    "g225_dismantle_title": {
+      "region": [
+        0.4244791666666667,
+        0.15648148148148147,
+        0.6,
+        0.19907407407407407
+      ],
+      "template": "ui/82ae15d213ef06583221f07ad122ea50b614e3150c83c2e3123f1824515053d7.webp",
+      "max_distance": 0.107
+    },
+    "g225_dismantle_up": {
+      "region": [
+        0.3692708333333333,
+        0.7490740740740741,
+        0.4479166666666667,
+        0.825
+      ],
+      "template": "ui/97f5818b5582bbd792b2ab72c4172b942d65d5c536c8a952c468d3b7ebc1b975.webp",
+      "max_distance": 0.081
+    },
+    "g225_duel": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "max_distance": 0.081
+    },
+    "g225_duel_success": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "max_distance": 0.081
+    },
+    "g225_duel_target_prompt": {
+      "region": [
+        0.3067708333333333,
+        0.7111111111111111,
+        0.7026041666666667,
+        0.7361111111111112
+      ],
+      "template": "ui/737802f30e69949c0d386e1ef13bf8f3893d34948e7a988cfa33ac790d7fc794.webp",
+      "max_distance": 0.107
+    },
+    "g225_duel_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "max_distance": 0.081
+    },
+    "g225_fire": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/3f12811cef8f944dc5fc79dfd4842743b5f68c6e5f5ef880c12cc0839053767e.webp",
+      "max_distance": 0.081
+    },
+    "g225_fire_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/480fbd9d4d755308d98a41c4e2967ca51f5a6d73d8caad7c570b8e240ecbd86c.webp",
+      "max_distance": 0.081
+    },
+    "g225_guo_chained": {
+      "region": [
+        0.8682291666666667,
+        0.30648148148148147,
+        0.9828125,
+        0.3574074074074074
+      ],
+      "template": "ui/18a150156be719b4741de20d386eba45217d005fb48ad9bd8ecf9534a29d1e59.webp",
+      "max_distance": 0.108
+    },
+    "g225_guo_dead": {
+      "region": [
+        0.8953125,
+        0.25555555555555554,
+        0.9776041666666667,
+        0.5037037037037037
+      ],
+      "template": "ui/bc7c4c4d45b312ca781e6157fd99f7854a6e4bab1d757ecc0844da5b98b487bb.webp",
+      "max_distance": 0.12
+    },
+    "g225_guo_dying": {
+      "region": [
+        0.9083333333333333,
+        0.30092592592592593,
+        0.9458333333333333,
+        0.38981481481481484
+      ],
+      "template": "ui/d3f2694b1f78d49256ff951f064419eb0d2278662e0ecd5e57fbf6b8b1004d92.webp",
+      "max_distance": 0.14
+    },
+    "g225_guo_rescue": {
+      "region": [
+        0.3375,
+        0.7083333333333334,
+        0.621875,
+        0.7361111111111112
+      ],
+      "template": "ui/7f2f707fb5a2fd49730e0100e98219c8b3e8c35ff4d6b8e25dd5949913085a99.webp",
+      "max_distance": 0.109
+    },
+    "g225_guo_selected": {
+      "region": [
+        0.8682291666666667,
+        0.5148148148148148,
+        0.9947916666666666,
+        0.5537037037037037
+      ],
+      "selected_glow": 0.043
+    },
+    "g225_h2": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/e839abf92214f75b0be6271c707f44b3333a2b60be3d18689130eb578716d2ff.webp",
+      "max_distance": 0.081
+    },
+    "g225_h2_success": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/dfd72f67e32c147850b0e102f016e02258f362007d31c71b855702414f3488d0.webp",
+      "max_distance": 0.081
+    },
+    "g225_h2_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/87b2719acbcf8b8f9ebc4cafa12dc7f0e38e60f27369b9eaab5dcda4c33d1921.webp",
+      "max_distance": 0.081
+    },
+    "g225_light_discard": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/a6671f8264058dfa122803224697e7eeffbe5c8695ad111ec4e85fa550d53d41.webp",
+      "max_distance": 0.081
+    },
+    "g225_light_discard_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/1f0c9cabc4602f2b0384ec2d65598b6a5f6dbaf468e97adae8884d6d94c2ebf0.webp",
+      "max_distance": 0.081
+    },
+    "g225_light_on_show": {
+      "region": [
+        0.5005208333333333,
+        0.3972222222222222,
+        0.5786458333333333,
+        0.45555555555555555
+      ],
+      "template": "ui/d52639c8ea2845186831685847c2f5ef9bde215939a227525d224fdcedaec909.webp",
+      "max_distance": 0.105
+    },
+    "g225_light_show": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/b61cc677f3097c747fffe8779287a78d0adc448cf19204dd4f45bef8e80bf5e7.webp",
+      "max_distance": 0.081
+    },
+    "g225_light_show_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/e44cdea41b435aba01d42c9bae70e5daffc12e1a7d9fcb71d7d6d5ee44dc0695.webp",
+      "max_distance": 0.081
+    },
+    "g225_low_hp": {
+      "region": [
+        0.8625,
+        0.9018518518518519,
+        0.8755208333333333,
+        0.950925925925926
+      ],
+      "template": "ui/a33969468e617095a3c60d9390529357c2e69194b70701b87d3e43d812b8d40f.webp",
+      "max_distance": 0.11,
+      "alternates": [
+        {
+          "template": "ui/g225_low_hp_new.png",
+          "max_distance": 0.22
+        }
+      ]
+    },
+    "g225_self_chained": {
+      "region": [
+        0.8645833333333334,
+        0.7916666666666666,
+        0.9953125,
+        0.8379629629629629
+      ],
+      "template": "ui/bda6731c10ddf09d03fbbc17052be35646a7703d1133eea64a2e1eb1d23cad03.webp",
+      "max_distance": 0.084
+    },
+    "g225_self_selected": {
+      "region": [
+        0.8526041666666667,
+        0.7240740740740741,
+        0.8645833333333334,
+        0.9361111111111111
+      ],
+      "selected_glow": 0.035
+    },
+    "g225_show_prompt": {
+      "region": [
+        0.315625,
+        0.7101851851851851,
+        0.69375,
+        0.737037037037037
+      ],
+      "template": "ui/dee9f96a1402700baaa560d56ffeb26c9019da28fb4adb46179f4305147ff9ff.webp",
+      "max_distance": 0.111
+    },
+    "g225_thunder": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "max_distance": 0.081
+    },
+    "g225_thunder_success": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "max_distance": 0.081
+    },
+    "g225_thunder_table": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.5291666666666667,
+        0.4546296296296296
+      ],
+      "template": "ui/eb027e0dc0b6c6db4d218befe25e3123d9b402f11cab774adde94a145fd48bcf.webp",
+      "max_distance": 0.108
+    },
+    "g225_thunder_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "max_distance": 0.081
+    },
+    "g225_wine": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "max_distance": 0.081
+    },
+    "g225_wine_table": {
+      "region": [
+        0.4661458333333333,
+        0.45092592592592595,
+        0.528125,
+        0.4981481481481482
+      ],
+      "template": "ui/696c47116ad1cf719a6cb67bb8bcc0ae023dc897eaf853ee6c6333aee2f9dc2b.webp",
+      "max_distance": 0.108
+    },
+    "g225_wine_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "max_distance": 0.081
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g225_native_picker": {
+      "countdown_layout": "card_picker"
+    },
+    "g225_native_first_hand_present": {
+      "region": [
+        0.1390625,
+        0.2564814814814815,
+        0.16614583333333333,
+        0.2712962962962963
+      ],
+      "min_brightness": 0.55
+    },
+    "g225_native_second_hand_empty": {
+      "region": [
+        0.23645833333333333,
+        0.2638888888888889,
+        0.31666666666666665,
+        0.3333333333333333
+      ],
+      "max_brightness": 0.38
+    },
+    "g225_native_bow_ready_after_picker": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 4
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择梅花10铁索连环",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_chain",
+      "expect": [
+        "battle_idle",
+        "g225_chain",
+        "g225_self_chained"
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择梅花10铁索连环",
+        "count": 7,
+        "slot": 1,
+        "card": "梅花10铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "铁索先选正上邓艾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_chain_up"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g225_chain_up_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_chain_up",
+          "g225_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索加选右侧郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_chain_up",
+        "g225_deng_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g225_chain_up_live0614d",
+          "g225_deng_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_chain_up",
+          "g225_deng_selected",
+          "g225_guo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认连环邓艾和郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_chain_up",
+        "g225_deng_selected",
+        "g225_guo_selected"
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_fire",
+      "expect": [
+        "battle_idle",
+        "g225_fire",
+        "g225_deng_chained",
+        "g225_guo_chained",
+        "g225_self_chained"
+      ],
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "选择红桃2火攻",
+        "count": 6,
+        "slot": 1,
+        "card": "红桃2火攻",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "火攻选择自己张嶷",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_fire_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_fire_up",
+          "g225_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对自己张嶷用火攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_fire_up",
+        "g225_self_selected"
+      ]
+    },
+    {
+      "label": "选择展示黑桃A闪电",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_light_show",
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_light_show",
+        "g225_show_prompt"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "选择展示黑桃A闪电",
+        "count": 5,
+        "slot": 3,
+        "card": "黑桃A闪电",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认展示黑桃A闪电",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_light_show_up",
+        "g225_show_prompt"
+      ]
+    },
+    {
+      "label": "选同一张黑桃A闪电作为火攻弃牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_light_discard",
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_light_discard",
+        "g225_discard_prompt"
+      ],
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "选同一张黑桃A闪电作为火攻弃牌",
+        "count": 5,
+        "slot": 3,
+        "card": "黑桃A闪电",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认弃黑桃A闪电触发传导",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_discard_prompt",
+        "g225_light_discard_up",
+        "g225_light_on_show"
+      ]
+    },
+    {
+      "label": "选择方片9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_wine",
+      "expect": [
+        "battle_idle",
+        "g225_wine",
+        "g225_low_hp"
+      ],
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "选择方片9酒",
+        "count": 4,
+        "slot": 1,
+        "card": "方块9酒",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认喝方片9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_wine_up"
+      ]
+    },
+    {
+      "label": "选择红桃2闪借矢志转杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_h2",
+      "expect": [
+        "battle_idle",
+        "g225_h2"
+      ],
+      "recorded_hand_slot": {
+        "step": 14,
+        "label": "选择红桃2闪借矢志转杀",
+        "count": 3,
+        "slot": 2,
+        "card": "红桃2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g225_wine_table"
+      ]
+    },
+    {
+      "label": "红桃2闪转杀指定右侧郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_h2_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_h2_success",
+          "g225_guo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认酒杀打右侧郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_guo_selected",
+        "g225_h2_success"
+      ]
+    },
+    {
+      "label": "放弃郭淮濒死救援",
+      "timeout": 25,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g225_guo_rescue",
+        "g225_guo_dying"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g225_guo_dead",
+          "g225_dismantle"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择新摸到的红桃Q过河拆桥",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_dismantle",
+      "expect": [
+        "battle_idle",
+        "g225_dismantle",
+        "g225_guo_dead"
+      ],
+      "recorded_hand_slot": {
+        "step": 18,
+        "label": "选择新摸到的红桃Q过河拆桥",
+        "count": 5,
+        "slot": 4,
+        "card": "红桃Q过河拆桥",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认对邓艾使用拆桥",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_dismantle_up",
+        "g225_deng_selected"
+      ]
+    },
+    {
+      "label": "拆邓艾牌窗唯一的方片2闪",
+      "timeout": 22,
+      "settle": 0,
+      "expect": [
+        "g225_native_picker",
+        "g225_native_first_hand_present",
+        "g225_native_second_hand_empty"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g225_native_bow_ready_after_picker"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "count": 1,
+        "slot": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择方片A诸葛连弩",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_bow",
+      "expect": [
+        "battle_idle",
+        "g225_bow",
+        "g225_deng_field",
+        "g225_guo_dead"
+      ],
+      "recorded_hand_slot": {
+        "step": 21,
+        "label": "选择方片A诸葛连弩",
+        "count": 4,
+        "slot": 3,
+        "card": "方块A诸葛连弩",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_bow_up"
+      ]
+    },
+    {
+      "label": "选择方片2闪借矢志转杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_d2",
+      "expect": [
+        "battle_idle",
+        "g225_d2",
+        "g225_guo_dead"
+      ],
+      "recorded_hand_slot": {
+        "step": 23,
+        "label": "选择方片2闪借矢志转杀",
+        "count": 3,
+        "slot": 3,
+        "card": "方块2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g225_bow_table"
+      ]
+    },
+    {
+      "label": "方片2闪转杀时指定正上邓艾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_d2_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_d2_success",
+          "g225_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方片2闪转杀打邓艾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_d2_success",
+        "g225_deng_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃4雷杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_thunder",
+      "expect": [
+        "battle_idle",
+        "g225_thunder"
+      ],
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "选择黑桃4雷杀",
+        "count": 2,
+        "slot": 2,
+        "card": "黑桃4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g225_d2_table"
+      ]
+    },
+    {
+      "label": "黑桃4雷杀指定正上邓艾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_thunder_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_thunder_success",
+          "g225_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对邓艾出黑桃4雷杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_thunder_success",
+        "g225_deng_selected"
+      ]
+    },
+    {
+      "label": "选择方片A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g225_duel",
+      "expect": [
+        "battle_idle",
+        "g225_duel",
+        "g225_guo_dead"
+      ],
+      "recorded_hand_slot": {
+        "step": 29,
+        "label": "选择方片A决斗",
+        "count": 1,
+        "slot": 1,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g225_thunder_table"
+      ]
+    },
+    {
+      "label": "决斗指定剩1血的正上邓艾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g225_duel_up",
+        "g225_duel_target_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g225_duel_success",
+          "g225_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对邓艾出决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g225_duel_success",
+        "g225_deng_selected"
+      ]
+    },
+    {
+      "label": "放弃邓艾濒死救援",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g225_deng_rescue",
+        "g225_deng_dying"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

@@ -1,0 +1,323 @@
+{
+  "stage": 5,
+  "title": "火中取栗",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=5",
+  "locators": {
+    "s5_ready": {
+      "region": [
+        0.18177083333333333,
+        0.7712962962962963,
+        0.25364583333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/072101318710c1d502e5eb2c94701dbd5dbf7fbe954104feeadff9273a22ff9c.webp",
+      "max_distance": 0.055
+    },
+    "s5_duel_target": {
+      "region": [
+        0.18229166666666666,
+        0.7555555555555555,
+        0.2546875,
+        0.8148148148148148
+      ],
+      "template": "ui/29d19ee8bbb2d0374003303c7650e54abcf4b7a350f7edab84decf72d326d15e.webp",
+      "max_distance": 0.055
+    },
+    "s5_duel_response": {
+      "region": [
+        0.37083333333333335,
+        0.7157407407407408,
+        0.6203125,
+        0.7472222222222222
+      ],
+      "template": "ui/19ffab7084cd358220463be2bb4b6ea8929f9dcc819d28b089b8868fe4fa37b7.webp",
+      "max_distance": 0.075
+    },
+    "s5_ready_borrow": {
+      "region": [
+        0.2796875,
+        0.7694444444444445,
+        0.35989583333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/fb83046ef1568f7bcba8329577741b7397e15603b55264b91390b64a0728300e.webp",
+      "max_distance": 0.055
+    },
+    "s5_borrow_targets": {
+      "region": [
+        0.28125,
+        0.7574074074074074,
+        0.35572916666666665,
+        0.8111111111111111
+      ],
+      "template": "ui/b02e98298b23e098b231aedd1a0a25d65f8ce7e51a27ac4293f8c205f9b553ee.webp",
+      "max_distance": 0.055
+    },
+    "s5_dagger_in_hand": {
+      "region": [
+        0.2765625,
+        0.7685185185185185,
+        0.35885416666666664,
+        0.8185185185185185
+      ],
+      "template": "ui/83dffb4f45aac3eed41a9c5df70d26c130546418c7bea0a1b147c229deb265aa.webp",
+      "max_distance": 0.055
+    },
+    "s5_dagger_selected": {
+      "region": [
+        0.2765625,
+        0.7527777777777778,
+        0.35885416666666664,
+        0.8092592592592592
+      ],
+      "template": "ui/7bc82cc84608e03a5bfceb79ffc9229d27052638d6592090acbe113be102a3b0.webp",
+      "max_distance": 0.055
+    },
+    "s5_dagger_equipped": {
+      "region": [
+        0.17760416666666667,
+        0.7712962962962963,
+        0.25364583333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/2bd007a35707a4e3cbfb87ccf8225a1cb0a753fb35c550879d5b4818bedc4254.webp",
+      "max_distance": 0.055
+    },
+    "s5_wine_selected": {
+      "region": [
+        0.17760416666666667,
+        0.7564814814814815,
+        0.25364583333333335,
+        0.8111111111111111
+      ],
+      "template": "ui/e4ed2b4d4025df8f0de8916ab1332b270163075132acaf15e45c71a2c20f4784.webp",
+      "max_distance": 0.055
+    },
+    "s5_wine_equipped": {
+      "region": [
+        0.771875,
+        0.8648148148148148,
+        0.8473958333333333,
+        0.912962962962963
+      ],
+      "template": "ui/cbb163c582ca1a41589ec707778e19937683aacaf5585a72257a64e6561e423a.webp",
+      "max_distance": 0.055
+    },
+    "s5_wusheng": {
+      "region": [
+        0.09739583333333333,
+        0.7703703703703704,
+        0.15885416666666666,
+        0.8324074074074074
+      ],
+      "template": "ui/7d755ac727dd589a7bb84ee06233da76af114f93a494f97f0eff1186bddcf79b.webp",
+      "max_distance": 0.055
+    },
+    "s5_slash_target": {
+      "region": [
+        0.07395833333333333,
+        0.8398148148148148,
+        0.165625,
+        0.8796296296296297
+      ],
+      "template": "ui/da3c32699bda451a8549eb5a8fca264126af7c135ebea69b7a6e306ccbc3c630.webp",
+      "max_distance": 0.055
+    },
+    "s5_current": {
+      "region": [
+        0.3697916666666667,
+        0.7138888888888889,
+        0.615625,
+        0.7472222222222222
+      ],
+      "template": "ui/00a111c007af08f4d00d89cdf6c329d04554ddb99f1e99ea2a6bf94dcace9178.webp",
+      "max_distance": 0.075
+    }
+  },
+  "actions": [
+    {
+      "label": "第5关 · 选择方块A决斗",
+      "tap": [
+        0.21875,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_plus",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s5_ready"
+      ],
+      "settle": 0.6,
+      "stable_ms": 600,
+      "allow_re_tap": true,
+      "timeout": 18
+    },
+    {
+      "label": "第5关 · 对自动选中的孙茹确认决斗",
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_duel_target",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6,
+      "timeout": 12
+    },
+    {
+      "label": "第5关 · 取消出杀，保留红桃4火杀",
+      "tap": [
+        0.6786458333333333,
+        0.662962962962963
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_duel_response"
+      ],
+      "settle": 0.6
+    },
+    {
+      "label": "第5关 · 选择梅花Q借刀杀人",
+      "tap": [
+        0.3177083333333333,
+        0.8731481481481481
+      ],
+      "expect": [
+        "battle_plus",
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s5_ready_borrow"
+      ],
+      "settle": 0.5,
+      "stable_ms": 300,
+      "allow_re_tap": true
+    },
+    {
+      "label": "第5关 · 确认孙茹借刀给关羽",
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_borrow_targets",
+        "battle_active_confirm"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "第5关 · 选择黑桃A古锭刀",
+      "tap": [
+        0.3171875,
+        0.8722222222222222
+      ],
+      "expect": [
+        "battle_plus",
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s5_dagger_in_hand"
+      ],
+      "settle": 0.45,
+      "stable_ms": 300,
+      "allow_re_tap": true
+    },
+    {
+      "label": "第5关 · 确认装备古锭刀",
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_dagger_selected",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6
+    },
+    {
+      "label": "第5关 · 选择黑桃3酒",
+      "tap": [
+        0.21927083333333333,
+        0.8722222222222222
+      ],
+      "expect": [
+        "battle_plus",
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s5_dagger_equipped"
+      ],
+      "settle": 0.45,
+      "stable_ms": 300,
+      "allow_re_tap": true
+    },
+    {
+      "label": "第5关 · 确认喝酒",
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_wine_selected",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6
+    },
+    {
+      "label": "第5关 · 进入武圣选牌",
+      "tap": [
+        0.8098958333333334,
+        0.8944444444444445
+      ],
+      "expect": [
+        "battle_plus",
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s5_wine_equipped"
+      ],
+      "settle": 0.5,
+      "stable_ms": 300,
+      "allow_re_tap": true
+    },
+    {
+      "label": "第5关 · 把红桃4火杀转为普通杀",
+      "tap": [
+        0.11979166666666667,
+        0.8731481481481481
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_wusheng"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第5关 · 确认武圣杀孙茹",
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_slash_target",
+        "battle_active_confirm"
+      ],
+      "settle": 0.7
+    },
+    {
+      "label": "第5关 · 拒绝救援孙茹",
+      "tap": [
+        0.6786458333333333,
+        0.662962962962963
+      ],
+      "expect": [
+        "battle_plus",
+        "s5_current"
+      ],
+      "settle": 0.55
+    }
+  ],
+  "kind": "recipe"
+}

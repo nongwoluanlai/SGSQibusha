@@ -1,0 +1,766 @@
+{
+  "stage": 192,
+  "title": "魔士毒计",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=2",
+  "locators": {
+    "g192_count_1_native_phase_prompt": {
+      "region": [
+        0.8098958333333334,
+        0.9611111111111111,
+        0.825,
+        0.9879629629629629
+      ],
+      "template": "ui/0a8f3f890514d8f2c42cf321176b056bf9423f718eb3e28d62c555e7385cc912.webp",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_10.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g192_count_1_video_phase_prompt": {
+      "region": [
+        0.878125,
+        0.9611111111111111,
+        0.8932291666666666,
+        0.9879629629629629
+      ],
+      "template": "ui/fe1fe9b06b553c055042d97575defaf4717636d98d155a561fe6548c733750df.webp",
+      "max_distance": 0.07
+    },
+    "g192_count_2_native_phase_prompt": {
+      "region": [
+        0.8098958333333334,
+        0.9611111111111111,
+        0.825,
+        0.9879629629629629
+      ],
+      "template": "ui/4334a93b059b72146484cfac25e44f3f98b8dd4e990003a616251987646945e5.webp",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_07.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g192_count_2_video_phase_prompt": {
+      "region": [
+        0.878125,
+        0.9611111111111111,
+        0.8932291666666666,
+        0.9879629629629629
+      ],
+      "template": "ui/eb8b9ba493d7a6188ea86f71b62811228b582e5dcf88dfd488f62d04c0293ab2.webp",
+      "max_distance": 0.07
+    },
+    "g192_dismantle_hq_raised_slot_selected": {
+      "region": [
+        0.36614583333333334,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8009259259259259
+      ],
+      "template": "ui/f319f163b192f5a2aa2ea282736667246fa2db7cf121d4ff5c90e5aded5d8256.webp",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g192_dismantle_hq_raised_step2_0231_slot_selected": {
+      "region": [
+        0.36666666666666664,
+        0.7425925925925926,
+        0.459375,
+        0.8194444444444444
+      ],
+      "template": "ui/07360c0691a2b2d06ed7f65a5b50144f3f4fc5dbfe513635a984a15fa095e338.webp",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g192_dismantle_hq_ready_slot_available": {
+      "region": [
+        0.3671875,
+        0.7657407407407407,
+        0.4557291666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/e505b64c33a85f9358f8778e6dcab7d1b96870122ea671f8a7f8d06d4360d425.webp",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_01.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g192_dismantle_s3_raised_slot_selected": {
+      "region": [
+        0.07135416666666666,
+        0.7453703703703703,
+        0.15104166666666666,
+        0.8
+      ],
+      "template": "ui/84fc67f855a2255736c760122ecb603f0f6bf70967496736d03ca2d7c3bc73e8.webp",
+      "max_distance": 0.082,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": true
+    },
+    "g192_dismantle_s3_ready_slot_available": {
+      "region": [
+        0.07135416666666666,
+        0.7601851851851852,
+        0.15104166666666666,
+        0.8101851851851852
+      ],
+      "template": "ui/d65e083d10cb5e0d48d29e7bf27359a7dbd11e0d503eb802440e5fc7d909ded5.webp",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_10.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g192_juece_prompt": {
+      "region": [
+        0.3296875,
+        0.7101851851851851,
+        0.7390625,
+        0.7342592592592593
+      ],
+      "template": "ui/4bab331d267d4dc2931a8632518a40e0c9aef5d92eec9120b50907850e8ec4af.webp",
+      "max_distance": 0.12
+    },
+    "g192_mieji_button_ready": {
+      "region": [
+        0.7854166666666667,
+        0.8453703703703703,
+        0.8369791666666667,
+        0.8851851851851852
+      ],
+      "template": "ui/685265541ee2eeffb3187b6b4364946fd804ff6c2a6b3dcffe586bec5ee19b10.webp",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_07.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g192_mieji_chain_spade_j_available_slot_available": {
+      "region": [
+        0.07135416666666666,
+        0.7620370370370371,
+        0.15625,
+        0.8166666666666667
+      ],
+      "template": "ui/90092ee9d322757116d5f3df8b48882c478b34a7a59935667535975b0d47af72.webp",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_08.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g192_mieji_chain_spade_j_raised_slot_selected": {
+      "region": [
+        0.07135416666666666,
+        0.7472222222222222,
+        0.15625,
+        0.8018518518518518
+      ],
+      "template": "ui/3db9a53c2a2670db5c1582345ef2d5f6fd99103fd67ccc09cbacb2f2e32330e3.webp",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2
+      },
+      "recorded_slot_selected": true
+    },
+    "g192_mieji_dismantle_flat_edge_phase_prompt": {
+      "region": [
+        0.16666666666666666,
+        0.7361111111111112,
+        0.1734375,
+        0.7888888888888889
+      ],
+      "template": "ui/997f436d23fd7911ac6b72bf10078e83133c6f83246bd44037a85bd548716a7b.webp",
+      "max_distance": 0.09,
+      "alternates": [
+        {
+          "template": "ui/g192_dm_edge_new.png",
+          "max_distance": 0.14
+        }
+      ]
+    },
+    "g192_mieji_pre_animation_phase_phase_prompt": {
+      "region": [
+        0.6255208333333333,
+        0.6388888888888888,
+        0.6734375,
+        0.6842592592592592
+      ],
+      "template": "ui/4efa8ef6bc9fd50b65629c0700b6263d9dd29d6d9518dcdc80f51be02ca21ef3.webp",
+      "max_distance": 0.125,
+      "alternates": [
+        {
+          "template": "ui/g192_mieji_pre_new.png",
+          "max_distance": 0.14
+        }
+      ]
+    },
+    "g192_mieji_prompt": {
+      "region": [
+        0.221875,
+        0.7129629629629629,
+        0.365625,
+        0.7379629629629629
+      ],
+      "template": "ui/6d8277a0f0f3d288ac8f03baae3c530c0da538a4112d2362ddce34274a3b87f3.webp",
+      "max_distance": 0.12
+    },
+    "g192_native_fencheng_orange": {
+      "region": [
+        0.39791666666666664,
+        0.6398148148148148,
+        0.4234375,
+        0.6777777777777778
+      ],
+      "selected_glow": 0.055
+    },
+    "g192_native_fencheng_short_prompt": {
+      "region": [
+        0.3072916666666667,
+        0.7138888888888889,
+        0.34791666666666665,
+        0.7453703703703703
+      ],
+      "template": "ui/52efe183d4e64e4a4198d8b73cb232147aa1cc04f8085f2c41b0ca83596772ad.webp",
+      "max_distance": 0.4,
+      "cyan_text": true,
+      "reference_capture": {
+        "run": "20261203_123721_adbb1a",
+        "frame": "submit_fencheng.png"
+      }
+    },
+    "g192_native_fencheng_skill_lit": {
+      "region": [
+        0.7729166666666667,
+        0.7537037037037037,
+        0.8411458333333334,
+        0.8037037037037037
+      ],
+      "min_brightness": 0.49
+    },
+    "g192_native_fencheng_spent": {
+      "region": [
+        0.7729166666666667,
+        0.7537037037037037,
+        0.8411458333333334,
+        0.8037037037037037
+      ],
+      "max_brightness": 0.46
+    },
+    "g192_native_pang_dying_seat": {
+      "dying_response": {
+        "seat_roi": [
+          0.4791666666666667,
+          0.11018518518518519,
+          0.5171875,
+          0.2324074074074074
+        ]
+      }
+    },
+    "g192_pang_death_mark": {
+      "region": [
+        0.4578125,
+        0.07037037037037037,
+        0.5395833333333333,
+        0.31203703703703706
+      ],
+      "template": "ui/dc799ca7f03808b8e7070c5e1f677aa0f37ff79d35b9cb8666b9b07f06739f7b.webp",
+      "max_distance": 0.1
+    },
+    "g192_pang_outer_edge_selected": {
+      "region": [
+        0.4296875,
+        0.10648148148148148,
+        0.43697916666666664,
+        0.26944444444444443
+      ],
+      "selected_glow": 0.075
+    },
+    "g192_pang_zero_cards_phase_prompt": {
+      "region": [
+        0.4401041666666667,
+        0.29814814814814816,
+        0.4583333333333333,
+        0.33611111111111114
+      ],
+      "template": "ui/ddafcd06b55a7281d3ff2f8cf39da3ca69bf8629527c96a9cd6599efafe4bebe.webp",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_123721_adbb1a",
+        "frame": "submit_juece.png"
+      }
+    },
+    "g192_slash_d6_raised_slot_selected": {
+      "region": [
+        0.0703125,
+        0.7462962962962963,
+        0.09375,
+        0.7898148148148149
+      ],
+      "template": "ui/0abfcc9f03dfc4ebda65327fe2c1902e4a7b1839661359ce51bfc15f9e535868.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 3
+      },
+      "recorded_slot_selected": true
+    },
+    "g192_slash_d6_ready_slot_available": {
+      "region": [
+        0.07083333333333333,
+        0.762962962962963,
+        0.125,
+        0.8194444444444444
+      ],
+      "template": "ui/40541849ec3e46e6c45c05f00ce7c5a1abbe71fe1ecc8fcbb77b2597ec1bc0f9.webp",
+      "max_distance": 0.08,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 3
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "192_1_04.png",
+        "channel": "jiuyou"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_123721_adbb1a",
+        "frame": "decline_dying_pang.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.13802083333333334,
+        0.26,
+        0.16510416666666666,
+        0.306
+      ],
+      "min_brightness": 0.57
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23802083333333332,
+        0.26,
+        0.26666666666666666,
+        0.306
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃Q过河拆桥",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "g192_dismantle_hq_ready_slot_available"
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择红桃Q过河拆桥",
+        "count": 4,
+        "slot": 4,
+        "card": "♥Q过河拆桥",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "提交红桃Q过河拆桥，目标庞统",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g192_dismantle_hq_raised_slot_selected",
+        "g192_pang_outer_edge_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g192_dismantle_hq_raised_step2_0231_slot_selected",
+          "g192_pang_outer_edge_selected",
+          "battle_active_confirm"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "拆除庞统的方块2闪",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "g192_pang_zero_cards_phase_prompt",
+        "g192_slash_d6_ready_slot_available"
+      ],
+      "recorded_hand_slot": {
+        "step": 4,
+        "label": "选择方块6杀",
+        "count": 3,
+        "slot": 1,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "提交方块6杀，等待庞统涅槃",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g192_slash_d6_raised_slot_selected",
+        "g192_pang_outer_edge_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "取消庞统第一次求桃，等待其涅槃",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g192_native_pang_dying_seat"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g192_mieji_chain_spade_j_available_slot_available"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "庞统涅槃并补牌后点灭计",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g192_mieji_button_ready",
+      "expect": [
+        "g192_mieji_button_ready",
+        "g192_mieji_chain_spade_j_available_slot_available",
+        "g192_mieji_pre_animation_phase_phase_prompt",
+        "g192_count_2_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "g192_mieji_button_ready",
+          "g192_mieji_chain_spade_j_available_slot_available",
+          "g192_mieji_pre_animation_phase_phase_prompt",
+          "g192_count_2_video_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g192_mieji_prompt",
+          "g192_mieji_chain_spade_j_available_slot_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "以黑桃J铁索连环作为灭计代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "g192_mieji_prompt",
+        "g192_mieji_chain_spade_j_available_slot_available",
+        "g192_mieji_dismantle_flat_edge_phase_prompt",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g192_mieji_prompt",
+          "g192_mieji_chain_spade_j_raised_slot_selected",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以黑桃J铁索对庞统发动灭计",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g192_mieji_prompt",
+        "g192_mieji_chain_spade_j_raised_slot_selected",
+        "g192_pang_outer_edge_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择黑桃3过河拆桥",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "g192_dismantle_s3_ready_slot_available",
+        "g192_count_1_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g192_dismantle_s3_ready_slot_available",
+          "g192_count_1_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "提交黑桃3过河拆桥，目标庞统",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g192_dismantle_s3_raised_slot_selected",
+        "g192_pang_outer_edge_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "拆除庞统的方块4闪",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g192_native_fencheng_skill_lit"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "庞统空手后点焚城",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.8067708333333333,
+        0.7777777777777778
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g192_native_fencheng_skill_lit"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g192_native_fencheng_short_prompt",
+          "g192_native_fencheng_orange"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g192_native_fencheng_spent"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "按橙色确定发动焚城",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "g192_native_fencheng_short_prompt",
+        "g192_native_fencheng_orange"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g192_native_fencheng_spent"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "焚城结算后结束出牌",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.6770833333333334,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g192_native_fencheng_spent"
+      ]
+    },
+    {
+      "label": "确认对空手庞统发动绝策",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g192_juece_prompt",
+        "g192_pang_outer_edge_selected",
+        "g192_pang_zero_cards_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "取消庞统求桃",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g192_native_pang_dying_seat"
+      ],
+      "skip_if": [
+        [
+          "g192_pang_death_mark"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [],
+  "kind": "recipe"
+}

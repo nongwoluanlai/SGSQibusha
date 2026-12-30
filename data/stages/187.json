@@ -1,0 +1,2308 @@
+{
+  "stage": 187,
+  "title": "名震敌国",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=7",
+  "locators": {
+    "g187_ancien_blade_after_diamond9_slot_selected": {
+      "region": [
+        0.6119791666666666,
+        0.7472222222222222,
+        0.6828125,
+        0.825925925925926
+      ],
+      "template": "ui/cea854bce89fb48c34b8fdfe9fc04170079e6309079ad3b0f7af7125705abe4d.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 8,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_ancien_blade_danshou3_ready_slot_available": {
+      "region": [
+        0.6119791666666666,
+        0.7685185185185185,
+        0.6828125,
+        0.8462962962962963
+      ],
+      "template": "ui/d1e8e8f3e812213dce23719aa69c7fd8b83739d1fa7837874c9081418200f1e9.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 8,
+        "count": 8
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_ancient_blade_danshou3_selected_slot_selected": {
+      "region": [
+        0.6088541666666667,
+        0.737037037037037,
+        0.6276041666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/681bfbb8904778dd1b4822368aa951b936c277857a3552a1608fc9824c401738.webp",
+      "max_distance": 0.047,
+      "recorded_slot_geometry": {
+        "slot": 8,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_ancient_blade_equipped_left_edge": {
+      "region": [
+        0.6223958333333334,
+        0.7657407407407407,
+        0.6354166666666666,
+        0.9351851851851852
+      ],
+      "selected_glow": 0.15
+    },
+    "g187_ancient_blade_initially_installed_phase_prompt": {
+      "region": [
+        0.890625,
+        0.9009259259259259,
+        0.9854166666666667,
+        0.9481481481481482
+      ],
+      "template": "ui/d6f4c16fe97970eb0e5ec325702d83692570b80c7165cc56ee242d6d6d7e8456.webp",
+      "max_distance": 0.084
+    },
+    "g187_archery_prompt": {
+      "region": [
+        0.2760416666666667,
+        0.7083333333333334,
+        0.6890625,
+        0.7296296296296296
+      ],
+      "template": "ui/21e9ec5e9e194d649d34d16b79c872b007eb7cdfa68be77f7d7d0c8f9a91a0ef.webp",
+      "max_distance": 0.094
+    },
+    "g187_crossbow_after_diamond6_slot_selected": {
+      "region": [
+        0.36875,
+        0.7472222222222222,
+        0.4390625,
+        0.825925925925926
+      ],
+      "template": "ui/c70d62b13c7a2fe1ed3c5d3de33f3237679495943bca9e6706d2cd32ef99dec1.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_34.png"
+      }
+    },
+    "g187_crossbow_after_diamond7_slot_selected": {
+      "region": [
+        0.36875,
+        0.7472222222222222,
+        0.4390625,
+        0.825925925925926
+      ],
+      "template": "ui/c70d62b13c7a2fe1ed3c5d3de33f3237679495943bca9e6706d2cd32ef99dec1.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_33.png"
+      }
+    },
+    "g187_crossbow_danshou4_final_slot_selected": {
+      "region": [
+        0.36875,
+        0.7472222222222222,
+        0.4390625,
+        0.825925925925926
+      ],
+      "template": "ui/c70d62b13c7a2fe1ed3c5d3de33f3237679495943bca9e6706d2cd32ef99dec1.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_35.png"
+      }
+    },
+    "g187_crossbow_danshou4_selected_slot_selected": {
+      "region": [
+        0.36875,
+        0.7472222222222222,
+        0.4390625,
+        0.825925925925926
+      ],
+      "template": "ui/e464238037ebe4d1992dde7cb7306bb169aceeddc2d9a6f4889d1d339749c786.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_crossbow_equip_prompt": {
+      "region": [
+        0.3020833333333333,
+        0.7083333333333334,
+        0.6947916666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/e4b0ca2f3b5f8a7c6cd7d118e3e8048da2774866743cd87527827927b2a154cc.webp",
+      "max_distance": 0.091
+    },
+    "g187_crossbow_equipped_to_pay_danshou4_slot_available": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4390625,
+        0.8462962962962963
+      ],
+      "template": "ui/63f78f7d016ce595633b42d00e919e005eee430e6428fc4f2886fc7d05b9345c.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_31.png"
+      }
+    },
+    "g187_danshou_dismantle_panel": {
+      "region": [
+        0.43385416666666665,
+        0.125,
+        0.5671875,
+        0.19814814814814816
+      ],
+      "template": "ui/58ff636d423e878c45482d890517e6baa285b0e90517d3defbce11375e6fcda7.webp",
+      "max_distance": 0.092
+    },
+    "g187_danshou_first_prompt": {
+      "region": [
+        0.2833333333333333,
+        0.7083333333333334,
+        0.7520833333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/406208ca2f6aa2bf3d0c2e1db3dd67034ca02f5f967765408f0bc26a32ac64eb.webp",
+      "max_distance": 0.088
+    },
+    "g187_danshou_first_prompt_live0614c": {
+      "region": [
+        0.30104166666666665,
+        0.7166666666666667,
+        0.7015625,
+        0.7472222222222222
+      ],
+      "template": "ui/5d0623ec91d9d912722f87f3dbbc1b43b6b3ad276426c1f5af760e831ba5eb9b.webp",
+      "max_distance": 0.084
+    },
+    "g187_danshou_first_prompt_step2_0231": {
+      "region": [
+        0.3015625,
+        0.7166666666666667,
+        0.5963541666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/a58974b7c8e035ea4a34fcb5e3f0ffd44020ef82b6bae7b87745ec3bb6d8e68b.webp",
+      "max_distance": 0.084
+    },
+    "g187_danshou_first_ready": {
+      "region": [
+        0.7583333333333333,
+        0.8537037037037037,
+        0.8385416666666666,
+        0.924074074074074
+      ],
+      "template": "ui/9c5cf8011ae776606a3c369d4ba02ee59a0559dbfcafb46b0f9546751ad5601c.webp",
+      "max_distance": 0.084
+    },
+    "g187_danshou_fourth_prompt": {
+      "region": [
+        0.22916666666666666,
+        0.7083333333333334,
+        0.7765625,
+        0.7296296296296296
+      ],
+      "template": "ui/e85299aafd9a57500756fb502b04bd0a83b6f919477a5f6fb9bd6a1c4bbdc40e.webp",
+      "max_distance": 0.092
+    },
+    "g187_danshou_fourth_ready": {
+      "region": [
+        0.7583333333333333,
+        0.8537037037037037,
+        0.8385416666666666,
+        0.924074074074074
+      ],
+      "template": "ui/cb38c9a291f7379fb3334674a9942bc70420f41de966aa1801e8d34bdb121168.webp",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_30.png"
+      }
+    },
+    "g187_danshou_second_prompt": {
+      "region": [
+        0.2833333333333333,
+        0.7083333333333334,
+        0.7432291666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/6928b1b5c212d434cfe4038c351ba6b087944c350ab74be37a2a4c933b16e633.webp",
+      "max_distance": 0.087
+    },
+    "g187_danshou_second_ready": {
+      "region": [
+        0.7583333333333333,
+        0.8537037037037037,
+        0.8385416666666666,
+        0.924074074074074
+      ],
+      "template": "ui/fe16b3b25f44375f306d4a5cfaf9acbb225fdc43d26fd69ba6d63eb1d00bac02.webp",
+      "max_distance": 0.085
+    },
+    "g187_danshou_third_prompt": {
+      "region": [
+        0.23177083333333334,
+        0.7083333333333334,
+        0.7828125,
+        0.7296296296296296
+      ],
+      "template": "ui/0439d17f3d114494c74711a3cfe67c2da2ca0f019a74f4e2e6d6116f4138b7f2.webp",
+      "max_distance": 0.093
+    },
+    "g187_danshou_third_ready": {
+      "region": [
+        0.7583333333333333,
+        0.8537037037037037,
+        0.8385416666666666,
+        0.924074074074074
+      ],
+      "template": "ui/68857c871cccf8cc2bb8f3ce6c9957426a5261948c042947c0cf5f1364751317.webp",
+      "max_distance": 0.084
+    },
+    "g187_diamond2_jink_danshou4_final_slot_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7472222222222222,
+        0.14479166666666668,
+        0.825925925925926
+      ],
+      "template": "ui/9c6aef8a8f6bf3b163c90ca58e54ac71f551d9416cf5428982b4c1ccc6cd746c.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond2_jink_danshou4_ready_slot_available": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.14479166666666668,
+        0.8462962962962963
+      ],
+      "template": "ui/c674e50638dff206c220fc7b9d04c6739870543b68367ef882ccf91850cc6a72.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_34.png"
+      }
+    },
+    "g187_diamond3_jink_first_final_slot_selected": {
+      "region": [
+        0.22864583333333333,
+        0.7472222222222222,
+        0.2989583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/9fae635ab73433fa7137789fe6801a9908e9d94872777a078de4a2147dea7728.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond3_jink_first_raised_slot_selected": {
+      "region": [
+        0.22864583333333333,
+        0.7472222222222222,
+        0.2989583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/b6f7251aee4398b97c7d22dd9fe66bf85de356cd57b85cd37c9cb7d08a6b45e7.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond3_jink_first_ready_slot_available": {
+      "video_compatible": true,
+      "hand_template": "ui/2eac0526904cb91f915ee0b318396854385c4ccc268dc83e068916788c4eff0a.webp",
+      "hand_state": "ready",
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 8
+      },
+      "slot_hint": 433
+    },
+    "g187_diamond4_confirm_selected_slot_selected": {
+      "region": [
+        0.43333333333333335,
+        0.7472222222222222,
+        0.5036458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/86dcd72d9543a379e95d8103d03b8bbac5d6c631c00dfcf9b2ae27a7e151cfc2.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 7
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond4_jink_raised_slot_selected": {
+      "region": [
+        0.43333333333333335,
+        0.7472222222222222,
+        0.5036458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/0cc17bd5235f55df7a7710b6cf33251e368980d1c59de3adaaec58566ea1fb9e.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 7
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond4_jink_ready_slot_available": {
+      "region": [
+        0.43333333333333335,
+        0.7685185185185185,
+        0.5036458333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/8abe9f7578114c033446d4b6c8325fa945b5b3dfbdad0bbbe5e3c8bb8afde6e5.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 7
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_diamond5_after_diamond4_slot_selected": {
+      "video_compatible": true,
+      "hand_template": "ui/12f9566808c0b68541158e75fab88b8e743a56415cb9209658d47dce33e81416.webp",
+      "hand_state": "raised",
+      "recorded_slot_geometry": {
+        "slot": 6,
+        "count": 7
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 997
+    },
+    "g187_diamond5_after_first_cost_in_slot6_phase_prompt": {
+      "region": [
+        0.5651041666666666,
+        0.7685185185185185,
+        0.6354166666666666,
+        0.8462962962962963
+      ],
+      "template": "ui/693e6a88efcd111ac16fce0632a1e4753477508584c1f2c00acd98a1d106a55a.webp",
+      "max_distance": 0.069
+    },
+    "g187_diamond5_confirm_selected_slot_selected": {
+      "video_compatible": true,
+      "hand_template": "ui/12f9566808c0b68541158e75fab88b8e743a56415cb9209658d47dce33e81416.webp",
+      "hand_state": "raised",
+      "recorded_slot_geometry": {
+        "slot": 6,
+        "count": 7
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 997
+    },
+    "g187_diamond5_jink_raised_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 7,
+        "layout": "standard"
+      }
+    },
+    "g187_diamond5_jink_second_ready_slot_available": {
+      "region": [
+        0.5223958333333333,
+        0.7685185185185185,
+        0.5927083333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/9982bec46e67a0e3b09060dfc4a7ad907d41cc6ca7dd71a92cf7983115dfc1f6.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 6,
+        "count": 7
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_diamond6_jink_danshou4_final_slot_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7472222222222222,
+        0.24322916666666666,
+        0.825925925925926
+      ],
+      "template": "ui/44de3dc4ad324f302745780c17639f8fc9178a4e7704d6a32309dca78147a9dc.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_35.png"
+      }
+    },
+    "g187_diamond6_jink_danshou4_ready_slot_available": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24322916666666666,
+        0.8462962962962963
+      ],
+      "template": "ui/0d753175bc7b9ade41f0cbf8d3b00c8ab78c527ca32b88030f691c47a2811243.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_33.png"
+      }
+    },
+    "g187_diamond6_jink_danshou4_selected_slot_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7472222222222222,
+        0.24322916666666666,
+        0.825925925925926
+      ],
+      "template": "ui/07b519bab46f8e3b3554f5f3af2e52855aa6a88c3a13c065e506de3f1ef1d7fe.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond6_slash_after_first_danshou_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.3411458333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/a1e54732e902a5aa66fed363412253f888e997e4b4209c450f8f333b47346b7a.webp",
+      "max_distance": 0.069
+    },
+    "g187_diamond6_slash_confirm_selected_slot_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.3411458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/75547bd242ff0918b27b72f60bf06e1fff16e6ee0ef6aba44198e2849b622684.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond6_slash_raised_slot_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.3411458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/22e7acd119f9d9d18b333b33318710b033c31b5023343cffbae2ac1f09d4802c.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond6_slash_ready_slot_available": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.3411458333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/d6d0c1f52718ba97e85efeb6e713d4df000e1d9f1ea5158a67ef624703456efe.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_diamond7_jink_after_diamond6_slot_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.3411458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/af5492dfc95b09d52d6742dc66276540595a5c51ece85d91822f3b163bf7f464.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_34.png"
+      }
+    },
+    "g187_diamond7_jink_danshou4_final_slot_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.3411458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/af5492dfc95b09d52d6742dc66276540595a5c51ece85d91822f3b163bf7f464.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_35.png"
+      }
+    },
+    "g187_diamond7_jink_danshou4_ready_slot_available": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.3411458333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/1d5c02e02d71ec9f778efc127ea034e76ef2d4fe3fab43a716e0a525ff52cc75.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_32.png"
+      }
+    },
+    "g187_diamond7_jink_danshou4_selected_slot_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.3411458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/f4c78fbd1e908aa3f530d6f00ba95677410f3ff30c26330204f594de34468309.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond7_jink_retained_after_slash_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.3411458333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/2db08de10e76fb93cd68050fd9fe4ef02274ef5a8c065bb5eb84e51b8e852154.webp",
+      "max_distance": 0.069,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_30.png"
+      }
+    },
+    "g187_diamond7_slash_auto_aimed_slot_selected": {
+      "region": [
+        0.36875,
+        0.7472222222222222,
+        0.4390625,
+        0.825925925925926
+      ],
+      "template": "ui/2fc93f71da5c0d84a9a5933cba53e8d301b5e6fd5ad2fca97fd9b9a72bb0a86e.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond7_slash_ready_slot_available": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4390625,
+        0.8462962962962963
+      ],
+      "template": "ui/c93f04ca413f13ffd00076d4e124a1e2bc469d0c49e0842f3071643adc746837.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_28.png"
+      }
+    },
+    "g187_diamond8_jink_after_defeating_xiahou_dun_phase_prompt": {
+      "region": [
+        0.4671875,
+        0.7685185185185185,
+        0.5375,
+        0.8462962962962963
+      ],
+      "template": "ui/4435bdb15daf439b93c471eff12a5736f9e35054c653803ad9f5a9ab34070f95.webp",
+      "max_distance": 0.069
+    },
+    "g187_diamond8_jink_danshou3_ready_slot_available": {
+      "region": [
+        0.38229166666666664,
+        0.7685185185185185,
+        0.45260416666666664,
+        0.8462962962962963
+      ],
+      "template": "ui/01dbc60a4a17a9180423dd4235aa102ca0306c88c3d681c69a147b0d9b00d4c2.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 8
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_diamond8_jink_danshou3_selected_slot_selected": {
+      "region": [
+        0.38229166666666664,
+        0.7472222222222222,
+        0.45260416666666664,
+        0.825925925925926
+      ],
+      "template": "ui/88d8304e2c495454f443c4bad150ede622c19b63baa3383b8d164316222e8b9a.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond9_jink_after_qiaoshi_phase_prompt": {
+      "region": [
+        0.5223958333333333,
+        0.7685185185185185,
+        0.5927083333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/f14ef45f7063cbf66571d9c6b0fbf960063062d6b296a5b3c86697a5dead132c.webp",
+      "max_distance": 0.069
+    },
+    "g187_diamond9_jink_danshou3_left_edge": {
+      "region": [
+        0.4734375,
+        0.7666666666666667,
+        0.48541666666666666,
+        0.9333333333333333
+      ],
+      "selected_glow": 0.2
+    },
+    "g187_diamond9_jink_danshou3_ready_slot_available": {
+      "region": [
+        0.4588541666666667,
+        0.7685185185185185,
+        0.5291666666666667,
+        0.8462962962962963
+      ],
+      "template": "ui/5ec08ab818c8a15909a47ba34b103bf14b0f80b0b66b32437f1918603b7e581e.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 6,
+        "count": 8
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_diamond9_jink_danshou3_selected_slot_selected": {
+      "region": [
+        0.4588541666666667,
+        0.7472222222222222,
+        0.5291666666666667,
+        0.825925925925926
+      ],
+      "template": "ui/61797d36fe5e2c7a379fba631c9b1761dbc1208887f8a2185afdae46777cffdb.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 6,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond9_wine_raised_slot_selected": {
+      "region": [
+        0.4671875,
+        0.7472222222222222,
+        0.5375,
+        0.825925925925926
+      ],
+      "template": "ui/568f01c1c396b5bbc7b81759d9f4a12a28c71d8c755ea08db0db5d589832f318.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 5
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond9_wine_received_slot_available": {
+      "region": [
+        0.4671875,
+        0.7685185185185185,
+        0.5375,
+        0.8462962962962963
+      ],
+      "template": "ui/36ad0b206ba15fc453477937bec49d3ab6ea3cdec798d9c981b37a2c003c5f24.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 5
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_diamond_a_crossbow_ready_slot_available": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.14479166666666668,
+        0.8462962962962963
+      ],
+      "template": "ui/20e463b5f2b1d7fb4f48fbfaf6e2a0c9c60e6e8e143881dff06c60976c1bbb96.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 5
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_26.png"
+      }
+    },
+    "g187_diamond_a_crossbow_selected_slot_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7472222222222222,
+        0.14479166666666668,
+        0.825925925925926
+      ],
+      "template": "ui/88be9fda88d7b938eccf374cb4174110c75bd365337f3da047db05d4dcd9a126.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 5
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond_q_fire_auto_aimed_slot_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7472222222222222,
+        0.14479166666666668,
+        0.825925925925926
+      ],
+      "template": "ui/d49e2d0c4ac1f069c4cae02e7d3fec6b4c8f68a89150acbb4ff1d9fc3072fb2f.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_diamond_q_fire_ready_slot_available": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.14479166666666668,
+        0.8462962962962963
+      ],
+      "template": "ui/80761f4f0e5196068a15e8e7224329442d1eadddb33bf26ea6a937b3bce6a00c.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_36.png"
+      }
+    },
+    "g187_drink_wine_phase_prompt": {
+      "region": [
+        0.20572916666666666,
+        0.7083333333333334,
+        0.7708333333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/4f5295ea843c385db5f1aee893a8f5946b56b819888c76304e44952386a530ba.webp",
+      "max_distance": 0.094
+    },
+    "g187_fifth_slot_empty_after_wine_phase_prompt": {
+      "region": [
+        0.46145833333333336,
+        0.7916666666666666,
+        0.5416666666666666,
+        0.9222222222222223
+      ],
+      "template": "ui/745e231df4be4268b220f56b0e80187ba0c79432bafa87622774aef4a3baaa67.webp",
+      "max_distance": 0.076
+    },
+    "g187_fire_target_prompt": {
+      "region": [
+        0.1515625,
+        0.7083333333333334,
+        0.828125,
+        0.7296296296296296
+      ],
+      "template": "ui/27295d034098fa2539c92edbaa87889919f4d9d3c473ddc309931e45d5ec043f.webp",
+      "max_distance": 0.104,
+      "alternates": [
+        {
+          "template": "ui/g187_fire_prompt_new.png",
+          "max_distance": 0.12
+        }
+      ]
+    },
+    "g187_fire_two_cards_phase_prompt": {
+      "region": [
+        0.8046875,
+        0.9601851851851851,
+        0.8208333333333333,
+        0.9879629629629629
+      ],
+      "template": "ui/2f48f5659c3bbc8905a3c4071fd30ecb608daafd89f13b70514a5dea82f28556.webp",
+      "max_distance": 0.07
+    },
+    "g187_fourth_slot_empty_after_diamond7_slash_phase_prompt": {
+      "region": [
+        0.3614583333333333,
+        0.7916666666666666,
+        0.440625,
+        0.9092592592592592
+      ],
+      "template": "ui/8c0afdb976306f66f6e95d622e00266ba53365c67ac2583ca704f4849480b5fa.webp",
+      "max_distance": 0.078
+    },
+    "g187_ganglie_accept_damage": {
+      "region": [
+        0.5192708333333333,
+        0.6064814814814815,
+        0.6609375,
+        0.6722222222222223
+      ],
+      "template": "ui/9c4acb384598d2cdefc06f09ff8795f22db66f9ad8df49aef0df174f668b1fd4.webp",
+      "max_distance": 0.075
+    },
+    "g187_ganglie_option_prompt": {
+      "region": [
+        0.1953125,
+        0.7083333333333334,
+        0.8161458333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/44a37fe5c8eb5e1dbc1b0f9833c9a8504819e119a5aa78963cdfe270ede627ea.webp",
+      "max_distance": 0.09
+    },
+    "g187_heart2_jink_for_fire_selected_slot_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7472222222222222,
+        0.14479166666666668,
+        0.825925925925926
+      ],
+      "template": "ui/2474777e01ca5cdb57ee9031da5508055b3ebfa1b9024066a71e94033a9af938.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_heart2_jink_for_fire_slot_available": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.14479166666666668,
+        0.8462962962962963
+      ],
+      "template": "ui/82668908ce7d47afc232a4eda19428a962170472dafffca419c12fb202cbd446.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_38.png"
+      }
+    },
+    "g187_heart_a_archery_raised_slot_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.3411458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/56150ee65b2af4d057301342e2ab03a5e391e2513afa4c4b78c652efbb84a508.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": true
+    },
+    "g187_heart_a_archery_ready_slot_available": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.3411458333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/7f0a699561b3366111b94f415424485bff7b4d77b6e6dad93e00130c86aa4da6.webp",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": false
+    },
+    "g187_opening_diamond3_jink_in_slot3_phase_prompt": {
+      "region": [
+        0.25416666666666665,
+        0.7685185185185185,
+        0.32447916666666665,
+        0.8462962962962963
+      ],
+      "template": "ui/b5b020d8b21af4903a483b450dc30d754458150f194c7b8fe04a16a5ca68ed36.webp",
+      "max_distance": 0.069
+    },
+    "g187_opening_diamond4_slot6_before_danshou_phase_prompt": {
+      "region": [
+        0.5208333333333334,
+        0.762962962962963,
+        0.6052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/4bbbccc9b4166ca7d4fcd363a095aebf6d6979bb55a13955f4d1dce95c2232a0.webp",
+      "max_distance": 0.084
+    },
+    "g187_sixth_slot_empty_after_danshou3_phase_prompt": {
+      "region": [
+        0.559375,
+        0.7861111111111111,
+        0.628125,
+        0.9064814814814814
+      ],
+      "template": "ui/62cc0ca1ff6bb08a6fd59d208b9bc109a3cecb7c7e11580c8c6c4853a29e390c.webp",
+      "max_distance": 0.072
+    },
+    "g187_slash_target_prompt": {
+      "region": [
+        0.359375,
+        0.7083333333333334,
+        0.6552083333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/56538b6ee093f4ee3f5c8f23b73d6b74068aa5bb885a3284fd3dce568b60a90c.webp",
+      "max_distance": 0.091
+    },
+    "g187_xiahou_dun_alive_at_opening_phase_prompt": {
+      "region": [
+        0.5802083333333333,
+        0.03888888888888889,
+        0.6072916666666667,
+        0.1574074074074074
+      ],
+      "template": "ui/5ce41285105fe5a3bda89fa51942c88a4bee79427b81eb349255a150f73c47a5.webp",
+      "max_distance": 0.084
+    },
+    "g187_xiahou_dun_dead_phase_prompt": {
+      "region": [
+        0.6276041666666666,
+        0.06481481481481481,
+        0.7151041666666667,
+        0.28425925925925927
+      ],
+      "template": "ui/5b49142f61bdd7a349f47be3cfa3c4058a81c17a1b3b14afe179de2b5014bd60.webp",
+      "max_distance": 0.099
+    },
+    "g187_xiahou_dun_dying_phase_prompt": {
+      "region": [
+        0.34739583333333335,
+        0.7083333333333334,
+        0.43385416666666665,
+        0.7296296296296296
+      ],
+      "template": "ui/fd7d3671c62a9ed49bacef58bffcfedbe38d695d9b8ecdd6b44fbaedc2591a66.webp",
+      "max_distance": 0.05
+    },
+    "g187_xiahou_dun_edge_selected": {
+      "region": [
+        0.5885416666666666,
+        0.33425925925925926,
+        0.7005208333333334,
+        0.362962962962963
+      ],
+      "selected_glow": 0.09
+    },
+    "g187_xiahou_dun_edge_unselected": {
+      "region": [
+        0.5885416666666666,
+        0.33425925925925926,
+        0.7005208333333334,
+        0.362962962962963
+      ],
+      "unselected_glow": 0.09
+    },
+    "g187_xiahou_shi_dying_phase_prompt": {
+      "region": [
+        0.334375,
+        0.7083333333333334,
+        0.45729166666666665,
+        0.7296296296296296
+      ],
+      "template": "ui/50f246be2a3b33af28795e12881faae4469588e2ab5ee95a99a3da184d4cb361.webp",
+      "max_distance": 0.057
+    },
+    "g187_xiahou_shi_edge_selected": {
+      "region": [
+        0.296875,
+        0.33611111111111114,
+        0.4192708333333333,
+        0.362962962962963
+      ],
+      "selected_glow": 0.09
+    },
+    "g187_xiahou_shi_edge_unselected": {
+      "region": [
+        0.296875,
+        0.33611111111111114,
+        0.4192708333333333,
+        0.362962962962963
+      ],
+      "unselected_glow": 0.09
+    },
+    "g187_xiahou_shi_fire_reveal_prompt": {
+      "region": [
+        0.27708333333333335,
+        0.7083333333333334,
+        0.7109375,
+        0.7296296296296296
+      ],
+      "template": "ui/4e4208940ecbe04ee4fe9e4efb47a7b42e8ae63917a967549932c3fc39281da3.webp",
+      "max_distance": 0.096
+    },
+    "g187_xiahou_shi_keep_hidden_card": {
+      "region": [
+        0.11770833333333333,
+        0.21574074074074073,
+        0.21302083333333333,
+        0.37222222222222223
+      ],
+      "template": "ui/0cf6857c0267c4e3934de520bd77ffe851de62a00ca588446536d036f4fd79e0.webp",
+      "max_distance": 0.1,
+      "alternates": [
+        {
+          "template": "ui/g187_xhs_cb_new.png",
+          "max_distance": 0.11
+        }
+      ]
+    },
+    "g187_xiahou_shi_qiaoshi_prompt": {
+      "region": [
+        0.20104166666666667,
+        0.7083333333333334,
+        0.8234375,
+        0.7296296296296296
+      ],
+      "template": "ui/20a2b72c09b81273a67d8b0a26727ba6933b2b1b3b0c8e648ddb415a3a6cd49c.webp",
+      "max_distance": 0.096
+    },
+    "g187_xiahou_shi_vine_equipped": {
+      "region": [
+        0.221875,
+        0.4740740740740741,
+        0.315625,
+        0.6407407407407407
+      ],
+      "template": "ui/a1e526f90e92cd88a54c011684f178b4c339285dcd0260f730c7553ddd729577.webp",
+      "max_distance": 0.073
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_113129_fd0457",
+        "frame": "s187_40.png"
+      }
+    },
+    "g187_ancien_blade_after_diamond9_group_6": {
+      "region": [
+        0.6291666666666667,
+        0.7444444444444445,
+        0.7229166666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/g187_blade_d9_new.png",
+      "max_distance": 0.11
+    },
+    "ganglie_option_790": {
+      "region": [
+        0.3645833333333333,
+        0.6203703703703703,
+        0.4583333333333333,
+        0.6731481481481482
+      ],
+      "green_button": 0.24
+    },
+    "ganglie_option_1130": {
+      "region": [
+        0.5416666666666666,
+        0.6203703703703703,
+        0.6354166666666666,
+        0.6731481481481482
+      ],
+      "green_button": 0.24
+    }
+  },
+  "actions": [
+    {
+      "label": "古锭刀已在装备区，发动第一次胆守",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "g187_danshou_first_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_ancient_blade_initially_installed_phase_prompt",
+        "g187_opening_diamond3_jink_in_slot3_phase_prompt",
+        "g187_opening_diamond4_slot6_before_danshou_phase_prompt",
+        "g187_xiahou_dun_alive_at_opening_phase_prompt",
+        "g187_danshou_first_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt",
+          "g187_diamond3_jink_first_ready_slot_available"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_step2_0231",
+          "g187_diamond3_jink_first_ready_slot_available"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_live0614c",
+          "g187_diamond3_jink_first_ready_slot_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次胆守选第三槽方块3闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.26197916666666665,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_first_prompt",
+        "g187_diamond3_jink_first_ready_slot_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_step2_0231",
+          "g187_diamond3_jink_first_ready_slot_available"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_live0614c",
+          "g187_diamond3_jink_first_ready_slot_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt",
+          "g187_diamond3_jink_first_raised_slot_selected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_step2_0231",
+          "g187_diamond3_jink_first_raised_slot_selected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_live0614c",
+          "g187_diamond3_jink_first_raised_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 2,
+        "label": "第一次胆守选第三槽方块3闪",
+        "count": 7,
+        "slot": 3,
+        "card": "♦3闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "方块3闪已选，胆守第一轮指定左上界夏侯氏",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.3302083333333333,
+        0.19537037037037036
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_first_prompt",
+        "g187_diamond3_jink_first_raised_slot_selected",
+        "g187_xiahou_shi_edge_unselected",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_step2_0231",
+          "g187_diamond3_jink_first_raised_slot_selected",
+          "g187_xiahou_shi_edge_unselected",
+          "g187_xiahou_dun_edge_unselected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_first_prompt_live0614c",
+          "g187_diamond3_jink_first_raised_slot_selected",
+          "g187_xiahou_shi_edge_unselected",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_danshou_first_prompt",
+          "g187_diamond3_jink_first_final_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "g187_xiahou_dun_edge_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g187_danshou_first_prompt_step2_0231",
+          "g187_diamond3_jink_first_final_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "g187_xiahou_dun_edge_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g187_danshou_first_prompt_live0614c",
+          "g187_diamond3_jink_first_final_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第一次胆守对左上界夏侯氏发动",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_danshou_first_prompt",
+        "g187_diamond3_jink_first_final_slot_selected",
+        "g187_xiahou_shi_edge_selected",
+        "battle_active_confirm",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "expect_any": [
+        [
+          "g187_danshou_first_prompt_step2_0231",
+          "g187_diamond3_jink_first_final_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "battle_active_confirm",
+          "g187_xiahou_dun_edge_unselected"
+        ],
+        [
+          "g187_danshou_first_prompt_live0614c",
+          "g187_diamond3_jink_first_final_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "battle_active_confirm",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "从界夏侯氏的装备区选择藤甲弃置",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "g187_xiahou_shi_vine_equipped",
+      "expect": [
+        "g187_danshou_dismantle_panel",
+        "g187_xiahou_shi_keep_hidden_card",
+        "g187_xiahou_shi_vine_equipped"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g187_diamond5_after_first_cost_in_slot6_phase_prompt",
+          "g187_diamond6_slash_after_first_danshou_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "藤甲已弃，发动第二次胆守",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "g187_danshou_second_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_diamond5_after_first_cost_in_slot6_phase_prompt",
+        "g187_diamond6_slash_after_first_danshou_phase_prompt",
+        "g187_danshou_second_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_second_prompt",
+          "g187_diamond5_jink_second_ready_slot_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次胆守先选择方块5闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.5557291666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_second_prompt",
+        "g187_diamond5_jink_second_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_second_prompt",
+          "g187_diamond5_jink_raised_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "第二次胆守先选择方块5闪",
+        "count": 6,
+        "slot": 6,
+        "card": "♦5闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "方块5闪已抬起，再选择方块4闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4666666666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_second_prompt",
+        "g187_diamond5_jink_raised_slot_selected",
+        "g187_diamond4_jink_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_second_prompt",
+          "g187_diamond4_jink_raised_slot_selected",
+          "g187_diamond5_after_diamond4_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "方块5闪已抬起，再选择方块4闪",
+        "count": 6,
+        "slot": 5,
+        "card": "♦4闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "两张闪已抬起，选择右上夏侯惇",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.6645833333333333,
+        0.18888888888888888
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_second_prompt",
+        "g187_diamond4_jink_raised_slot_selected",
+        "g187_diamond5_after_diamond4_slot_selected",
+        "g187_xiahou_dun_edge_unselected",
+        "g187_xiahou_shi_edge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_danshou_second_prompt",
+          "g187_diamond4_confirm_selected_slot_selected",
+          "g187_diamond5_confirm_selected_slot_selected",
+          "g187_xiahou_dun_edge_selected",
+          "g187_xiahou_shi_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次胆守确认向夏侯惇取得方块9酒",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_danshou_second_prompt",
+        "g187_diamond4_confirm_selected_slot_selected",
+        "g187_diamond5_confirm_selected_slot_selected",
+        "g187_xiahou_dun_edge_selected",
+        "battle_active_confirm",
+        "g187_xiahou_shi_edge_unselected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "拿到方块9酒后选择第五槽",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.5020833333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_diamond9_wine_received_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_diamond9_wine_raised_slot_selected",
+          "g187_drink_wine_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "拿到方块9酒后选择第五槽",
+        "count": 5,
+        "slot": 5,
+        "card": "♦9酒",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认饮方块9酒",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_diamond9_wine_raised_slot_selected",
+        "g187_drink_wine_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "饮酒结算后选第三槽方块6杀",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_fifth_slot_empty_after_wine_phase_prompt",
+        "g187_diamond6_slash_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_diamond6_slash_raised_slot_selected",
+          "g187_xiahou_dun_edge_unselected",
+          "g187_xiahou_shi_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 13,
+        "label": "饮酒结算后选第三槽方块6杀",
+        "count": 4,
+        "slot": 3,
+        "card": "♦6杀（酒杀）",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "方块6杀指定已空手的右上夏侯惇",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.6645833333333333,
+        0.18888888888888888
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_diamond6_slash_raised_slot_selected",
+        "g187_xiahou_dun_edge_unselected",
+        "g187_xiahou_shi_edge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_diamond6_slash_confirm_selected_slot_selected",
+          "g187_xiahou_dun_edge_selected",
+          "g187_xiahou_shi_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对夏侯惇用酒杀，等待古锭刀和刚烈",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_diamond6_slash_confirm_selected_slot_selected",
+        "g187_xiahou_dun_edge_selected",
+        "battle_active_confirm",
+        "g187_xiahou_shi_edge_unselected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "刚烈选择受1点伤害",
+      "tap": [
+        0.5885416666666666,
+        0.6509259259259259
+      ],
+      "expect": [
+        "battle_countdown",
+        "ganglie_option_790",
+        "ganglie_option_1130"
+      ],
+      "auxiliary": [
+        "g187_ganglie_option_prompt",
+        "g187_ganglie_accept_damage"
+      ],
+      "timeout": 14,
+      "settle": 0
+    },
+    {
+      "label": "刚烈伤害结算后选择第三槽红桃A万箭齐发",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_heart_a_archery_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_heart_a_archery_raised_slot_selected",
+          "g187_archery_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 17,
+        "label": "刚烈伤害结算后选择第三槽红桃A万箭齐发",
+        "count": 3,
+        "slot": 3,
+        "card": "♥A万箭齐发",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认万箭齐发",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_heart_a_archery_raised_slot_selected",
+        "g187_archery_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "万箭齐发致夏侯惇濒死，取消求桃",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_xiahou_dun_dying_phase_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_xiahou_dun_dead_phase_prompt",
+          "g187_xiahou_shi_qiaoshi_prompt",
+          "g187_diamond8_jink_after_defeating_xiahou_dun_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "夏侯惇阵亡并发奖励后确认界夏侯氏的樵拾",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_xiahou_shi_qiaoshi_prompt",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "g187_diamond8_jink_after_defeating_xiahou_dun_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "樵拾补牌完成后发动第三次胆守",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "g187_danshou_third_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "g187_diamond9_jink_after_qiaoshi_phase_prompt",
+        "g187_danshou_third_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_third_prompt",
+          "g187_xiahou_shi_edge_selected",
+          "g187_ancien_blade_danshou3_ready_slot_available",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第三次胆守先选装备区古锭刀",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.6453125,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_third_prompt",
+        "g187_xiahou_shi_edge_selected",
+        "g187_ancien_blade_danshou3_ready_slot_available",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_third_prompt",
+          "g187_xiahou_shi_edge_selected",
+          "g187_ancient_blade_danshou3_selected_slot_selected",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "古锭刀已选，再选方块9闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4921875,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_third_prompt",
+        "g187_xiahou_shi_edge_selected",
+        "g187_ancient_blade_danshou3_selected_slot_selected",
+        "g187_diamond9_jink_danshou3_ready_slot_available",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_third_prompt",
+          "g187_ancien_blade_after_diamond9_group_6",
+          "g187_diamond9_jink_danshou3_selected_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选方块8闪，凑齐第三次胆守的三张牌",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.415625,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_third_prompt",
+        "g187_ancien_blade_after_diamond9_group_6",
+        "g187_diamond9_jink_danshou3_selected_slot_selected",
+        "g187_diamond8_jink_danshou3_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_danshou_third_prompt",
+          "g187_ancient_blade_equipped_left_edge",
+          "g187_diamond9_jink_danshou3_left_edge",
+          "g187_diamond8_jink_danshou3_selected_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "再选方块8闪，凑齐第三次胆守的三张牌",
+        "count": 7,
+        "slot": 5,
+        "card": "♦8闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认三张弃牌及自动选中的左上界夏侯氏",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_danshou_third_prompt",
+        "g187_ancient_blade_equipped_left_edge",
+        "g187_diamond9_jink_danshou3_left_edge",
+        "g187_diamond8_jink_danshou3_selected_slot_selected",
+        "g187_xiahou_shi_edge_selected",
+        "battle_active_confirm",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "第三次胆守结算后选择手中方块A诸葛连弩",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "g187_sixth_slot_empty_after_danshou3_phase_prompt",
+        "g187_diamond_a_crossbow_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_diamond_a_crossbow_selected_slot_selected",
+          "g187_crossbow_equip_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "第三次胆守结算后选择手中方块A诸葛连弩",
+        "count": 5,
+        "slot": 1,
+        "card": "♦A诸葛连弩",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认装备方块A诸葛连弩",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_diamond_a_crossbow_selected_slot_selected",
+        "g187_crossbow_equip_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "装好连弩后选择第四槽方块7杀",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "g187_diamond7_slash_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_diamond7_slash_auto_aimed_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 28,
+        "label": "装好连弩后选择第四槽方块7杀",
+        "count": 4,
+        "slot": 4,
+        "card": "♦7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "方块7杀只确认已自动选中的左上界夏侯氏",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_diamond7_slash_auto_aimed_slot_selected",
+        "g187_xiahou_shi_edge_selected",
+        "g187_slash_target_prompt",
+        "battle_active_confirm",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "方块7杀出完后发动第四次胆守",
+      "timeout": 15,
+      "settle": 0.8,
+      "tap": "g187_danshou_fourth_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "g187_diamond7_jink_retained_after_slash_phase_prompt",
+        "g187_fourth_slot_empty_after_diamond7_slash_phase_prompt",
+        "g187_danshou_fourth_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_fourth_prompt",
+          "g187_xiahou_shi_edge_selected",
+          "g187_crossbow_equipped_to_pay_danshou4_slot_available",
+          "g187_xiahou_dun_edge_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第四次胆守先选装备中的诸葛连弩",
+      "timeout": 15,
+      "settle": 0.5,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_fourth_prompt",
+        "g187_xiahou_shi_edge_selected",
+        "g187_crossbow_equipped_to_pay_danshou4_slot_available",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_fourth_prompt",
+          "g187_crossbow_danshou4_selected_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选第三槽方块7闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_fourth_prompt",
+        "g187_crossbow_danshou4_selected_slot_selected",
+        "g187_diamond7_jink_danshou4_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_fourth_prompt",
+          "g187_diamond7_jink_danshou4_selected_slot_selected",
+          "g187_crossbow_after_diamond7_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 32,
+        "label": "再选第三槽方块7闪",
+        "count": 3,
+        "slot": 3,
+        "card": "♦7闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "再选第二槽方块6闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_fourth_prompt",
+        "g187_diamond7_jink_danshou4_selected_slot_selected",
+        "g187_crossbow_after_diamond7_slot_selected",
+        "g187_diamond6_jink_danshou4_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g187_danshou_fourth_prompt",
+          "g187_diamond6_jink_danshou4_selected_slot_selected",
+          "g187_diamond7_jink_after_diamond6_slot_selected",
+          "g187_crossbow_after_diamond6_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 33,
+        "label": "再选第二槽方块6闪",
+        "count": 3,
+        "slot": 2,
+        "card": "♦6闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "最后选择第一槽方块2闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_danshou_fourth_prompt",
+        "g187_diamond6_jink_danshou4_selected_slot_selected",
+        "g187_diamond7_jink_after_diamond6_slot_selected",
+        "g187_crossbow_after_diamond6_slot_selected",
+        "g187_diamond2_jink_danshou4_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_danshou_fourth_prompt",
+          "g187_diamond2_jink_danshou4_final_slot_selected",
+          "g187_diamond6_jink_danshou4_final_slot_selected",
+          "g187_diamond7_jink_danshou4_final_slot_selected",
+          "g187_crossbow_danshou4_final_slot_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 34,
+        "label": "最后选择第一槽方块2闪",
+        "count": 3,
+        "slot": 1,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "四张牌均抬起，确认第四次胆守的唯一目标界夏侯氏",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_danshou_fourth_prompt",
+        "g187_diamond2_jink_danshou4_final_slot_selected",
+        "g187_diamond6_jink_danshou4_final_slot_selected",
+        "g187_diamond7_jink_danshou4_final_slot_selected",
+        "g187_crossbow_danshou4_final_slot_selected",
+        "g187_xiahou_shi_edge_selected",
+        "battle_active_confirm",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "胆守双方摸牌结算后选择第一槽方块Q火攻",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "g187_diamond_q_fire_ready_slot_available",
+        "g187_fire_two_cards_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_diamond_q_fire_auto_aimed_slot_selected",
+          "g187_xiahou_shi_edge_selected",
+          "g187_xiahou_dun_edge_unselected",
+          "g187_fire_two_cards_phase_prompt",
+          "g187_fire_target_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 36,
+        "label": "胆守双方摸牌结算后选择第一槽方块Q火攻",
+        "count": 2,
+        "slot": 1,
+        "card": "♦Q火攻",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "核对客户端自动选中界夏侯氏，确认火攻",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_diamond_q_fire_auto_aimed_slot_selected",
+        "g187_xiahou_shi_edge_selected",
+        "g187_fire_target_prompt",
+        "battle_active_confirm",
+        "g187_xiahou_dun_edge_unselected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "界夏侯氏展示红桃K闪时选择同花色的红桃2闪",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g187_xiahou_shi_fire_reveal_prompt",
+        "g187_heart2_jink_for_fire_slot_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g187_heart2_jink_for_fire_selected_slot_selected",
+          "g187_xiahou_shi_fire_reveal_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 38,
+        "label": "界夏侯氏展示红桃K闪时选择同花色的红桃2闪",
+        "count": 1,
+        "slot": 1,
+        "card": "♥K闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认弃红桃2闪以结算火攻伤害",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_heart2_jink_for_fire_selected_slot_selected",
+        "g187_xiahou_shi_fire_reveal_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "界夏侯氏濒死后取消求桃，等待结算",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g187_xiahou_shi_dying_phase_prompt",
+        "battle_disabled_confirm",
+        "g187_xiahou_dun_dead_phase_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [
+    "g187_diamond3_jink_first_ready_slot_available",
+    "g187_diamond5_after_diamond4_slot_selected",
+    "g187_diamond5_confirm_selected_slot_selected",
+    "g187_diamond5_jink_raised_slot_selected"
+  ],
+  "kind": "recipe"
+}

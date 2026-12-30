@@ -1,0 +1,1614 @@
+{
+  "stage": 352,
+  "title": "蛮王镇五溪",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=152",
+  "locators": {
+    "g352_ganning_terminal_native": {
+      "dying_response": {
+        "seat_roi": [
+          0.6098958333333333,
+          0.10277777777777777,
+          0.6682291666666667,
+          0.23425925925925925
+        ]
+      }
+    },
+    "g352_chen_gong_second_rescue_native": {
+      "dying_response": {
+        "seat_roi": [
+          0.078125,
+          0.28703703703703703,
+          0.13177083333333334,
+          0.41944444444444445
+        ]
+      }
+    },
+    "g352_axe_payment_two_cards": {
+      "region": [
+        0.20989583333333334,
+        0.7083333333333334,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/6dc65541da567955fdbad4721d4ecb0274fa91604e620461073df20b32921def.webp",
+      "max_distance": 0.085
+    },
+    "g352_borrow_two_ordered_targets": {
+      "region": [
+        0.20989583333333334,
+        0.7083333333333334,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/d18f715024b43ef128fd1172356e7452824868bb3aa32fb2e32f40a0e19d5eeb.webp",
+      "max_distance": 0.085
+    },
+    "g352_bow_holder_selected": {
+      "region": [
+        0.27291666666666664,
+        0.03888888888888889,
+        0.2875,
+        0.3101851851851852
+      ],
+      "template": "ui/f830e6e0b4b259b109400a6593374fe58047bf9c8f5a89d35d9dedf942c80c3d.webp",
+      "max_distance": 0.069
+    },
+    "g352_bow_rebel_selected_for_chain": {
+      "region": [
+        0.27291666666666664,
+        0.03888888888888889,
+        0.2875,
+        0.3101851851851852
+      ],
+      "template": "ui/d3fa4f34b721e706e2e02977f684fb11c1bef7ba96955ce540630ca6b5561097.webp",
+      "max_distance": 0.069
+    },
+    "g352_cancel_left_rebel_peach": {
+      "region": [
+        0.61875,
+        0.6277777777777778,
+        0.7328125,
+        0.6981481481481482
+      ],
+      "template": "ui/743b4308bcf0f235c43176100c2b70d7762bea104baec834d3f4ca81f3a997af.webp",
+      "max_distance": 0.09
+    },
+    "g352_cancel_right_rebel_peach": {
+      "region": [
+        0.61875,
+        0.6277777777777778,
+        0.7328125,
+        0.6981481481481482
+      ],
+      "template": "ui/e3688a612b187890ac2ed8b1ddebcefbaf0410b7e2be41d1e9b55a4181f1a6d9.webp",
+      "max_distance": 0.09
+    },
+    "g352_chain_choice": {
+      "region": [
+        0.20989583333333334,
+        0.7083333333333334,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/752319e1a3bba9c6ea92fcf547ef7a4a430d815c6ad650985d31be05b74078db.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_diamond9_wine_card": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.6442708333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/ea5f3fa3d83080432d74b0e40c4c723aabd6768396e52a581819f7332843b977.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_diamond_a_crossbow_card": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.6442708333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/7ed54e200e9857b98c0d0f5b30a25750e70f88216a187aaf6475b3efff6608dd.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_dismantle_heart_q_card": {
+      "region": [
+        0.6640625,
+        0.7648148148148148,
+        0.7427083333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/6c2a372cfe8c0b9dc3389ac1a8a47be8bb21f89e696ac09527e2677476629348.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_dismantlement_target": {
+      "region": [
+        0.20989583333333334,
+        0.7083333333333334,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/3d4ee42e409478df3096c3aa88014a90971f9cf94c06857fb3e3e1008703ab48.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_first_black2_card": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/d84c4b20f286019c478c9a0423a84bd15d38225738408af31c432c8e714afa19.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_heart5_bow_card": {
+      "region": [
+        0.7625,
+        0.7648148148148148,
+        0.8411458333333334,
+        0.8407407407407408
+      ],
+      "template": "ui/476f46214ec7ee20462e2d1cbc4c0246514394fddea0664748a5494ff8f72515.webp",
+      "max_distance": 0.085
+    },
+    "g352_choose_spade_k_borrow_card": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.6442708333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/2058e0e14d3121635d1ac3a4b2ad43e1c842fd7f44a599d938a6cb9b04293cb1.webp",
+      "max_distance": 0.085
+    },
+    "g352_commit_chain": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/d1c7bf803cef2b88b945bcbebaee94807c05c6f4174ed7ce075e298fd38e06bd.webp",
+      "max_distance": 0.09
+    },
+    "g352_confirm_axe_cost": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/46e26cbcee9d352b9e957d47abb073c456034e231ac5e1f918f66416d668f249.webp",
+      "max_distance": 0.09
+    },
+    "g352_confirm_dismantlement": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/f0075adb9298b5aef801253510a6011626b3232dd0c2606ebde1095ce55b7bf4.webp",
+      "max_distance": 0.09
+    },
+    "g352_confirm_right_upper_slash": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/7a46f77e84f0f8d5fd2f4f0f48c79914c618f335d0d80000111ada0b6c21c8c5.webp",
+      "max_distance": 0.09
+    },
+    "g352_confirm_spade_k_borrow": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/e414390e27a583f8a759a8aa3460182aba87797a6d09288606edff2738375586.webp",
+      "max_distance": 0.09
+    },
+    "g352_confirm_wine": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/9b7d6b19f0525985f3edb8a9c998f4217e7e0ca3aba8ae7e6737f471315dd570.webp",
+      "max_distance": 0.09
+    },
+    "g352_crossbow_raised": {
+      "region": [
+        0.565625,
+        0.7481481481481481,
+        0.6442708333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/73437a473d5e663982999288bacd1207cdfd0d29806885d2a0df1a67931599d2.webp",
+      "max_distance": 0.085
+    },
+    "g352_decline_north_peach": {
+      "region": [
+        0.61875,
+        0.6277777777777778,
+        0.7328125,
+        0.6981481481481482
+      ],
+      "template": "ui/f49b37e5627d37a5e7a56a50ec24053ee28d33ed0b2ed4e59c45a7cb16a92bc7.webp",
+      "max_distance": 0.09
+    },
+    "g352_delu_in_equipment": {
+      "region": [
+        0.32708333333333334,
+        0.47962962962962963,
+        0.42083333333333334,
+        0.674074074074074
+      ],
+      "template": "ui/8a4b241d2d374e72970fa6382def714b43774e4edf783fbf9bc128019a39954a.webp",
+      "max_distance": 0.09
+    },
+    "g352_diamond5_axe_raised": {
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/8fa510dd55b083ab10c4afbe1bc09bb3f042548903d43889f6e0a3c931fa5482.webp",
+      "max_distance": 0.085
+    },
+    "g352_diamond9_wine_raised": {
+      "region": [
+        0.565625,
+        0.7481481481481481,
+        0.6442708333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/4d07ffb2701e2e330486fc77a52285d17fe732b5e82f4b6291eb2bd86b124334.webp",
+      "max_distance": 0.085
+    },
+    "g352_dismantlement_panel": {
+      "region": [
+        0.40625,
+        0.17407407407407408,
+        0.6052083333333333,
+        0.2574074074074074
+      ],
+      "template": "ui/e2becf8cf7bac3e435ee400279ce130a732873518482f9ed7deefd92951cfa47.webp",
+      "max_distance": 0.09
+    },
+    "g352_drag_diamond10_to_north_rebel_card": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/d2930637d86f873d3382a94d7c98a7bf0489d437ec0c7e7b6bb67d6e74298bee.webp",
+      "max_distance": 0.085
+    },
+    "g352_drag_wine_slash_to_left_rebel_card": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/6edbbcbb9a010ee26f9fc6083220079cb2004ba737ed2eee00fe26688be8671c.webp",
+      "max_distance": 0.085
+    },
+    "g352_east_ally_lender_selected": {
+      "region": [
+        0.858,
+        0.3,
+        0.875,
+        0.5
+      ],
+      "selected_glow": 0.04
+    },
+    "g352_east_ally_selected_for_dismantlement": {
+      "region": [
+        0.8453125,
+        0.20092592592592592,
+        0.8598958333333333,
+        0.4583333333333333
+      ],
+      "template": "ui/517cc2c8a522f47942937ff6dcea56194b0ba3ccc61f708a01e487ec776c3b60.webp",
+      "max_distance": 0.069
+    },
+    "g352_equip_axe_button": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/1a5cfc858928692e8e26110804740ed9f35d1e03e2edc6b1ffa7e1ba06d35efc.webp",
+      "max_distance": 0.09
+    },
+    "g352_equip_bow_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/2d095730c28b0d389a73519b3251a984490c507e086117606717672ed3de51fe.webp",
+      "max_distance": 0.09
+    },
+    "g352_equip_crossbow": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/b9dfa82d5aafe8be8b01a5dd7e18f5e952fcfba05c30ccfb77b39bc098289885.webp",
+      "max_distance": 0.09
+    },
+    "g352_finish_upper_right_club8_card": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/80c11fc5ae891e87f5cc9d9458d7bf90b650c7bbab79ecc078f8a4733c1bcf14.webp",
+      "max_distance": 0.085
+    },
+    "g352_finish_upper_right_club9_card": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.6442708333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/b99a74e4ca7fac17df161f16fa95aec81c5b44a5b8633c897d3fd23be0240511.webp",
+      "max_distance": 0.085
+    },
+    "g352_finish_upper_right_diamond_k_card": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/f55f6ced16614ec9f7ce8a23c8325c35433a87ced83bde8376185847bc610530.webp",
+      "max_distance": 0.085
+    },
+    "g352_first_borrow_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/c68dba6afaa7fb68c2a06ea167487b156f8cb8413fa42c6e1c9aca3363a8e4d1.webp",
+      "max_distance": 0.09
+    },
+    "g352_first_slash_on_right_upper_rebel": {
+      "region": [
+        0.6052083333333333,
+        0.03888888888888889,
+        0.6203125,
+        0.3101851851851852
+      ],
+      "template": "ui/2f72ace048ea89085085a2c2d80143fa735c900db8e6b3b762a7e24e67e7afd8.webp",
+      "max_distance": 0.069
+    },
+    "g352_first_slash_target": {
+      "region": [
+        0.20989583333333334,
+        0.7083333333333334,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/b1447044788fa052591264d58fea43aa51f99f8ea59787f267813573fdc73592.webp",
+      "max_distance": 0.085
+    },
+    "g352_heart5_bow_raised": {
+      "region": [
+        0.7625,
+        0.7481481481481481,
+        0.8411458333333334,
+        0.8240740740740741
+      ],
+      "template": "ui/3f853503e9f1999e706742180af4beddb0c8187831fdc603188ad5245c80175f.webp",
+      "max_distance": 0.085
+    },
+    "g352_heart_k_horse_cost_ready": {
+      "region": [
+        0.8609375,
+        0.7648148148148148,
+        0.9395833333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/160433d4d98e3f9c31318cca7b169d8d1c85b9d443c4615ba3006831f60cc0a0.webp",
+      "max_distance": 0.085
+    },
+    "g352_heart_k_horse_cost_selected": {
+      "region": [
+        0.8609375,
+        0.7481481481481481,
+        0.9395833333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/5a7428d6dc53f27fe81e2712182b9123c092ea4b70f3d868ce7fcf2b06fd60f9.webp",
+      "max_distance": 0.085
+    },
+    "g352_heart_q_dismantlement_raised": {
+      "region": [
+        0.6640625,
+        0.7481481481481481,
+        0.7427083333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/53d1f8a81979b756a7fdf014fb38dfd13a1900ebb77957e09a792d0fa78c9066.webp",
+      "max_distance": 0.085
+    },
+    "g352_heart_q_dismantlement_targeted": {
+      "region": [
+        0.6640625,
+        0.7481481481481481,
+        0.7427083333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/8a02770d76291c2fa572eb209adfc18c51bb1ffd03aa00430ae9cf2cc6ff6571.webp",
+      "max_distance": 0.085
+    },
+    "g352_jili_confirm_after_axe": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/2131353ffc0bfcd905e4dad5a195a58f4b450b176ce81e68fdb278a698f4da6f.webp",
+      "max_distance": 0.09
+    },
+    "g352_jili_confirm_first": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/f350ef52bf28449a1bbcb14fc3f99e869c50d3cbb915c33af95994819f3096a4.webp",
+      "max_distance": 0.09
+    },
+    "g352_jili_offer_after_axe": {
+      "region": [
+        0.3885416666666667,
+        0.7083333333333334,
+        0.64375,
+        0.7425925925925926
+      ],
+      "template": "ui/9e4ae24a94af5678c9f0ed6b339fc02282d9ffe5a441a4a23201757b31336091.webp",
+      "max_distance": 0.085
+    },
+    "g352_jili_offer_after_first_borrow": {
+      "region": [
+        0.3885416666666667,
+        0.7083333333333334,
+        0.64375,
+        0.7425925925925926
+      ],
+      "template": "ui/cad7800d6eaea2f93e69be0c8ebf2de92d3c687b4cda9ecdbc09e02be4786005.webp",
+      "max_distance": 0.085
+    },
+    "g352_left_rebel_defeated": {
+      "region": [
+        0.0078125,
+        0.19814814814814816,
+        0.11458333333333333,
+        0.47962962962962963
+      ],
+      "template": "ui/8254a4929d622869583d8c2a656abc0d00db98ff52958faff45c02ff2093ceb9.webp",
+      "max_distance": 0.14
+    },
+    "g352_left_rebel_first_peach": {
+      "region": [
+        0.32864583333333336,
+        0.7083333333333334,
+        0.6802083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/84ca4e3d6205e703311d83b3fff21577f1be8d5adb256110ab572219333b54ee.webp",
+      "max_distance": 0.085
+    },
+    "g352_north_rebel_defeated": {
+      "region": [
+        0.26875,
+        0.03611111111111111,
+        0.39427083333333335,
+        0.32314814814814813
+      ],
+      "template": "ui/b4554280d2c4339e8bbc96ba3313f0fe1308c35ab059000afc1d850212c862eb.webp",
+      "max_distance": 0.14
+    },
+    "g352_north_rebel_dying": {
+      "region": [
+        0.32135416666666666,
+        0.7083333333333334,
+        0.6875,
+        0.7425925925925926
+      ],
+      "template": "ui/f42835219f45d83757e72f9b4dd2fc4c95dd684ac26ff75f4fcf20d303428c7b.webp",
+      "max_distance": 0.085
+    },
+    "g352_north_rebel_selected_for_borrow": {
+      "region": [
+        0.27291666666666664,
+        0.03888888888888889,
+        0.2875,
+        0.3101851851851852
+      ],
+      "template": "ui/52009fa3f33c49aa841d1f94c9aee7d6f0751dd5878c768d26424b0c2a37e7af.webp",
+      "max_distance": 0.069
+    },
+    "g352_opening_black2_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/61a73ecbecebc51a53b409b80eb80d9ef5be801abd92e9914843f107eab97ea3.webp",
+      "max_distance": 0.085
+    },
+    "g352_opening_black2_targeted": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/f00538759f0d93967c840e20d9c09544bfbc5e83e6f8e8bddc291017fa99b320.webp",
+      "max_distance": 0.085
+    },
+    "g352_opening_left_rebel_selected": {
+      "region": [
+        0.0078125,
+        0.20555555555555555,
+        0.022395833333333334,
+        0.46574074074074073
+      ],
+      "template": "ui/0c3f3f0ab8bcd190433021ed88131a88d2f7cea10674f68e242aef8259d8feeb.webp",
+      "max_distance": 0.069
+    },
+    "g352_own_target_selected": {
+      "region": [
+        0.8541666666666666,
+        0.7027777777777777,
+        0.86875,
+        0.9740740740740741
+      ],
+      "template": "ui/ce3a96c5352f21f76ceee654e5d312cb3f89ddcb914c8b0ebc3627ece354a6ab.webp",
+      "max_distance": 0.069
+    },
+    "g352_right_rebel_terminal_prompt": {
+      "region": [
+        0.32135416666666666,
+        0.7083333333333334,
+        0.6828125,
+        0.7425925925925926
+      ],
+      "template": "ui/57061505e01e6c32f629244f3c606b2850cec50e3bb5fb54e934c979d32fd1bd.webp",
+      "max_distance": 0.085
+    },
+    "g352_second_borrow_targets": {
+      "region": [
+        0.20989583333333334,
+        0.7083333333333334,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/52f147e54b8557187fe63df3e11fbbc42102326ad27e057a808f807683935180.webp",
+      "max_distance": 0.085
+    },
+    "g352_select_diamond5_axe_card": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/dcd3f2684f531643b9a2f9351b527678bf5fc25b3c06eb8ed0f2af263668d690.webp",
+      "max_distance": 0.085
+    },
+    "g352_select_opening_chain_card": {
+      "region": [
+        0.6088541666666667,
+        0.7648148148148148,
+        0.703125,
+        0.8351851851851851
+      ],
+      "template": "ui/d4438e7f80682fc914f9d283a91d542f39c33db16f8a8c05311d331e86d4746a.webp",
+      "max_distance": 0.084
+    },
+    "g352_select_spade_q_borrow_card": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/8ece433f58b70df300e75aefde2c2143d74e7f4bc9ba19f69cac1087eed067aa.webp",
+      "max_distance": 0.085
+    },
+    "g352_spade_j_chain_both_selected": {
+      "region": [
+        0.6640625,
+        0.7481481481481481,
+        0.7427083333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/decd408a0b2aeb757a0635204e8ca3d7926dadc80c8f1f71cb3b08e230f26c15.webp",
+      "max_distance": 0.085
+    },
+    "g352_spade_j_chain_first_selected": {
+      "region": [
+        0.6640625,
+        0.7481481481481481,
+        0.7427083333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/d9ada339fbf64d83cea2e4bb17eb6e9278b8018b41160bc329592e54cdef6793.webp",
+      "max_distance": 0.085
+    },
+    "g352_spade_j_chain_ready": {
+      "region": [
+        0.6640625,
+        0.7481481481481481,
+        0.7427083333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/eb44de4782befccc2d1c213aa872abc2bbce76fd6ef67ceb37dd9d0b23c7f551.webp",
+      "max_distance": 0.085
+    },
+    "g352_spade_k_borrow_raised": {
+      "region": [
+        0.565625,
+        0.7481481481481481,
+        0.6442708333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/81ffba74178c60a4308460a4a1b138c4346452c4515a2dd32cc348446b88d51a.webp",
+      "max_distance": 0.085
+    },
+    "g352_spade_q_borrow_raised": {
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/4f7a8a64ea1a67a0897b32bbf5752731b8ea17d5a80fd9b5b75154274f2a560f.webp",
+      "max_distance": 0.085
+    },
+    "g352_vine_armor_cost_ready": {
+      "region": [
+        0.7625,
+        0.7648148148148148,
+        0.8411458333333334,
+        0.8407407407407408
+      ],
+      "template": "ui/061dad1e9d859810be44dbe6e3a8f70a1d9843ab2a2371a97e01d2e161eea968.webp",
+      "max_distance": 0.085
+    },
+    "g352_vine_armor_cost_selected": {
+      "region": [
+        0.7625,
+        0.7481481481481481,
+        0.8411458333333334,
+        0.8240740740740741
+      ],
+      "template": "ui/be8adaa35b1e222e74254ee6ef318af559d9c5ef6ce1408e871840443b7ff3de.webp",
+      "max_distance": 0.085
+    },
+    "g352_vine_armor_cost_selected_with_horse": {
+      "region": [
+        0.7625,
+        0.7481481481481481,
+        0.8411458333333334,
+        0.8240740740740741
+      ],
+      "template": "ui/dca8cc2c26ddba270c7a538babc1016898a29a6f3d69485cd60a373e48b3ad9a.webp",
+      "max_distance": 0.085
+    },
+    "g352_table_picker_wide_equipment_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g352_table_picker_678_670_48_present": {
+      "region": [
+        0.34010416666666665,
+        0.512962962962963,
+        0.3651041666666667,
+        0.5546296296296296
+      ],
+      "min_brightness": 0.52
+    },
+    "axe_equipment_1308_present": {
+      "region": [
+        0.6604166666666667,
+        0.8564814814814815,
+        0.6942708333333333,
+        0.899074074074074
+      ],
+      "orange_button": 0.33
+    },
+    "axe_equipment_1113_present": {
+      "region": [
+        0.5588541666666667,
+        0.8564814814814815,
+        0.5927083333333333,
+        0.899074074074074
+      ],
+      "orange_button": 0.33
+    }
+  },
+  "actions": [
+    {
+      "label": "点第七槽黑桃J铁索连环",
+      "timeout": 35,
+      "settle": 0.12,
+      "tap": "g352_select_opening_chain_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_select_opening_chain_card"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g352_select_opening_chain_card"
+        ]
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "先选最左反贼",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.07552083333333333,
+        0.3490740740740741
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_chain_choice",
+        "g352_spade_j_chain_ready"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "再点上偏左持麒麟弓的反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.3359375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "g352_chain_choice",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_spade_j_chain_first_selected",
+        "g352_opening_left_rebel_selected"
+      ]
+    },
+    {
+      "label": "核对两名反贼后确定铁索连环",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g352_bow_rebel_selected_for_chain",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_spade_j_chain_both_selected",
+        "g352_commit_chain"
+      ]
+    },
+    {
+      "label": "点第五槽黑桃Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g352_select_spade_q_borrow_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_select_spade_q_borrow_card"
+      ],
+      "skip_if": [
+        [
+          "g352_spade_q_borrow_raised",
+          "g352_borrow_two_ordered_targets"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": []
+    },
+    {
+      "label": "借刀第一目标为上偏左持麒麟弓者",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.3359375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_borrow_two_ordered_targets"
+      ],
+      "auxiliary": [
+        "g352_spade_q_borrow_raised"
+      ]
+    },
+    {
+      "label": "借刀第二目标为右下自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_borrow_two_ordered_targets",
+        "g352_bow_holder_selected"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "确定借刀组合，取得麒麟弓",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g352_borrow_two_ordered_targets",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_own_target_selected",
+        "g352_first_borrow_confirm"
+      ]
+    },
+    {
+      "label": "确认蒺藜摸牌",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g352_jili_offer_after_first_borrow",
+        "g352_jili_confirm_first"
+      ]
+    },
+    {
+      "label": "选择8/8红桃5麒麟弓",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_choose_heart5_bow_card"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6453125,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 8,
+        "count": 8
+      }
+    },
+    {
+      "label": "确认装备麒麟弓",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_heart5_bow_raised",
+        "g352_equip_bow_confirm"
+      ]
+    },
+    {
+      "label": "选择2/7梅花2杀",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_choose_first_black2_card"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.1984375,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 7
+      }
+    },
+    {
+      "label": "选择上偏右反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6729166666666667,
+        0.1638888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_first_slash_target"
+      ],
+      "auxiliary": [
+        "g352_opening_black2_raised"
+      ]
+    },
+    {
+      "label": "确认黑色2杀打上偏右反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g352_first_slash_on_right_upper_rebel",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_opening_black2_targeted",
+        "g352_confirm_right_upper_slash"
+      ]
+    },
+    {
+      "label": "选择5/6方块5贯石斧",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_select_diamond5_axe_card"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.5020833333333333,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    {
+      "label": "确认装备贯石斧",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_diamond5_axe_raised",
+        "g352_equip_axe_button"
+      ]
+    },
+    {
+      "label": "贯石斧更换攻击范围后确认蒺藜",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g352_jili_offer_after_axe",
+        "g352_jili_confirm_after_axe"
+      ]
+    },
+    {
+      "label": "选择7/10红桃Q过河拆桥",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_choose_dismantle_heart_q_card"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.45989583333333334,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 7,
+        "count": 10
+      }
+    },
+    {
+      "label": "选择右侧有的卢的忠臣",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.9098958333333333,
+        0.3388888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_choose_dismantlement_target"
+      ],
+      "auxiliary": [
+        "g352_heart_q_dismantlement_raised"
+      ]
+    },
+    {
+      "label": "核对右侧忠臣后确定过河拆桥",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_heart_q_dismantlement_targeted",
+        "g352_confirm_dismantlement",
+        "g352_east_ally_selected_for_dismantlement"
+      ]
+    },
+    {
+      "label": "过河拆桥弃严白虎装备区的卢",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g352_table_picker_wide_equipment_progress",
+        "g352_table_picker_678_670_48_present"
+      ],
+      "auxiliary": [
+        "g352_dismantlement_panel",
+        "g352_delu_in_equipment"
+      ],
+      "tap": [
+        0.353125,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "plus_one",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择2/9方块9酒",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_choose_diamond9_wine_card"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.17291666666666666,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 9
+      }
+    },
+    {
+      "label": "确认喝方块9酒",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_diamond9_wine_raised",
+        "g352_confirm_wine"
+      ]
+    },
+    {
+      "label": "将8/8梅花3酒杀拖至最左陈宫",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.07552083333333333,
+          0.3490740740740741
+        ],
+        "milliseconds": 280,
+        "start": [
+          0.6453125,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g352_drag_wine_slash_to_left_rebel_card",
+        "battle_disabled_confirm"
+      ],
+      "fixed_hand_slot": {
+        "slot": 8,
+        "count": 8
+      }
+    },
+    {
+      "label": "贯石斧选红桃K爪黄飞电作弃牌",
+      "settle": 0,
+      "timeout": 14,
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_axe_payment_two_cards",
+        "g352_vine_armor_cost_selected",
+        "g352_heart_k_horse_cost_ready"
+      ],
+      "tap": [
+        0.68125,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "battle_disabled_confirm",
+        "axe_equipment_1308_present"
+      ]
+    },
+    {
+      "label": "贯石斧选梅花2藤甲作弃牌",
+      "settle": 0,
+      "timeout": 14,
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_axe_payment_two_cards",
+        "g352_vine_armor_cost_ready"
+      ],
+      "tap": [
+        0.5796875,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "battle_disabled_confirm",
+        "axe_equipment_1113_present"
+      ]
+    },
+    {
+      "label": "确认贯石斧弃置两张牌",
+      "settle": 0,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm",
+      "auxiliary": []
+    },
+    {
+      "label": "选择3/7梅花K借刀杀人",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_choose_spade_k_borrow_card"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2875,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 7
+      }
+    },
+    {
+      "label": "第二张借刀先点右侧忠臣为持刀者",
+      "timeout": 18,
+      "settle": 0.4,
+      "tap": [
+        0.9098958333333333,
+        0.3388888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_second_borrow_targets"
+      ],
+      "auxiliary": [
+        "g352_spade_k_borrow_raised"
+      ]
+    },
+    {
+      "label": "再点上偏左反贼为借刀挨杀人",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.3359375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g352_second_borrow_targets",
+        "g352_east_ally_lender_selected"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "确认让忠臣对上偏左反贼出杀",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g352_second_borrow_targets",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_confirm_spade_k_borrow",
+        "g352_north_rebel_selected_for_borrow"
+      ]
+    },
+    {
+      "label": "连环结算时取消最左反贼求桃",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "battle_countdown"
+      ],
+      "auxiliary": [
+        "g352_left_rebel_first_peach",
+        "g352_cancel_left_rebel_peach"
+      ]
+    },
+    {
+      "label": "陈宫需要两张桃时取消救援",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "g352_chen_gong_second_rescue_native"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel",
+      "auxiliary": []
+    },
+    {
+      "label": "选择4/6方块A诸葛连弩",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_left_rebel_defeated",
+        "g352_choose_diamond_a_crossbow_card"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 4,
+        "count": 6
+      }
+    },
+    {
+      "label": "确定装备诸葛连弩",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g352_crossbow_raised",
+        "g352_equip_crossbow"
+      ]
+    },
+    {
+      "label": "将3/5方块10杀拖给上偏左典韦",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.3359375,
+          0.15925925925925927
+        ],
+        "milliseconds": 280,
+        "start": [
+          0.30520833333333336,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g352_drag_diamond10_to_north_rebel_card",
+        "battle_disabled_confirm",
+        "g352_left_rebel_defeated"
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 5
+      }
+    },
+    {
+      "label": "上偏左反贼求桃时取消",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "battle_countdown"
+      ],
+      "auxiliary": [
+        "g352_north_rebel_dying",
+        "g352_left_rebel_defeated",
+        "g352_decline_north_peach"
+      ]
+    },
+    {
+      "label": "把方块K杀拖给唯一存活的上偏右反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "swipe": {
+        "start": [
+          0.228125,
+          0.875
+        ],
+        "end": [
+          0.6729166666666667,
+          0.1638888888888889
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g352_north_rebel_defeated",
+        "g352_finish_upper_right_diamond_k_card"
+      ]
+    },
+    {
+      "label": "把梅花9杀拖给唯一存活的上偏右反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "swipe": {
+        "start": [
+          0.6442708333333333,
+          0.875
+        ],
+        "end": [
+          0.6729166666666667,
+          0.1638888888888889
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g352_north_rebel_defeated",
+        "g352_finish_upper_right_club9_card"
+      ]
+    },
+    {
+      "label": "把梅花8杀拖给唯一存活的上偏右反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "swipe": {
+        "start": [
+          0.5401041666666667,
+          0.875
+        ],
+        "end": [
+          0.6729166666666667,
+          0.1638888888888889
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g352_north_rebel_defeated",
+        "g352_finish_upper_right_club8_card"
+      ]
+    },
+    {
+      "label": "余血补刀，把2/6方块K杀拖给上偏右神甘宁",
+      "swipe": {
+        "end": [
+          0.6729166666666667,
+          0.1638888888888889
+        ],
+        "milliseconds": 280,
+        "start": [
+          0.20729166666666668,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_cancel_button",
+          "g352_ganning_terminal_native"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 14,
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 6
+      },
+      "auxiliary": []
+    },
+    {
+      "label": "余血补刀，把1/5红桃10杀拖给上偏右神甘宁",
+      "swipe": {
+        "end": [
+          0.6729166666666667,
+          0.1638888888888889
+        ],
+        "milliseconds": 280,
+        "start": [
+          0.10885416666666667,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_cancel_button",
+          "g352_ganning_terminal_native"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 14,
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "auxiliary": []
+    },
+    {
+      "label": "上偏右反贼最终求桃时取消",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "g352_ganning_terminal_native"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g352_right_rebel_terminal_prompt",
+        "g352_north_rebel_defeated",
+        "g352_cancel_right_rebel_peach"
+      ],
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "kind": "rehearsed"
+}

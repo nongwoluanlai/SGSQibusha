@@ -1,0 +1,761 @@
+{
+  "stage": 577,
+  "title": "求道问学",
+  "source": "ext_v270",
+  "status": "replay_ready",
+  "skills": [
+    "雅俊",
+    "尊嫡"
+  ],
+  "requires_manual": false,
+  "max_attempts": 1,
+  "locators": {
+    "ext577_yajun_prompt": {
+      "region": [
+        0.275,
+        0.711111,
+        0.725,
+        0.742222
+      ],
+      "template": "ui/ext577/yajun_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext577_pindian_hint": {
+      "region": [
+        0.2625,
+        0.677778,
+        0.7375,
+        0.711111
+      ],
+      "template": "ui/ext577/yajun_pindian_hint.png",
+      "max_distance": 0.14
+    },
+    "ext577_pindian_confirm": {
+      "region": [
+        0.44375,
+        0.553333,
+        0.55625,
+        0.624444
+      ],
+      "template": "ui/ext577/pindian_confirm_green.png",
+      "max_distance": 0.12
+    },
+    "ext577_topdeck_hualiu": {
+      "region": [
+        0.565,
+        0.324444,
+        0.65,
+        0.535556
+      ],
+      "template": "ui/ext577/topdeck_hualiu.png",
+      "max_distance": 0.12
+    },
+    "ext577_topdeck_confirm": {
+      "region": [
+        0.565,
+        0.288889,
+        0.68,
+        0.546667
+      ],
+      "gold_border": 0.08
+    },
+    "ext577_zundi_btn": {
+      "region": [
+        0.77,
+        0.833333,
+        0.8425,
+        0.893333
+      ],
+      "template": "ui/ext577/zundi_btn.png",
+      "max_distance": 0.14
+    },
+    "ext577_zundi_move_prompt": {
+      "region": [
+        0.275,
+        0.711111,
+        0.725,
+        0.742222
+      ],
+      "template": "ui/ext577/zundi_move_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext577_move_jueying": {
+      "region": [
+        0.41,
+        0.182222,
+        0.52,
+        0.431111
+      ],
+      "template": "ui/ext577/move_jueying.png",
+      "max_distance": 0.12
+    },
+    "ext577_move_confirm": {
+      "region": [
+        0.4075,
+        0.433333,
+        0.515,
+        0.668889
+      ],
+      "template": "ui/ext577/move_jueying_sel_preview.png",
+      "max_distance": 0.12
+    },
+    "ext577_hanbing_prompt": {
+      "region": [
+        0.275,
+        0.711111,
+        0.725,
+        0.742222
+      ],
+      "template": "ui/ext577/hanbing_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext577_hanbing_bagua": {
+      "region": [
+        0.18125,
+        0.503333,
+        0.265,
+        0.711111
+      ],
+      "template": "ui/ext577/hanbing_bagua.png",
+      "max_distance": 0.12
+    },
+    "ext577_hanbing_handback": {
+      "region": [
+        0.09125,
+        0.25,
+        0.175,
+        0.457778
+      ],
+      "template": "ui/ext577/hanbing_handback.png",
+      "max_distance": 0.14
+    },
+    "ext577_snatch_xbow": {
+      "region": [
+        0.09125,
+        0.503333,
+        0.175,
+        0.711111
+      ],
+      "template": "ui/ext577/snatch_xbow.png",
+      "max_distance": 0.14
+    },
+    "ext577_sA_ready": {
+      "hand_template": "ui/ext577/card_sA_lightning.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_sA_raised": {
+      "hand_template": "ui/ext577/card_sA_lightning.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_hanbing_ready": {
+      "hand_template": "ui/ext577/card_s2_hanbing.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_hanbing_raised": {
+      "hand_template": "ui/ext577/card_s2_hanbing.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_d6_ready": {
+      "hand_template": "ui/ext577/card_d6_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_d6_raised": {
+      "hand_template": "ui/ext577/card_d6_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_d7_ready": {
+      "hand_template": "ui/ext577/card_d7_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_d7_raised": {
+      "hand_template": "ui/ext577/card_d7_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_d8_ready": {
+      "hand_template": "ui/ext577/card_d8_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_d8_raised": {
+      "hand_template": "ui/ext577/card_d8_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_nanman_ready": {
+      "hand_template": "ui/ext577/card_sK_nanman.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_nanman_raised": {
+      "hand_template": "ui/ext577/card_sK_nanman.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_snatch_ready": {
+      "hand_template": "ui/ext577/card_d3_snatch.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.075
+    },
+    "ext577_snatch_raised": {
+      "hand_template": "ui/ext577/card_d3_snatch.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_xbow_ready": {
+      "hand_template": "ui/ext577/card_dA_xbow.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.075
+    },
+    "ext577_xbow_raised": {
+      "hand_template": "ui/ext577/card_dA_xbow.png",
+      "hand_state": "raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext577_any_slash_ready": {
+      "hand_template": "ui/ext577/card_any_d_slash.png",
+      "hand_state": "ready",
+      "face_distance": 0.068,
+      "face_only": true
+    }
+  },
+  "actions": [
+    {
+      "label": "雅俊选择拼点目标郑玄",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext577_yajun_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext577_yajun_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25,
+      "timeout": 18.0
+    },
+    {
+      "label": "确认发动雅俊与郑玄拼点",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext577_yajun_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "雅俊拼点选择方块K骅骝",
+      "expect": [
+        "ext577_pindian_hint"
+      ],
+      "unless": [
+        "ext577_pindian_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext577_pindian_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.58125,
+        0.853333
+      ],
+      "fixed_hand_slot": {
+        "count": 8,
+        "slot": 7
+      },
+      "settle": 0.4,
+      "timeout": 15.0
+    },
+    {
+      "label": "雅俊拼点确认打出骅骝",
+      "expect": [
+        "ext577_pindian_confirm"
+      ],
+      "tap": "ext577_pindian_confirm",
+      "settle": 0.8
+    },
+    {
+      "label": "雅俊控顶选择右侧方块K骅骝",
+      "expect": [
+        "ext577_topdeck_hualiu"
+      ],
+      "unless": [
+        "ext577_topdeck_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext577_topdeck_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "ext577_topdeck_hualiu",
+      "settle": 0.4,
+      "timeout": 15.0
+    },
+    {
+      "label": "雅俊控顶确认置于牌堆顶",
+      "expect": [
+        "ext577_topdeck_confirm"
+      ],
+      "tap": [
+        0.5,
+        0.588889
+      ],
+      "settle": 0.6
+    },
+    {
+      "label": "点击右下角尊嫡技能",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_zundi_btn"
+      ],
+      "tap": "ext577_zundi_btn",
+      "settle": 0.35
+    },
+    {
+      "label": "尊嫡弃置黑桃A闪电",
+      "expect": [
+        "battle_countdown",
+        "ext577_sA_ready"
+      ],
+      "tap": "ext577_sA_ready",
+      "settle": 0.25,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "尊嫡选择目标崔琰自己",
+      "expect": [
+        "battle_countdown"
+      ],
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.25,
+      "unless": [
+        "ext577_sA_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认发动尊嫡红判",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "unless": [
+        "ext577_sA_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "尊嫡移牌先选郑玄",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext577_zundi_move_prompt"
+      ],
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.3
+    },
+    {
+      "label": "尊嫡移牌再选崔琰自己",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext577_zundi_move_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext577_zundi_move_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.3
+    },
+    {
+      "label": "确认尊嫡移牌目标",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext577_zundi_move_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "尊嫡移牌面板选中黑桃5绝影",
+      "expect": [
+        "ext577_move_jueying"
+      ],
+      "unless": [
+        "ext577_move_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext577_move_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "ext577_move_jueying",
+      "settle": 0.4
+    },
+    {
+      "label": "尊嫡移牌面板确认移动绝影",
+      "expect": [
+        "ext577_move_confirm"
+      ],
+      "tap": [
+        0.51375,
+        0.758889
+      ],
+      "settle": 0.6
+    },
+    {
+      "label": "选择黑桃2寒冰剑",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_hanbing_ready"
+      ],
+      "tap": "ext577_hanbing_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "确认装备寒冰剑",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4,
+      "unless": [
+        "ext577_hanbing_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_any_slash_ready"
+      ],
+      "tap": "ext577_any_slash_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "选择方块6杀目标郑玄",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认打出方块6杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认发动寒冰剑",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext577_hanbing_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5
+    },
+    {
+      "label": "寒冰剑第1弃拆八卦阵",
+      "expect": [
+        "ext577_hanbing_bagua"
+      ],
+      "tap": "ext577_hanbing_bagua",
+      "settle": 0.7
+    },
+    {
+      "label": "寒冰剑第2弃拆上排手牌",
+      "expect": [
+        "ext577_hanbing_handback"
+      ],
+      "unless": [
+        "ext577_hanbing_bagua"
+      ],
+      "tap": "ext577_hanbing_handback",
+      "settle": 0.6
+    },
+    {
+      "label": "选择黑桃K南蛮入侵",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_nanman_ready"
+      ],
+      "tap": "ext577_nanman_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "确认打出南蛮入侵",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.7,
+      "unless": [
+        "ext577_nanman_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "选择方块3顺手牵羊",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_snatch_ready"
+      ],
+      "tap": "ext577_snatch_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "顺手选择目标郑玄",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25,
+      "unless": [
+        "ext577_snatch_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认对郑玄使用顺手牵羊",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "unless": [
+        "ext577_snatch_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "顺手弹窗拿取诸葛连弩",
+      "expect": [
+        "ext577_snatch_xbow"
+      ],
+      "tap": "ext577_snatch_xbow",
+      "settle": 0.6
+    },
+    {
+      "label": "选择方块A诸葛连弩",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_xbow_ready"
+      ],
+      "tap": "ext577_xbow_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4,
+      "unless": [
+        "ext577_xbow_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "选择方块8杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_any_slash_ready"
+      ],
+      "tap": "ext577_any_slash_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "选择方块8杀目标郑玄",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认打出方块8杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "选择方块7杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext577_any_slash_ready"
+      ],
+      "tap": "ext577_any_slash_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "选择方块7杀目标郑玄",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认打出方块7杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "郑玄濒死取消求桃",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.5,
+      "timeout": 15.0
+    }
+  ]
+}

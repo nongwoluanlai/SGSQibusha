@@ -1,0 +1,538 @@
+{
+  "stage": 413,
+  "title": "大军压境",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=13",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "s413_besiege_resolving": {
+      "region": [
+        0.2484375,
+        0.4,
+        0.328125,
+        0.5138888888888888
+      ],
+      "template": "ui/a6c87698fdfa22f9923448e677295c47d286cec0b6eae2085885aabfe81ef8fb.webp",
+      "max_distance": 0.14,
+      "auxiliary": true
+    },
+    "s413_diamond6_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "max_distance": 0.095
+    },
+    "s413_diamond6_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "max_distance": 0.095
+    },
+    "s413_diamond7_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/db11acd4e41894e73388145fdf46a8bcf49a87fcee8c5d88684353f4f16a3712.webp",
+      "max_distance": 0.105
+    },
+    "s413_diamond7_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/db11acd4e41894e73388145fdf46a8bcf49a87fcee8c5d88684353f4f16a3712.webp",
+      "max_distance": 0.105
+    },
+    "s413_diamond7_slash_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/db11acd4e41894e73388145fdf46a8bcf49a87fcee8c5d88684353f4f16a3712.webp",
+      "max_distance": 0.092
+    },
+    "s413_diamond_a_duel": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/fca9c5abcd9200484f5bda91e07176f30593af8ff3e72525e72e68b2534c7480.webp",
+      "max_distance": 0.115
+    },
+    "s413_diamond_a_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/018f63993a23ba73951f1d2e7c7f84c9e317b8984ab083036368339460b972eb.webp",
+      "max_distance": 0.115
+    },
+    "s413_liubiao_rescue_prompt": {
+      "region": [
+        0.3609375,
+        0.7092592592592593,
+        0.6395833333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/e063f264868da5acfa0bec899c24c492609b93365058be2f638cae754bd03a88.webp",
+      "max_distance": 0.13,
+      "auxiliary": true
+    },
+    "s413_liubiao_selected": {
+      "region": [
+        0.42916666666666664,
+        0.17592592592592593,
+        0.43854166666666666,
+        0.30277777777777776
+      ],
+      "selected_glow": 0.105
+    },
+    "s413_spade7_besiege": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/99c10adfe38066eda7efedb16bbd2bb04b3a65b5900e7683f4458366818d1f66.webp",
+      "max_distance": 0.12
+    },
+    "s413_spade7_besiege_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/8e923b7d0c31e2c7977240b41ec8c8d2f23fce43b5f1e08ccd382f6f9fc2a337.webp",
+      "max_distance": 0.12
+    },
+    "s413_spade7_besiege_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/53dba7d640689f2cf753fb8705ccaaf4ce362e442ed53e6a03f1ed661464af65.webp",
+      "max_distance": 0.075
+    },
+    "s413_spade7_besiege_slot3": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/75dc9b8d5160d7f2132d4a4feda574bd476b5e3969aa6e0e439ef02906f60a50.webp",
+      "max_distance": 0.13
+    },
+    "s413_weipo_choice_panel": {
+      "region": [
+        0.4479166666666667,
+        0.2111111111111111,
+        0.5666666666666667,
+        0.28055555555555556
+      ],
+      "template": "ui/213a001418a23443f2f19a2f5a8f60656811972ca372cc1486e349f2814cacf2.webp",
+      "max_distance": 0.135
+    },
+    "s413_weipo_discard_prompt": {
+      "region": [
+        0.365625,
+        0.712037037037037,
+        0.6359375,
+        0.7453703703703703
+      ],
+      "template": "ui/99097c58ca73ccf935627a02e9e5d3907eec032c1a99c8e28e41d2a6c755d21f.webp",
+      "max_distance": 0.145,
+      "auxiliary": true
+    },
+    "s413_weipo_last_besiege": {
+      "region": [
+        0.6171875,
+        0.33796296296296297,
+        0.7015625,
+        0.49074074074074076
+      ],
+      "template": "ui/12d79e3e19ca3791aa3c4bfc8a99e88476f5be453750b5392534d06ebd096c94.webp",
+      "max_distance": 0.14
+    },
+    "s413_weipo_orange": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/5ab183b2c4a87747fea94fb91664f8c777ff8c4ee933034f0652e7f209ff7d44.webp",
+      "max_distance": 0.12
+    },
+    "s413_weipo_ready": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/e1683e0b294584589d3e94b124fb58388b8c6718745a2f41ced2d36562bfad33.webp",
+      "max_distance": 0.065
+    },
+    "s413_weipo_ready_step2_0231": {
+      "region": [
+        0.7625,
+        0.8314814814814815,
+        0.8494791666666667,
+        0.9018518518518519
+      ],
+      "template": "ui/0d97ac148ec9a9aeaa23c3a8430827a980299ae0cc5adc727f90d72a6c40b87b.webp",
+      "max_distance": 0.084
+    },
+    "s413_weipo_selecting": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/d61125e13e46687841057a4a5d5b46afeed0ca771e57f6b1073616e34b64cc80.webp",
+      "max_distance": 0.09,
+      "auxiliary": true
+    },
+    "s413_xunchen_selected": {
+      "region": [
+        0.8802083333333334,
+        0.9851851851851852,
+        0.9786458333333333,
+        0.9925925925925926
+      ],
+      "selected_glow": 0.11
+    },
+    "s413_xunchen_unselected": {
+      "region": [
+        0.8802083333333334,
+        0.9851851851851852,
+        0.9786458333333333,
+        0.9925925925925926
+      ],
+      "unselected_glow": 0.11
+    },
+    "weipo_card_face_643": {
+      "region": [
+        0.31197916666666664,
+        0.35555555555555557,
+        0.3578125,
+        0.40925925925925927
+      ],
+      "min_brightness": 0.58
+    },
+    "weipo_card_face_1275": {
+      "region": [
+        0.6411458333333333,
+        0.35555555555555557,
+        0.6869791666666667,
+        0.40925925925925927
+      ],
+      "min_brightness": 0.58
+    },
+    "weipo_panel_cancel": {
+      "region": [
+        0.4588541666666667,
+        0.625,
+        0.5411458333333333,
+        0.6657407407407407
+      ],
+      "green_button": 0.15
+    }
+  },
+  "actions": [
+    {
+      "label": "点危迫进入选人",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8072916666666666,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s413_weipo_ready",
+        "s413_diamond6_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "s413_weipo_ready_step2_0231",
+          "s413_diamond6_slash"
+        ]
+      ]
+    },
+    {
+      "label": "在危迫选右下自己荀谌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8185185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "s413_xunchen_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s413_xunchen_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定危迫指定自己荀谌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s413_xunchen_selected"
+      ]
+    },
+    {
+      "label": "危迫从四项中选择兵临城下",
+      "tap": [
+        0.6640625,
+        0.41574074074074074
+      ],
+      "expect": [
+        "weipo_card_face_643",
+        "weipo_card_face_1275",
+        "weipo_panel_cancel"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "s413_weipo_choice_panel",
+        "s413_weipo_last_besiege"
+      ]
+    },
+    {
+      "label": "点已经赋予自己的橙色危迫",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8072916666666666,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s413_weipo_orange",
+        "s413_diamond6_slash"
+      ]
+    },
+    {
+      "label": "危迫选首槽方块6杀作弃牌，保留方块7杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s413_diamond6_slash",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "s413_diamond6_slash",
+        "s413_diamond7_slash_slot2"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "危迫选首槽方块6杀作弃牌，保留方块7杀",
+        "count": 3,
+        "slot": 1,
+        "card": "♦6杀",
+        "frame": 50,
+        "point": [
+          209,
+          945
+        ],
+        "players": 2
+      }
+    },
+    {
+      "label": "确认弃方块6杀并获得黑桃7兵临城下",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s413_diamond6_raised"
+      ]
+    },
+    {
+      "label": "选第二槽方块A决斗",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s413_diamond_a_duel",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s413_diamond_a_duel",
+        "s413_spade7_besiege_slot3"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "选第二槽方块A决斗",
+        "count": 3,
+        "slot": 2,
+        "card": "♦A决斗",
+        "frame": 63,
+        "point": [
+          398,
+          945
+        ],
+        "players": 2
+      }
+    },
+    {
+      "label": "确认方块A决斗对自动选中的刘表",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s413_diamond_a_raised",
+        "s413_liubiao_selected"
+      ]
+    },
+    {
+      "label": "选首槽方块7杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s413_diamond7_slash",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s413_diamond7_slash",
+        "s413_spade7_besiege_slot2"
+      ],
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "选首槽方块7杀",
+        "count": 2,
+        "slot": 1,
+        "card": "♦7杀",
+        "frame": 90,
+        "point": [
+          209,
+          945
+        ],
+        "players": 2
+      }
+    },
+    {
+      "label": "确认方块7杀指定自动选中的刘表",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s413_diamond7_raised",
+        "s413_liubiao_selected"
+      ]
+    },
+    {
+      "label": "选首槽黑桃7兵临城下",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s413_spade7_besiege",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s413_spade7_besiege"
+      ],
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "选首槽黑桃7兵临城下",
+        "count": 1,
+        "slot": 1,
+        "card": "♠7兵临城下",
+        "frame": 111,
+        "point": [
+          209,
+          945
+        ],
+        "players": 2
+      }
+    },
+    {
+      "label": "确定黑桃7兵临城下，等待牌堆连续自动出杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s413_spade7_besiege_raised",
+        "s413_liubiao_selected"
+      ]
+    },
+    {
+      "label": "刘表濒死时取消求桃",
+      "timeout": 25,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

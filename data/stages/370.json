@@ -1,0 +1,914 @@
+{
+  "stage": 370,
+  "title": "神亭之战",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=170",
+  "locators": {
+    "g370_attack_target_prompt": {
+      "region": [
+        0.3489583333333333,
+        0.7138888888888889,
+        0.6567708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/1a1044142da1051fdd709596a1fe5d540f95f0a9b654f6bb31f0b9d9a82b0927.webp",
+      "max_distance": 0.12
+    },
+    "g370_axe_discard_two_prompt": {
+      "region": [
+        0.23489583333333333,
+        0.7138888888888889,
+        0.7473958333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/e208e6594a1014cc1498a3e3d519edf6d737d8b64409aa7606afa65a538793b1.webp",
+      "max_distance": 0.12
+    },
+    "g370_club2_automatically_selected": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.15625,
+        0.8046296296296296
+      ],
+      "template": "ui/89c09d97de436d694fc8cca6c5bc865600707b6dc4cc839c85f9317223b24788.webp",
+      "max_distance": 0.085
+    },
+    "g370_club3_for_second_axe": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.15625,
+        0.8231481481481482
+      ],
+      "template": "ui/003c70fb87eacb9eb8a86ab71b6b6e8215252499b11372540c69a2912412f0ab.webp",
+      "max_distance": 0.085
+    },
+    "g370_club3_not_selected_in_duel": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2604166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/c7b264581ca5f8d1c37a357fa5065bff059247b95b9c1675ece1b1a7c7eea136.webp",
+      "max_distance": 0.085
+    },
+    "g370_club3_retained_at_end": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.15625,
+        0.8231481481481482
+      ],
+      "template": "ui/2b91bb3f2132d083f1d0531ec97b247d359de1724567cbcc8c8adfd47674fba4.webp",
+      "max_distance": 0.1
+    },
+    "g370_club3_selected_for_second_axe": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.15625,
+        0.8046296296296296
+      ],
+      "template": "ui/51c4c19b212527b04ff6ecfc291e6062514347dfcf5941d326bb2d082e77d3aa.webp",
+      "max_distance": 0.085
+    },
+    "g370_club4_both_picked_for_second_axe": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/eabb5568329c7a3eb7345d902dca6673fe7aec596f36418887da67e47d8b56e0.webp",
+      "max_distance": 0.085
+    },
+    "g370_club4_first_picked_for_second_axe": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/3a400aab9c5c7173b71eb41a849d932a6fff41215959eac92e0b19a385e4cd7d.webp",
+      "max_distance": 0.085
+    },
+    "g370_club4_for_second_axe": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2604166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/b57e4c1de5912858d72353113469cd37931f27fb508e4b0b864926da0afd2585.webp",
+      "max_distance": 0.085
+    },
+    "g370_club4_not_selected_in_duel": {
+      "region": [
+        0.28802083333333334,
+        0.7657407407407407,
+        0.36614583333333334,
+        0.8231481481481482
+      ],
+      "template": "ui/3c51a179a9d43d543665bb0d05c051fd6eb8a1838b0c6babd6959ec1b60d56b8.webp",
+      "max_distance": 0.085
+    },
+    "g370_club4_retained_at_end": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2604166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/6931e57c1115fdf56a7ba586492509dd6a02dc73fc735949b0a50306f7cd98ff.webp",
+      "max_distance": 0.1
+    },
+    "g370_diamond6_slash_for_axe": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.15625,
+        0.8231481481481482
+      ],
+      "template": "ui/3159adf572049e272c0a34848055f1766c1b4bf35678d9acd30a931c979b5443.webp",
+      "max_distance": 0.085
+    },
+    "g370_diamond6_slash_selected": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.15625,
+        0.8046296296296296
+      ],
+      "template": "ui/ae0d83470aa9af9b8e33be0e6f59c16f648068bfa8eaaf6ce9fd729d0a0ccf11.webp",
+      "max_distance": 0.085
+    },
+    "g370_diamond7_slash": {
+      "region": [
+        0.17135416666666667,
+        0.762962962962963,
+        0.2640625,
+        0.8314814814814815
+      ],
+      "template": "ui/6dac1b38bc8732b1f17283dd4eb9ca21ffc132109927ba1268271f1939993023.webp",
+      "max_distance": 0.084
+    },
+    "g370_diamond7_slash_selected": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/09278d52b5345e7662ccd8c75bb1c0fe1a58c4685e8d5d93f1e02c09a245d52b.webp",
+      "max_distance": 0.085
+    },
+    "g370_first_axe_d7_on_table": {
+      "region": [
+        0.45625,
+        0.39351851851851855,
+        0.5276041666666667,
+        0.4583333333333333
+      ],
+      "template": "ui/94293bf6395daaee90a70f8197b8b37887ce37716bddbd66b815e375e38ccfac.webp",
+      "max_distance": 0.12
+    },
+    "g370_hanzhan_choose_sunce_prompt": {
+      "region": [
+        0.21145833333333333,
+        0.7138888888888889,
+        0.7885416666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/cf36c8664f7d525d375c71020ca1ead6a94dd5e3c1c32bfb986e99fc105832eb.webp",
+      "max_distance": 0.12
+    },
+    "g370_hanzhan_skill_ready": {
+      "region": [
+        0.7630208333333334,
+        0.8361111111111111,
+        0.8505208333333333,
+        0.8981481481481481
+      ],
+      "template": "ui/c6f304bbd57c3e5fbd1c7ce70bd7926b23dbcbf67c8fdfb47cc82f448d6daeb9.webp",
+      "max_distance": 0.11
+    },
+    "g370_spade7_slash_both_selected": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/e090464de178346772c3528c6e34dc0c072e8b68916ad953745b0fe88d285ef4.webp",
+      "max_distance": 0.085
+    },
+    "g370_spade7_slash_first_selected": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8046296296296296
+      ],
+      "template": "ui/183d894023e540933c06ba43c57c936458128f1bd3680974598bc889123b1133.webp",
+      "max_distance": 0.085
+    },
+    "g370_spade7_slash_for_axe": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2604166666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/52b4053db18ef93706c909dd726661ce4fbffe08fda1bc6497a27e6153cdba7c.webp",
+      "max_distance": 0.085
+    },
+    "g370_sunce_duel_response_prompt": {
+      "region": [
+        0.37083333333333335,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/59b2f502eb812fd7e9984dfb7d0d83e515050e9ffc6ab4c134266576458bd7c5.webp",
+      "max_distance": 0.12
+    },
+    "g370_sunce_first_slash_selected": {
+      "region": [
+        0.63,
+        0.324,
+        0.72,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g370_sunce_hanzhan_selected": {
+      "region": [
+        0.63,
+        0.324,
+        0.72,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g370_sunce_zhanlie_selected": {
+      "region": [
+        0.63,
+        0.324,
+        0.72,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g370_zhanlie_attack_offer": {
+      "region": [
+        0.2760416666666667,
+        0.7138888888888889,
+        0.7828125,
+        0.7425925925925926
+      ],
+      "template": "ui/3f0be2d1ad520fa2ec575e80a2d3f4baf04fe1b46ed119cd8f0ba71f05f9c2f2.webp",
+      "max_distance": 0.12
+    },
+    "g370_zhanlie_damage_plus_choice": {
+      "region": [
+        0.5291666666666667,
+        0.28888888888888886,
+        0.7619791666666667,
+        0.37777777777777777
+      ],
+      "template": "ui/91799eff85b202d27618de3136efc3b274755cbb69859779d4b954ab89db1518.webp",
+      "max_distance": 0.105
+    },
+    "g370_zhanlie_damage_plus_selected": {
+      "region": [
+        0.5453125,
+        0.3388888888888889,
+        0.759375,
+        0.3537037037037037
+      ],
+      "template": "ui/3cd6dd963a533fc319a3a119def477d4730dafc0bca566b4c780fcb1c9fbc0cf.webp",
+      "max_distance": 0.065
+    },
+    "g370_zhanlie_modal_confirm": {
+      "region": [
+        0.4473958333333333,
+        0.5731481481481482,
+        0.5484375,
+        0.6407407407407407
+      ],
+      "template": "ui/446b65406212100ff46d38d0ce4fd4a9f464cfa2d7f9288301c43fc209e42342.webp",
+      "max_distance": 0.11
+    },
+    "g370_zhanlie_modal_heading": {
+      "region": [
+        0.45,
+        0.1537037037037037,
+        0.5541666666666667,
+        0.2111111111111111
+      ],
+      "template": "ui/fe378b4f9856ba809d742a0c1f8ab0562085c7909d6c185c9f65680e34a5ea0a.webp",
+      "max_distance": 0.11
+    },
+    "g370_zhanlie_slash_on_table": {
+      "region": [
+        0.42083333333333334,
+        0.4064814814814815,
+        0.4953125,
+        0.47962962962962963
+      ],
+      "template": "ui/81dc7e1b3a2704fcdea60c8fbab0f69d6ad8c2c5f0d885dce7040169da2360e2.webp",
+      "max_distance": 0.12
+    },
+    "g370_zhanlie_virtual_slash_auto_selected": {
+      "region": [
+        0.28802083333333334,
+        0.7472222222222222,
+        0.36614583333333334,
+        0.8046296296296296
+      ],
+      "template": "ui/34829b06820de5d7a529a945f627fd6f1a506c254baa24ab8f3936af56808fde.webp",
+      "max_distance": 0.085
+    },
+    "g370_zhenfeng_choice_prompt": {
+      "region": [
+        0.2947916666666667,
+        0.7138888888888889,
+        0.7182291666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/1ac30aa4debcba560cc9b6ab88be60a9ce8e49febdc66f9f480a07c387d8de5c.webp",
+      "max_distance": 0.12
+    },
+    "g370_zhenfeng_hanzhan_heading": {
+      "region": [
+        0.29791666666666666,
+        0.23703703703703705,
+        0.4005208333333333,
+        0.2972222222222222
+      ],
+      "template": "ui/db711acfd91d4b2d3033759fcaae579ed64d1b515815d13173e64dbbc3b6b8ed.webp",
+      "max_distance": 0.12
+    },
+    "g370_zhenfeng_left_lost_hp_choice": {
+      "region": [
+        0.2609375,
+        0.4324074074074074,
+        0.43854166666666666,
+        0.5
+      ],
+      "template": "ui/1cc8f87729d857bc2679c55941056bef5d9311d2a25bd9231f9e9d9f2fd1990a.webp",
+      "max_distance": 0.11
+    },
+    "g370_zhenfeng_left_lost_hp_selected": {
+      "region": [
+        0.2625,
+        0.49722222222222223,
+        0.4328125,
+        0.512962962962963
+      ],
+      "template": "ui/294438a192e44e67cac5f77e554584465711b0e29fdc42683e332ac5ab33069a.webp",
+      "max_distance": 0.075
+    },
+    "g370_zhenfeng_modal_confirm": {
+      "region": [
+        0.44427083333333334,
+        0.6407407407407407,
+        0.5510416666666667,
+        0.7083333333333334
+      ],
+      "template": "ui/b2df3c5668c782e31b35202f6f34bb376a8c942c6ca9dfb353fb1d369a6cab45.webp",
+      "max_distance": 0.105
+    },
+    "g370_zhenfeng_modify_choice": {
+      "region": [
+        0.44583333333333336,
+        0.6351851851851852,
+        0.5776041666666667,
+        0.7055555555555556
+      ],
+      "template": "ui/44c521e4c86103c10547c0b57ac0895bf21b97345c192f22c3a127f7e6fa74a1.webp",
+      "max_distance": 0.105
+    },
+    "g370_zhenfeng_panel_title": {
+      "region": [
+        0.4588541666666667,
+        0.14351851851851852,
+        0.5630208333333333,
+        0.1925925925925926
+      ],
+      "template": "ui/7300e2baa161f03dfea709ccbac9d861dec02b27e5d638e4afc440d3a38d7767.webp",
+      "max_distance": 0.1
+    },
+    "g370_zhenfeng_right_unchanged": {
+      "region": [
+        0.5510416666666667,
+        0.3175925925925926,
+        0.7447916666666666,
+        0.5990740740740741
+      ],
+      "template": "ui/1c7c386d78cde281d73f58553796262da17cf9cbce2955e9677a5c7696245e45.webp",
+      "max_distance": 0.12
+    },
+    "g370_zhenfeng_skill_ready": {
+      "region": [
+        0.6645833333333333,
+        0.8388888888888889,
+        0.7557291666666667,
+        0.8962962962962963
+      ],
+      "template": "ui/898ef56246b3e807a04981951afcc5049c98a8895802515849326c4572b93e2d.webp",
+      "max_distance": 0.11
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "zhenfeng_modifier_countdown": {
+      "countdown_layout": "skill_modifier"
+    },
+    "zhenfeng_modifier_confirm": {
+      "region": [
+        0.4479166666666667,
+        0.6527777777777778,
+        0.5546875,
+        0.7092592592592593
+      ],
+      "green_button": 0.28
+    },
+    "zhanlie_option_text_1": {
+      "region": [
+        0.5338541666666666,
+        0.2824074074074074,
+        0.7619791666666667,
+        0.4398148148148148
+      ],
+      "text": [
+        "伤害+1"
+      ],
+      "scale": 1.6,
+      "exact": true
+    },
+    "zhanlie_option_gold_1": {
+      "region": [
+        0.5619791666666667,
+        0.325,
+        0.7338541666666667,
+        0.4398148148148148
+      ],
+      "gold_border": 0.68
+    },
+    "zhanlie_confirm_text": {
+      "region": [
+        0.440625,
+        0.5694444444444444,
+        0.5588541666666667,
+        0.6564814814814814
+      ],
+      "text": [
+        "确定"
+      ],
+      "scale": 1.6,
+      "exact": true
+    },
+    "zhanlie_confirm_green": {
+      "region": [
+        0.4432291666666667,
+        0.5731481481481482,
+        0.5567708333333333,
+        0.6537037037037037
+      ],
+      "green_button": 0.2
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第二槽方块7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g370_diamond7_slash",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g370_diamond7_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g370_diamond7_slash"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择第二槽方块7杀",
+        "count": 3,
+        "slot": 2,
+        "card": "方块7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": []
+    },
+    {
+      "label": "指定上偏右孙策为杀的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6682291666666667,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g370_diamond7_slash_selected",
+        "g370_attack_target_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g370_diamond7_slash_selected",
+          "g370_sunce_first_slash_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": []
+    },
+    {
+      "label": "核对孙策已选中后确认杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g370_diamond7_slash_selected",
+        "g370_sunce_first_slash_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "孙策出闪后为贯石斧选择黑桃7杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": "g370_spade7_slash_for_axe",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g370_spade7_slash_for_axe"
+      ],
+      "recorded_hand_slot": {
+        "step": 4,
+        "label": "孙策出闪后为贯石斧选择黑桃7杀",
+        "count": 2,
+        "slot": 2,
+        "card": "黑桃7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g370_axe_discard_two_prompt",
+        "g370_first_axe_d7_on_table"
+      ]
+    },
+    {
+      "label": "黑桃7杀已抬起，选方块6杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": "g370_diamond6_slash_for_axe",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g370_spade7_slash_first_selected",
+        "g370_diamond6_slash_for_axe"
+      ],
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "黑桃7杀已抬起，选方块6杀",
+        "count": 2,
+        "slot": 1,
+        "card": "方块6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g370_axe_discard_two_prompt"
+      ]
+    },
+    {
+      "label": "确认贯石斧弃这两张杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g370_spade7_slash_both_selected",
+        "g370_diamond6_slash_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g370_axe_discard_two_prompt"
+      ]
+    },
+    {
+      "label": "第一轮刀斧结算后发动振锋",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.71015625,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g370_zhenfeng_skill_ready"
+      ]
+    },
+    {
+      "label": "振锋三选一，点中间修改技能",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": "g370_zhenfeng_modify_choice",
+      "expect": [
+        "g370_zhenfeng_modify_choice"
+      ],
+      "auxiliary": [
+        "g370_zhenfeng_choice_prompt"
+      ]
+    },
+    {
+      "label": "振锋把酣战改为已损失体力值",
+      "tap": [
+        0.3489583333333333,
+        0.46944444444444444
+      ],
+      "expect": [
+        "zhenfeng_modifier_countdown"
+      ],
+      "timeout": 14,
+      "settle": 0.08,
+      "auxiliary": []
+    },
+    {
+      "label": "确认振锋的技能修改",
+      "tap": [
+        0.5,
+        0.6805555555555556
+      ],
+      "expect": [
+        "zhenfeng_modifier_countdown",
+        "zhenfeng_modifier_confirm"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g370_zhenfeng_panel_title",
+        "g370_zhenfeng_hanzhan_heading",
+        "g370_zhenfeng_left_lost_hp_choice",
+        "g370_zhenfeng_left_lost_hp_selected",
+        "g370_zhenfeng_right_unchanged",
+        "g370_zhenfeng_modal_confirm"
+      ]
+    },
+    {
+      "label": "振锋改动生效，启用酣战",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.8067708333333333,
+        0.8671296296296296
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g370_hanzhan_skill_ready"
+      ]
+    },
+    {
+      "label": "酣战选择上偏右孙策",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6682291666666667,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g370_sunce_hanzhan_selected",
+          "g370_hanzhan_choose_sunce_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g370_hanzhan_choose_sunce_prompt"
+      ]
+    },
+    {
+      "label": "确认酣战对孙策发动",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g370_sunce_hanzhan_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g370_hanzhan_choose_sunce_prompt"
+      ]
+    },
+    {
+      "label": "决斗响应时确认客户端抬起的梅花2杀，保留梅花3和4",
+      "timeout": 26,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g370_club2_automatically_selected",
+        "g370_club3_not_selected_in_duel",
+        "g370_club4_not_selected_in_duel",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g370_sunce_duel_response_prompt"
+      ]
+    },
+    {
+      "label": "确认保留梅花3杀和梅花4杀后结束出牌",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g370_club3_retained_at_end",
+        "g370_club4_retained_at_end"
+      ]
+    },
+    {
+      "label": "战烈自动抬起虚拟杀，指定上偏右孙策",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6682291666666667,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g370_zhanlie_virtual_slash_auto_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g370_zhanlie_attack_offer",
+          "g370_zhanlie_virtual_slash_auto_selected",
+          "g370_sunce_zhanlie_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g370_zhanlie_attack_offer"
+      ]
+    },
+    {
+      "label": "确认战烈发动且孙策是目标",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g370_zhanlie_virtual_slash_auto_selected",
+        "g370_sunce_zhanlie_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g370_zhanlie_attack_offer"
+      ]
+    },
+    {
+      "label": "战烈选择伤害+1",
+      "tap": [
+        0.648,
+        0.39
+      ],
+      "expect": [
+        "zhanlie_native_heading"
+      ],
+      "timeout": 16,
+      "settle": 0.35,
+      "auxiliary": []
+    },
+    {
+      "label": "确认战烈选择伤害+1",
+      "tap": [
+        0.5,
+        0.613
+      ],
+      "expect": [
+        "zhanlie_native_heading",
+        "zhanlie_confirm_green"
+      ],
+      "timeout": 16,
+      "settle": 0.3,
+      "auxiliary": []
+    },
+    {
+      "label": "孙策再次出闪，贯石斧选择梅花4杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": "g370_club4_for_second_axe",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g370_club4_for_second_axe"
+      ],
+      "recorded_hand_slot": {
+        "step": 20,
+        "label": "孙策再次出闪，贯石斧选择梅花4杀",
+        "count": 2,
+        "slot": 2,
+        "card": "梅花4杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g370_axe_discard_two_prompt",
+        "g370_zhanlie_slash_on_table"
+      ]
+    },
+    {
+      "label": "梅花4杀已抬起，选择剩余梅花3杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": "g370_club3_for_second_axe",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g370_club4_first_picked_for_second_axe",
+        "g370_club3_for_second_axe"
+      ],
+      "recorded_hand_slot": {
+        "step": 21,
+        "label": "梅花4杀已抬起，选择剩余梅花3杀",
+        "count": 2,
+        "slot": 1,
+        "card": "梅花3杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g370_axe_discard_two_prompt"
+      ]
+    },
+    {
+      "label": "确认第二次贯石斧弃两张梅花杀，等待孙策魂姿",
+      "timeout": 30,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g370_club3_selected_for_second_axe",
+        "g370_club4_both_picked_for_second_axe",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g370_axe_discard_two_prompt"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

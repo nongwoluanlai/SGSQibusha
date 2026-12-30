@@ -1,0 +1,925 @@
+{
+  "stage": 52,
+  "title": "医者自医",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=2",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "s52_club10_chain_raised": {
+      "region": [
+        0.3703125,
+        0.7518518518518519,
+        0.42552083333333335,
+        0.8074074074074075
+      ],
+      "template": "ui/22b89c3541ff024da4afa7a1fe978c9dad49cf678350ea725e553a684d12882a.webp",
+      "max_distance": 0.09
+    },
+    "s52_club10_chain_ready": {
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.42552083333333335,
+        0.8222222222222222
+      ],
+      "template": "ui/39a7ce38e2b2e77c3b9817144ff0b3f7bda8162ddcede10d0d20dac631b93195.webp",
+      "max_distance": 0.09
+    },
+    "s52_diamond3_jink_first_slot_gray": {
+      "region": [
+        0.075,
+        0.7666666666666667,
+        0.13020833333333334,
+        0.8222222222222222
+      ],
+      "template": "ui/85ac36ec0c68b994aa8ac8e4594768cf8093e3109d8d28eb3420a3416a9fd053.webp",
+      "max_distance": 0.058
+    },
+    "s52_diamond3_jink_second_slot_gray": {
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.22864583333333333,
+        0.8222222222222222
+      ],
+      "template": "ui/5fc582c61b13a7b8b9bac78f9280e89128fe9cdff7d0a36667a9477b005e5d81.webp",
+      "max_distance": 0.062
+    },
+    "s52_diamond4_jink_4th_slot_rank": {
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.38229166666666664,
+        0.8175925925925925
+      ],
+      "template": "ui/96452988f86bcf38884d80215fcfe5a7ef2e75020e6df7dd4cc62e49449f9ba0.webp",
+      "max_distance": 0.058
+    },
+    "s52_diamond4_jink_lifting": {
+      "region": [
+        0.17395833333333333,
+        0.7638888888888888,
+        0.228125,
+        0.8231481481481482
+      ],
+      "template": "ui/7e956df170d852064d91a819679704ea3dec8d73dc019d910bc70e60cf1b33ae.webp",
+      "max_distance": 0.061
+    },
+    "s52_diamond4_jink_raised": {
+      "region": [
+        0.1734375,
+        0.7518518518518519,
+        0.22864583333333333,
+        0.8074074074074075
+      ],
+      "template": "ui/3fbbddce6fdaea673b5f51f78f24e5bc04f6b89db179e18dff363b99169b7a75.webp",
+      "max_distance": 0.068
+    },
+    "s52_diamond4_jink_second_slot": {
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.22864583333333333,
+        0.8222222222222222
+      ],
+      "template": "ui/f9f1637ebb38805375e264daeccf2f1e9b7f960622ad633377d92a3e848c4c17.webp",
+      "max_distance": 0.064
+    },
+    "s52_diamond4_jink_third_slot_rank": {
+      "region": [
+        0.271875,
+        0.7666666666666667,
+        0.2838541666666667,
+        0.8166666666666667
+      ],
+      "template": "ui/8133694266e1748c1e1e0b7fed922fc13eafeeef69c5dbe154b1fbbc53fd23cb.webp",
+      "max_distance": 0.053
+    },
+    "s52_end_turn_glowing": {
+      "region": [
+        0.6229166666666667,
+        0.6259259259259259,
+        0.7322916666666667,
+        0.6944444444444444
+      ],
+      "template": "ui/ff74a201ddccd3b2c078c69171d2f235e80ace6bdf6653d37ebcb24eeef5a5f7.webp",
+      "max_distance": 0.06
+    },
+    "s52_kan_1_peach": {
+      "region": [
+        0.36666666666666664,
+        0.7111111111111111,
+        0.47291666666666665,
+        0.7509259259259259
+      ],
+      "template": "ui/46bc27afd30616282fac0f28b92a77251fdc43af5acffe21636c6453422444f9.webp",
+      "max_distance": 0.055
+    },
+    "s52_kan_fallen": {
+      "region": [
+        0.203125,
+        0.11851851851851852,
+        0.24427083333333333,
+        0.36203703703703705
+      ],
+      "template": "ui/c599ba542f698b3e9f1de27564601bcbebcd5273a6351dd052eaa58b32c74307.webp",
+      "max_distance": 0.115
+    },
+    "s52_kan_portrait": {
+      "region": [
+        0.20625,
+        0.1287037037037037,
+        0.23541666666666666,
+        0.1675925925925926
+      ],
+      "template": "ui/d077e3dcdc1d1261c801bcc531555e70a6bcc9a9c1c582bf94b456b7437a0301.webp",
+      "max_distance": 0.156
+    },
+    "s52_kan_selected": {
+      "region": [
+        0.21197916666666666,
+        0.39444444444444443,
+        0.23958333333333334,
+        0.4111111111111111
+      ],
+      "selected_glow": 0.08
+    },
+    "s52_kan_unselected": {
+      "region": [
+        0.21197916666666666,
+        0.39444444444444443,
+        0.23958333333333334,
+        0.4111111111111111
+      ],
+      "unselected_glow": 0.08
+    },
+    "s52_liu_3_hp_after_qingnang": {
+      "region": [
+        0.8401041666666667,
+        0.3712962962962963,
+        0.8619791666666666,
+        0.4462962962962963
+      ],
+      "template": "ui/226303f4b10ffd4d180a6fa5c272ba2aded02d34af186fa7b2457a1bed1290f9.webp",
+      "max_distance": 0.061
+    },
+    "s52_liu_gold": {
+      "region": [
+        0.8619791666666666,
+        0.5231481481481481,
+        0.99375,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.095
+    },
+    "s52_liu_portrait": {
+      "region": [
+        0.859375,
+        0.23333333333333334,
+        0.8833333333333333,
+        0.31851851851851853
+      ],
+      "template": "ui/4daf4473814c3a7bc42588e78e57bc367aeb7dd55c41dc1be2ddc7e3cf16b6c3.webp",
+      "max_distance": 0.09
+    },
+    "s52_liu_selected": {
+      "region": [
+        0.8859375,
+        0.5222222222222223,
+        0.9114583333333334,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.11
+    },
+    "s52_qingnang_active": {
+      "region": [
+        0.765625,
+        0.7675925925925926,
+        0.8458333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/ccd9ee1a166466371d5eea31285c99ba84b9962ba767de3361a58719a92f52f4.webp",
+      "max_distance": 0.079
+    },
+    "s52_qingnang_button": {
+      "region": [
+        0.775,
+        0.7731481481481481,
+        0.8364583333333333,
+        0.8379629629629629
+      ],
+      "template": "ui/ad8ec6b190eb69c28357a11191a6f8431906f20f79b806648f3d5131b56d0f5b.webp",
+      "max_distance": 0.07
+    },
+    "s52_qingnang_prompt": {
+      "region": [
+        0.2916666666666667,
+        0.7111111111111111,
+        0.46979166666666666,
+        0.75
+      ],
+      "template": "ui/bc7a04b154250d69d218158b5f71e280c09000a70c7787eacb219121d74137a8.webp",
+      "max_distance": 0.073
+    },
+    "s52_recast_button": {
+      "region": [
+        0.23125,
+        0.6157407407407407,
+        0.32708333333333334,
+        0.7092592592592593
+      ],
+      "template": "ui/8ccec8b9de7474bf331d20701e718e5c5057703ecd429b2f409f238cfd1d5fd2.webp",
+      "max_distance": 0.106
+    },
+    "s52_spade4_thunder_1st_slot": {
+      "region": [
+        0.075,
+        0.7666666666666667,
+        0.13020833333333334,
+        0.8222222222222222
+      ],
+      "template": "ui/485629c026217491ae8f21ae8276ab3f3eb3d524d1a37c94dcadd443668833ea.webp",
+      "max_distance": 0.09
+    },
+    "s52_spade4_thunder_on_table": {
+      "region": [
+        0.45989583333333334,
+        0.4,
+        0.47239583333333335,
+        0.42685185185185187
+      ],
+      "template": "ui/25668f0c386c64fe630113d5160cfbf01315dcbf33dfec35561f860b6de09bea.webp",
+      "max_distance": 0.043
+    },
+    "s52_spade4_thunder_raised": {
+      "region": [
+        0.075,
+        0.7518518518518519,
+        0.13020833333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/eb97037589cc2d0380c95c16a39fd9047d2b1994bf643b292a953d7ab3ff83bc.webp",
+      "max_distance": 0.09
+    },
+    "s52_spade5_thunder_4th_slot": {
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.42552083333333335,
+        0.8222222222222222
+      ],
+      "template": "ui/9588b7bc4ae2eed405be057272949efd03a73942c311af3668038824da03f8ca.webp",
+      "max_distance": 0.09
+    },
+    "s52_spade5_thunder_on_table": {
+      "region": [
+        0.45989583333333334,
+        0.4,
+        0.47239583333333335,
+        0.42685185185185187
+      ],
+      "template": "ui/da4c3a769f5d9af4006f525b86e79762fcff924a39da0ce52123d1e49c93d248.webp",
+      "max_distance": 0.043
+    },
+    "s52_spade6_thunder_6th_slot": {
+      "region": [
+        0.5229166666666667,
+        0.7657407407407407,
+        0.575,
+        0.8203703703703704
+      ],
+      "template": "ui/ee4296e73c23b57ef2d89c8804b58182c8e4cdb2b88c07ac8ac45dc3c09d7637.webp",
+      "max_distance": 0.09
+    },
+    "s52_spadej_chain_raised": {
+      "region": [
+        0.1734375,
+        0.7518518518518519,
+        0.22864583333333333,
+        0.8074074074074075
+      ],
+      "template": "ui/da1ae5f05b2c5d8afdba3a9a5ce110328bfcedd71cf407dc753f5a601ce1040a.webp",
+      "max_distance": 0.06
+    },
+    "s52_spadej_chain_ready": {
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.22864583333333333,
+        0.8222222222222222
+      ],
+      "template": "ui/5923d50f6db274af63da1151e85fc12f52c926e63c0fc4ed15c8739d08a1ad51.webp",
+      "max_distance": 0.06
+    },
+    "s52_spadeq_chain_raised": {
+      "region": [
+        0.271875,
+        0.7518518518518519,
+        0.32708333333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/9bdff9e05514c0ee5070f14d5c1279dbe723cf12354a7486402da07848d96b7d.webp",
+      "max_distance": 0.065
+    },
+    "s52_spadeq_chain_ready": {
+      "region": [
+        0.27291666666666664,
+        0.7638888888888888,
+        0.3421875,
+        0.8185185185185185
+      ],
+      "template": "ui/fdd61d2e655baa4cc3dcb4ddb14c2b5cac7e62b789dfaa00f83c37d05acb2a35.webp",
+      "max_distance": 0.092
+    },
+    "s52_wu_5_peaches": {
+      "region": [
+        0.359375,
+        0.7111111111111111,
+        0.48072916666666665,
+        0.7509259259259259
+      ],
+      "template": "ui/34ffbeb83331625cc0f5baea7dcd9ed9b93f1d34cf0347ee306e89ab8afb24a4.webp",
+      "max_distance": 0.06
+    },
+    "s52_wu_empty_hand_after_rescue": {
+      "region": [
+        0.29635416666666664,
+        0.29814814814814816,
+        0.3182291666666667,
+        0.3314814814814815
+      ],
+      "template": "ui/41c4e3416c00945ace5b71bf4338455605ca31820692d440300bc78e05703e47.webp",
+      "max_distance": 0.092
+    },
+    "s52_wu_portrait": {
+      "region": [
+        0.2942708333333333,
+        0.03333333333333333,
+        0.3151041666666667,
+        0.1287037037037037
+      ],
+      "template": "ui/6906fec707237bb0268e9aa6b9d0c9b75fd13bf56a5bad5e391b3ea6ca1eea1c.webp",
+      "max_distance": 0.092
+    },
+    "s52_wu_selected": {
+      "region": [
+        0.359375,
+        0.3277777777777778,
+        0.38333333333333336,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.1
+    },
+    "s52_wu_unselected": {
+      "region": [
+        0.359375,
+        0.3277777777777778,
+        0.38333333333333336,
+        0.35462962962962963
+      ],
+      "unselected_glow": 0.1
+    }
+  },
+  "actions": [
+    {
+      "label": "拖黑桃6雷杀打右侧神刘备",
+      "timeout": 15,
+      "settle": 0.64,
+      "swipe": {
+        "end": [
+          0.9026041666666667,
+          0.38981481481481484
+        ],
+        "milliseconds": 300,
+        "start": [
+          0.5557291666666667,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s52_spade6_thunder_6th_slot",
+        "s52_liu_portrait"
+      ],
+      "fixed_hand_slot": {
+        "slot": 6,
+        "count": 7
+      },
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "拖黑桃6雷杀打右侧神刘备",
+        "count": 7,
+        "slot": 6,
+        "card": "♠6雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "选梅花10铁索连环",
+      "timeout": 15,
+      "settle": 0.34,
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s52_club10_chain_ready"
+      ],
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 4,
+        "count": 6
+      },
+      "recorded_hand_slot": {
+        "step": 2,
+        "label": "选梅花10铁索连环",
+        "count": 6,
+        "slot": 4,
+        "card": "♣10铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "指定上方兀突骨",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.36614583333333334,
+        0.1712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s52_wu_unselected"
+      ],
+      "auxiliary": [
+        "s52_club10_chain_raised",
+        "s52_wu_portrait"
+      ]
+    },
+    {
+      "label": "兀突骨已选中，再指定左侧阚泽",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.21822916666666667,
+        0.24259259259259258
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s52_wu_selected",
+        "s52_kan_unselected"
+      ],
+      "auxiliary": [
+        "s52_club10_chain_raised",
+        "s52_kan_portrait"
+      ]
+    },
+    {
+      "label": "确定梅花10铁索连环横置阚泽和兀突骨",
+      "timeout": 15,
+      "settle": 0.52,
+      "expect": [
+        "battle_active_confirm",
+        "s52_wu_selected",
+        "s52_kan_selected"
+      ],
+      "auxiliary": [
+        "s52_club10_chain_raised"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "拖黑桃5雷杀第二次打神刘备",
+      "timeout": 15,
+      "settle": 0.64,
+      "swipe": {
+        "end": [
+          0.9026041666666667,
+          0.38981481481481484
+        ],
+        "milliseconds": 300,
+        "start": [
+          0.4036458333333333,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s52_spade5_thunder_4th_slot",
+        "s52_liu_portrait"
+      ],
+      "fixed_hand_slot": {
+        "slot": 4,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "拖黑桃5雷杀第二次打神刘备",
+        "count": 5,
+        "slot": 4,
+        "card": "♠5雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "第一次阚泽求1桃时取消，等兀突骨救人",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "s52_spadeq_chain_ready",
+          "s52_wu_empty_hand_after_rescue"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first",
+      "auxiliary": [
+        "s52_kan_1_peach",
+        "s52_spade5_thunder_on_table"
+      ]
+    },
+    {
+      "label": "选黑桃Q铁索连环准备重铸",
+      "timeout": 15,
+      "settle": 0.34,
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s52_spadeq_chain_ready",
+        "s52_wu_empty_hand_after_rescue"
+      ],
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "选黑桃Q铁索连环准备重铸",
+        "count": 4,
+        "slot": 3,
+        "card": "♠Q铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "点左侧重铸，摸方块4闪",
+      "timeout": 15,
+      "settle": 0.6,
+      "tap": "battle_recast",
+      "expect": [
+        "battle_recast"
+      ],
+      "auxiliary": [
+        "s52_spadeq_chain_raised",
+        "s52_recast_button"
+      ]
+    },
+    {
+      "label": "选黑桃J铁索连环",
+      "timeout": 15,
+      "settle": 0.34,
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s52_spadej_chain_ready",
+        "s52_diamond4_jink_4th_slot_rank"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "选黑桃J铁索连环",
+        "count": 4,
+        "slot": 2,
+        "card": "♠J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "指定上方兀突骨",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.36614583333333334,
+        0.1712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s52_wu_unselected"
+      ],
+      "auxiliary": [
+        "s52_spadej_chain_raised",
+        "s52_wu_portrait"
+      ]
+    },
+    {
+      "label": "兀突骨已选中，再指定左侧阚泽",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.21822916666666667,
+        0.24259259259259258
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s52_wu_selected",
+        "s52_kan_unselected"
+      ],
+      "auxiliary": [
+        "s52_spadej_chain_raised",
+        "s52_kan_portrait"
+      ]
+    },
+    {
+      "label": "确定黑桃J铁索连环横置阚泽和兀突骨",
+      "timeout": 15,
+      "settle": 0.52,
+      "expect": [
+        "battle_active_confirm",
+        "s52_wu_selected",
+        "s52_kan_selected"
+      ],
+      "auxiliary": [
+        "s52_spadej_chain_raised"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.34,
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s52_spade4_thunder_1st_slot",
+        "s52_diamond4_jink_third_slot_rank",
+        "s52_diamond3_jink_second_slot_gray"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "recorded_hand_slot": {
+        "step": 14,
+        "label": "选黑桃4雷杀",
+        "count": 3,
+        "slot": 1,
+        "card": "♠4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "第三次雷杀指定神刘备",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.9026041666666667,
+        0.38981481481481484
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s52_liu_portrait"
+      ],
+      "auxiliary": [
+        "s52_spade4_thunder_raised"
+      ]
+    },
+    {
+      "label": "核对选中神刘备后确定黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.72,
+      "expect": [
+        "battle_active_confirm",
+        "s52_liu_selected"
+      ],
+      "auxiliary": [
+        "s52_spade4_thunder_raised"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "第二次阚泽求1桃时取消",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "s52_kan_fallen",
+          "s52_qingnang_button"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first",
+      "auxiliary": [
+        "s52_kan_1_peach",
+        "s52_spade4_thunder_on_table"
+      ]
+    },
+    {
+      "label": "阚泽阵亡后发动青囊",
+      "timeout": 30,
+      "settle": 0.34,
+      "tap": [
+        0.80625,
+        0.8055555555555556
+      ],
+      "expect": [
+        "battle_idle",
+        "s52_qingnang_active"
+      ],
+      "auxiliary": [
+        "s52_qingnang_button",
+        "s52_kan_fallen"
+      ]
+    },
+    {
+      "label": "用第二槽方块4闪作青囊弃牌",
+      "timeout": 15,
+      "settle": 0.34,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "s52_qingnang_prompt",
+        "s52_diamond4_jink_second_slot"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_hand_slot": {
+        "step": 19,
+        "label": "用第二槽方块4闪作青囊弃牌",
+        "count": 2,
+        "slot": 2,
+        "card": "♦4闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "青囊指定受伤的右侧神刘备",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.9026041666666667,
+        0.38981481481481484
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "s52_qingnang_prompt",
+          "s52_diamond4_jink_raised",
+          "s52_liu_portrait"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s52_liu_gold"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "s52_diamond4_jink_lifting",
+        "s52_liu_portrait"
+      ]
+    },
+    {
+      "label": "确认青囊，神刘备恢复到3点体力",
+      "timeout": 15,
+      "settle": 0.6,
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "s52_qingnang_prompt",
+        "s52_diamond4_jink_raised"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "留下方块3闪，结束出牌",
+      "timeout": 15,
+      "settle": 0.63,
+      "expect": [
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s52_liu_3_hp_after_qingnang",
+          "s52_diamond3_jink_first_slot_gray",
+          "s52_kan_fallen"
+        ]
+      ],
+      "auxiliary": [
+        "s52_end_turn_glowing",
+        "s52_liu_3_hp_after_qingnang",
+        "s52_diamond3_jink_first_slot_gray",
+        "s52_kan_fallen"
+      ],
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "fixed_control": "battle_idle"
+    },
+    {
+      "label": "燃殇后兀突骨求5桃时取消",
+      "timeout": 45,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first",
+      "auxiliary": [
+        "s52_wu_5_peaches",
+        "s52_kan_fallen"
+      ]
+    }
+  ],
+  "kind": "recipe"
+}

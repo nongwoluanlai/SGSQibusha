@@ -1,0 +1,605 @@
+{
+  "stage": 430,
+  "title": "阵前推演",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=30",
+  "requires_manual": false,
+  "locators": {
+    "card_slash_club_2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_club_2_disabled": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "disabled"
+    },
+    "card_slash_club_3_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_3_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_archers_heart_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "ready"
+    },
+    "card_archers_heart_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "raised"
+    },
+    "card_wine_diamond_9_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "ready"
+    },
+    "card_wine_diamond_9_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_diamond_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_diamond_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_club_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_club_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "raised"
+    },
+    "g430_cheng_pu_orange_target": {
+      "region": [
+        0.265625,
+        0.27037037037037037,
+        0.4119791666666667,
+        0.3537037037037037
+      ],
+      "template": "ui/2bc162de07f500f765972a722affa131a909b84316828a2bd8c71b839031a131.webp",
+      "max_distance": 0.081,
+      "auxiliary": true
+    },
+    "g430_chengpu_dead": {
+      "region": [
+        0.2713541666666667,
+        0.05462962962962963,
+        0.4078125,
+        0.2814814814814815
+      ],
+      "template": "ui/ae6a4805c714c7267c7b7a5ad1e9a97a76823747cc4b63310d5872ded09d62a9.webp",
+      "max_distance": 0.105,
+      "auxiliary": true
+    },
+    "g430_chengpu_dying_prompt": {
+      "region": [
+        0.33177083333333335,
+        0.7027777777777777,
+        0.665625,
+        0.7398148148148148
+      ],
+      "template": "ui/3829a7f6b791c98d47f0bab962974632b7b7ea41205c0396ebc654f2b64ffc96.webp",
+      "max_distance": 0.071,
+      "auxiliary": true
+    },
+    "g430_d2_jink_disabled": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/1c96ec9a8f26fb9da00fe9180086fcb9d2026e304c8d95c0629957fd96f03251.webp",
+      "max_distance": 0.095
+    },
+    "g430_draw_two_after_ally_death": {
+      "region": [
+        0.43125,
+        0.6148148148148148,
+        0.5703125,
+        0.6898148148148148
+      ],
+      "template": "ui/51e4c2326471f79f646c3e1a95bf501f5e40ae0bddc92307da4387678f1b9a2f.webp",
+      "max_distance": 0.08
+    },
+    "g430_fenwei_prompt": {
+      "region": [
+        0.4046875,
+        0.7055555555555556,
+        0.5953125,
+        0.7398148148148148
+      ],
+      "template": "ui/d32c1a376f5933f235e1e0cea6bb5de63b9a13870d4fe509c4e56a07f2e25c7b.webp",
+      "max_distance": 0.095
+    },
+    "g430_fenwei_prompt_step2_0231": {
+      "region": [
+        0.43072916666666666,
+        0.7175925925925926,
+        0.5697916666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/7f9aa559bcc5d384cc67980cb5002ec93e89d91e2bf91e2ac5a6bd49c1350c3c.webp",
+      "max_distance": 0.084
+    },
+    "g430_gan_ning_becomes_chained": {
+      "region": [
+        0.8598958333333333,
+        0.7787037037037037,
+        0.98125,
+        0.8462962962962963
+      ],
+      "template": "ui/8528e72c405e2019123a5852aac231700546b6a9df9bae3511b3895b83c34a43.webp",
+      "max_distance": 0.095
+    },
+    "g430_gan_ning_orange_target": {
+      "region": [
+        0.8479166666666667,
+        0.9166666666666666,
+        0.9885416666666667,
+        0.9944444444444445
+      ],
+      "template": "ui/6d2809c0e61b2a63e4b420e83e341b3b87e0e1894970ec42b695585708acb9b2.webp",
+      "max_distance": 0.086,
+      "auxiliary": true
+    },
+    "g430_gan_ning_unselected": {
+      "region": [
+        0.8479166666666667,
+        0.9222222222222223,
+        0.9875,
+        0.9944444444444445
+      ],
+      "template": "ui/21f4f1b61334bc9a96c5879694beefd0e1e3124feb720bebb68a13e784627c4c.webp",
+      "max_distance": 0.088,
+      "auxiliary": true
+    },
+    "g430_h_a_archery_on_table": {
+      "region": [
+        0.45625,
+        0.3907407407407407,
+        0.5453125,
+        0.5731481481481482
+      ],
+      "template": "ui/b0363c570968bce500db32f829530716899f8b35f2696be903f68b727f30954d.webp",
+      "max_distance": 0.082
+    },
+    "g430_recover_one_after_ally_death": {
+      "region": [
+        0.2526041666666667,
+        0.6148148148148148,
+        0.409375,
+        0.687037037037037
+      ],
+      "template": "ui/fe5bfb4fd583301013c48c05f7eb3f4108b67784ad743eff8a5234b8d0ef7c3d.webp",
+      "max_distance": 0.08
+    },
+    "g430_s4_thunder_slash_judged_lightning": {
+      "region": [
+        0.4588541666666667,
+        0.39351851851851855,
+        0.5380208333333333,
+        0.5601851851851852
+      ],
+      "template": "ui/a499882c9fbd70af4df9ba868acd5996c301f2ff51aa51cbe06e018f7f298198.webp",
+      "max_distance": 0.081,
+      "auxiliary": true
+    },
+    "g430_s5_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/4ad7ca56521267bfa61bc4c132ae5ba04927cb005eaa1ff6e0968c87ec2ce468.webp",
+      "max_distance": 0.095
+    },
+    "g430_s6_slash_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/77178dd9927754a4dacef5782e1c5013db88631eaa0381c7d14f046867832f6f.webp",
+      "max_distance": 0.095
+    },
+    "g430_s6_slash_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/ca3c966a74b36088352aefaa503d6314bf5066227d0889ea53aae60e734b3b1d.webp",
+      "max_distance": 0.095
+    },
+    "g430_s_j_chain_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.3962962962962963,
+        0.5421875,
+        0.5935185185185186
+      ],
+      "template": "ui/1294a4352aa27a5982e59b932ef4d2f46f9f7f8cfdebbdfbf3ef11d11dbde473.webp",
+      "max_distance": 0.083
+    },
+    "g430_zhouyu_becomes_chained": {
+      "region": [
+        0.8567708333333334,
+        0.3648148148148148,
+        0.9828125,
+        0.42685185185185187
+      ],
+      "template": "ui/2eb5d365457e099439ed493f52f0185f03385e009cc10db44350fbd3b01726c2.webp",
+      "max_distance": 0.095
+    },
+    "g430_zhouyu_dead": {
+      "region": [
+        0.86875,
+        0.2657407407407407,
+        0.9802083333333333,
+        0.5342592592592592
+      ],
+      "template": "ui/19f6005af9f4626e7fb1da6af3dcf5a02e447937f0b058856d4b1334b070aba4.webp",
+      "max_distance": 0.102,
+      "auxiliary": true
+    },
+    "g430_zhouyu_dying_prompt": {
+      "region": [
+        0.32395833333333335,
+        0.7027777777777777,
+        0.6583333333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/3d68860ec71c1c7f56627f4cecf35a1d1fad04181da2fb5cb443b305eb92f51c.webp",
+      "max_distance": 0.069,
+      "auxiliary": true
+    },
+    "g430_zhouyu_orange_target": {
+      "region": [
+        0.8479166666666667,
+        0.5101851851851852,
+        0.9885416666666667,
+        0.6018518518518519
+      ],
+      "template": "ui/fe539a661848d1606c6775c617a307a6a7a3d142cd985afb3223624102fb98ec.webp",
+      "max_distance": 0.089,
+      "auxiliary": true
+    },
+    "g430_zhouyu_unselected": {
+      "region": [
+        0.8494791666666667,
+        0.5101851851851852,
+        0.9875,
+        0.6018518518518519
+      ],
+      "template": "ui/94f0b4c3eb4599e9d35365cc059a1490f324b0679b48b071cf5ff23617b26c64.webp",
+      "max_distance": 0.088,
+      "auxiliary": true
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "farmer_reward_615_upper": {
+      "region": [
+        0.2598958333333333,
+        0.6231481481481481,
+        0.3807291666666667,
+        0.6787037037037037
+      ],
+      "green_button": 0.23
+    },
+    "farmer_reward_958_upper": {
+      "region": [
+        0.43854166666666666,
+        0.6231481481481481,
+        0.559375,
+        0.6787037037037037
+      ],
+      "green_button": 0.23
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "黑桃J铁索连环时取消奋威，留到万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_nirvana_confirm",
+        "g430_fenwei_prompt",
+        "g430_s_j_chain_on_table",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g430_fenwei_prompt",
+          "g430_s_j_chain_on_table",
+          "guide_cancel"
+        ],
+        [
+          "battle_nirvana_confirm",
+          "g430_fenwei_prompt_step2_0231",
+          "g430_s_j_chain_on_table",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g430_zhouyu_becomes_chained",
+          "g430_gan_ning_becomes_chained"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "红桃A万箭齐发时确认发动奋威",
+      "timeout": 18,
+      "settle": 0.45,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "g430_fenwei_prompt",
+        "g430_h_a_archery_on_table"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "先选择右上队友界周瑜",
+      "timeout": 18,
+      "settle": 0.4,
+      "tap": [
+        0.9171875,
+        0.37777777777777777
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选择右下本人界甘宁",
+      "timeout": 18,
+      "settle": 0.4,
+      "tap": [
+        0.9213541666666667,
+        0.7944444444444444
+      ],
+      "expect": [
+        "battle_nirvana_confirm",
+        "battle_cancel_button"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对周瑜和自己均为橙框，提交奋威",
+      "timeout": 18,
+      "settle": 0.65,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "battle_cancel_button"
+      ]
+    },
+    {
+      "label": "闪电连环传伤后取消救援界周瑜",
+      "timeout": 18,
+      "settle": 0.65,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        [
+          "farmer_reward_615_upper",
+          "farmer_reward_958_upper"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "同伴阵亡后选择摸2张牌",
+      "tap": [
+        0.49895833333333334,
+        0.6509259259259259
+      ],
+      "expect": [
+        "farmer_reward_615_upper",
+        "farmer_reward_958_upper"
+      ],
+      "timeout": 20,
+      "settle": 0,
+      "auxiliary": [
+        "g430_recover_one_after_ally_death",
+        "g430_zhouyu_dead",
+        "g430_draw_two_after_ally_death"
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃6雷杀，保留黑桃5雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21666666666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g430_s6_slash_ready",
+        "g430_s5_slash_ready",
+        "g430_d2_jink_disabled"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "选择第二槽黑桃6雷杀，保留黑桃5雷杀",
+        "count": 4,
+        "slot": 2,
+        "card": "♠6 雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "核对黑桃6雷杀已抬起且左上界程普橙框亮起后确定",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g430_s6_slash_raised"
+      ]
+    },
+    {
+      "label": "界程普濒死时取消求桃",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "recipe"
+}

@@ -1,0 +1,880 @@
+{
+  "stage": 369,
+  "title": "去疾救困",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=169",
+  "locators": {
+    "g369_buzhi_selected_to_heal": {
+      "region": [
+        0.314,
+        0.324,
+        0.409,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "g369_buzhi_urgent_rescue": {
+      "region": [
+        0.34322916666666664,
+        0.7138888888888889,
+        0.6802083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/94203d7b47977e592a397c943f90561b543213ed4db0d82e8e2f947505cc07ae.webp",
+      "max_distance": 0.11
+    },
+    "g369_diamond10_slash_for_quji": {
+      "region": [
+        0.39375,
+        0.7657407407407407,
+        0.4713541666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/53cc59914341fa858b87836cad74814e56955d63c3748d30a63321793bfc35fe.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond10_slash_for_quji_up": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/db4c721248535e5e41ba98de735512ee10dd497cd49c1c57709173b4d2705bda.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond2_jink_for_discard": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.2604166666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/842566199671061be9e82ae67a0294b0614cd1c47a6c4591ca1cf08ca97764c9.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond2_jink_selected_for_discard": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/c92a33a555c20445616e78feeeb91f145cd14dfadee4ce41e7b44fbde434e2b5.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond9_slash_for_fuel": {
+      "region": [
+        0.39375,
+        0.7657407407407407,
+        0.4359375,
+        0.8203703703703704
+      ],
+      "template": "ui/331ccdd9d509f2f33f4137b45791d5612fd90488b277cbd3ce362d9b4db97491.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond9_slash_for_show": {
+      "region": [
+        0.39375,
+        0.7657407407407407,
+        0.4713541666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/0cbd543bd8a384c7882e23102f6c0bf89c99cff06f32b509375de37dc44e287c.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond9_slash_fuel_selected": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/3537b63537d06f68cd564e067b515829e2cb4c490a7c6060c3d786e7e13ec2e8.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamond9_slash_shown_selected": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/6650a9faabc571d74dc114839669c5677fb06883c1f1a173edcdcfac33debf93.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamondj_jink_for_zhangfei": {
+      "region": [
+        0.07708333333333334,
+        0.7657407407407407,
+        0.1546875,
+        0.8203703703703704
+      ],
+      "template": "ui/0c7c259aa52a309f60916ffcb12db50157e610992f4b9ba8734283384fd0ca25.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamondj_jink_for_zhangfei_selected": {
+      "region": [
+        0.07708333333333334,
+        0.7472222222222222,
+        0.1546875,
+        0.8018518518518518
+      ],
+      "template": "ui/62c08070c9308b27792bb722e14a23ad290c8c037b57016326630f398a348f0b.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamondk_slash": {
+      "region": [
+        0.39375,
+        0.7657407407407407,
+        0.4713541666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/cb3e5cc7e87baddc14dc83166c00f61bf0566ec9b5af824348c7e20fa95d3ab8.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamondk_slash_targeted": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/eb948aa61b11e62b67435761230daf3ab400a77ee7fdb5c61048991cac1699f4.webp",
+      "max_distance": 0.088
+    },
+    "g369_diamondk_slash_up": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/2570b915ecbe802d98b0d25c1f451652a2646b8f7caeeb6ad9b15579776c1094.webp",
+      "max_distance": 0.088
+    },
+    "g369_discard_one_active": {
+      "region": [
+        0.4078125,
+        0.6277777777777778,
+        0.5307291666666667,
+        0.687037037037037
+      ],
+      "template": "ui/739f998dafb6c8d3036be8504ae9075daf56f43a9adde08b5ce5c424ca6be2c1.webp",
+      "max_distance": 0.09
+    },
+    "g369_discard_one_at_turn_end": {
+      "region": [
+        0.3109375,
+        0.7138888888888889,
+        0.7973958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/e390bd64f40efe77c2b92c3e8a78883f2e54ff7c3d37acad532f8c9e580b3a56.webp",
+      "max_distance": 0.11
+    },
+    "g369_discard_one_gray": {
+      "region": [
+        0.4078125,
+        0.6277777777777778,
+        0.5307291666666667,
+        0.687037037037037
+      ],
+      "template": "ui/6406b7770fcb39314e333d230ad5de7bca0e1853b88766dd8b21660c071724c0.webp",
+      "max_distance": 0.09
+    },
+    "g369_fire_discard_suit_prompt": {
+      "region": [
+        0.2994791666666667,
+        0.7138888888888889,
+        0.7755208333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/f1b8e61c71b51f590a531e8521d4fea60dcde971b2e94ab1356d20aa83335135.webp",
+      "max_distance": 0.11
+    },
+    "g369_fire_reveal_prompt": {
+      "region": [
+        0.2890625,
+        0.7138888888888889,
+        0.7635416666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/6a7d65574a0059f88639f7e7597df110a7b7976efd36adee5c8119472d6ff8e0.webp",
+      "max_distance": 0.11
+    },
+    "g369_fire_select_target": {
+      "region": [
+        0.2203125,
+        0.7138888888888889,
+        0.8046875,
+        0.7425925925925926
+      ],
+      "template": "ui/795a39f3b5e125f5ef39b25ddfcbf979e79000cecc84dece434b9faae22f38db.webp",
+      "max_distance": 0.11
+    },
+    "g369_heart2_fire_attack": {
+      "region": [
+        0.28802083333333334,
+        0.7657407407407407,
+        0.36614583333333334,
+        0.8203703703703704
+      ],
+      "template": "ui/0094dbcabbadcadf001a79fde1c26c5398fa56f71f3859968866947056e5d089.webp",
+      "max_distance": 0.088
+    },
+    "g369_heart2_fire_attack_up": {
+      "region": [
+        0.28802083333333334,
+        0.7472222222222222,
+        0.36614583333333334,
+        0.8018518518518518
+      ],
+      "template": "ui/6734ca927fdc7433d31ecebdeb8e1b9c3cd90443909f8d7aa8e68c2a6025cf82.webp",
+      "max_distance": 0.088
+    },
+    "g369_heart3_peach_auto_selected": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.2604166666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/b34ea44bc7763c29d36ac0741fa6846f0d6020e2540470f29ec23b830e20b7ee.webp",
+      "max_distance": 0.088
+    },
+    "g369_heart3_peach_before_turn_end": {
+      "region": [
+        0.28802083333333334,
+        0.7657407407407407,
+        0.36614583333333334,
+        0.8203703703703704
+      ],
+      "template": "ui/38941abfa80f68b219692a04419bd3ad1a6cb1a8075258cc0dae6198ec3b866e.webp",
+      "max_distance": 0.088
+    },
+    "g369_junbing_buzhi_give_two": {
+      "region": [
+        0.359375,
+        0.7138888888888889,
+        0.6052083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/8d3f2107be50940591a87dfb690253d2c7f787c37c39323ff23d2fe4f68e240b.webp",
+      "max_distance": 0.11
+    },
+    "g369_junbing_buzhi_give_two_step2_0231": {
+      "region": [
+        0.40729166666666666,
+        0.7175925925925926,
+        0.590625,
+        0.7435185185185185
+      ],
+      "template": "ui/859ad8062f7071b8b69490d431951920d6cf5550cb5c044ea9a3e4f491540518.webp",
+      "max_distance": 0.084
+    },
+    "g369_junbing_zhangfei_return_one": {
+      "region": [
+        0.35625,
+        0.7138888888888889,
+        0.6213541666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/ad8310b0855375201fed5a9991cfde530490c476d07ce8af7cc3c229f5a3fae4.webp",
+      "max_distance": 0.11
+    },
+    "g369_quji_choose_buzhi": {
+      "region": [
+        0.3229166666666667,
+        0.7138888888888889,
+        0.6598958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/396254a9f0278d28f8a1fc2ec37e767a2b44ff4dde5654bc365d296b43630652.webp",
+      "max_distance": 0.11
+    },
+    "g369_quji_lose_one_card": {
+      "region": [
+        0.3229166666666667,
+        0.7138888888888889,
+        0.6598958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/1bda00d710bc76cc1377652380feca0f4c8b74781496493dc681d917aabe0819.webp",
+      "max_distance": 0.11
+    },
+    "g369_quji_usable_after_damage": {
+      "region": [
+        0.765625,
+        0.8388888888888889,
+        0.8479166666666667,
+        0.8981481481481481
+      ],
+      "template": "ui/44992cf0b5b48dad75a9641a15e63f7c39fc9311ca4ee4240a9f8ddfa87cfb81.webp",
+      "max_distance": 0.125
+    },
+    "g369_sima_lang_selected": {
+      "region": [
+        0.8609375,
+        0.9611111111111111,
+        0.9942708333333333,
+        0.9898148148148148
+      ],
+      "template": "ui/59a73fdc2441aee04a4aa10ec32395e196d88191a100cd0deb7b5d536ec1591d.webp",
+      "max_distance": 0.11
+    },
+    "g369_slash_select_zhangfei": {
+      "region": [
+        0.34739583333333335,
+        0.7138888888888889,
+        0.6755208333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/ef029fea02388811e39082943700264d5c2bb16798d06440f60dbf620bbf0dde.webp",
+      "max_distance": 0.11
+    },
+    "g369_transferred_2_both_selected": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/1c3ca88d8d404c12d1aa32bc3abea2fcef2ad902eb46c5790a62c95319540294.webp",
+      "max_distance": 0.088
+    },
+    "g369_transferred_2_jink": {
+      "region": [
+        0.3421875,
+        0.7638888888888888,
+        0.4296875,
+        0.8333333333333334
+      ],
+      "template": "ui/db82e3ae6495f94164ef7b9647963a876ad30dc4d318a8071cdaad03ed65cb90.webp",
+      "max_distance": 0.084
+    },
+    "g369_transferred_2_selected": {
+      "region": [
+        0.39375,
+        0.7472222222222222,
+        0.4713541666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/ee799ebc7c406384d28ab8a53de7f6720069e916efb488373aff8fc6a4d35fbc.webp",
+      "max_distance": 0.088
+    },
+    "g369_transferred_d3_jink": {
+      "region": [
+        0.28802083333333334,
+        0.7657407407407407,
+        0.36614583333333334,
+        0.8203703703703704
+      ],
+      "template": "ui/11f7bd3d93a6bbfb14dcb4f8c193c023f66da51e85ac4d31f0b41f99fd415191.webp",
+      "max_distance": 0.088
+    },
+    "g369_transferred_d3_selected": {
+      "region": [
+        0.28802083333333334,
+        0.7472222222222222,
+        0.36614583333333334,
+        0.8018518518518518
+      ],
+      "template": "ui/5667aba695cafd030d8609cc9d8ee4ff38198f903184ea8e5d91bdcf89c27a37.webp",
+      "max_distance": 0.088
+    },
+    "g369_zhangfei_selected_by_slash": {
+      "region": [
+        0.63,
+        0.324,
+        0.72,
+        0.346
+      ],
+      "selected_glow": 0.1
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g369_native_discard_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g369_native_discard_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g369_native_discard_green": {
+      "region": [
+        0.39895833333333336,
+        0.6259259259259259,
+        0.5385416666666667,
+        0.6925925925925925
+      ],
+      "green_button": 0.27
+    },
+    "g369_zhangfei_green_label": {
+      "region": [
+        0.5510416666666667,
+        0.7166666666666667,
+        0.590625,
+        0.7425925925925926
+      ],
+      "green_button": 0.18
+    },
+    "junbing_standard_2_1_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "junbing_standard_2_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "步骘发动郡兵后，选新收到的第四槽2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g369_transferred_2_jink",
+      "expect": [
+        "battle_disabled_confirm",
+        "g369_junbing_buzhi_give_two",
+        "g369_transferred_2_jink"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g369_junbing_buzhi_give_two_step2_0231",
+          "g369_transferred_2_jink"
+        ]
+      ]
+    },
+    {
+      "label": "再选择第三槽的方块3闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g369_transferred_d3_jink",
+      "expect": [
+        "battle_disabled_confirm",
+        "g369_junbing_buzhi_give_two",
+        "g369_transferred_2_selected",
+        "g369_transferred_d3_jink"
+      ]
+    },
+    {
+      "label": "确认给步骘返还两张闪，留桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g369_junbing_buzhi_give_two",
+        "g369_transferred_d3_selected",
+        "g369_transferred_2_both_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "轮到司马朗出牌，选第三槽红桃2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g369_heart2_fire_attack",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g369_heart2_fire_attack"
+      ]
+    },
+    {
+      "label": "将火攻指向右下自己的司马朗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9385416666666667,
+        0.8046296296296296
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g369_fire_select_target",
+        "g369_heart2_fire_attack_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g369_fire_select_target",
+          "g369_sima_lang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认火攻自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g369_fire_select_target",
+        "g369_sima_lang_selected",
+        "g369_heart2_fire_attack_up",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "火攻展示方块9杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g369_diamond9_slash_for_show",
+      "expect": [
+        "battle_disabled_confirm",
+        "g369_fire_reveal_prompt",
+        "g369_diamond9_slash_for_show"
+      ]
+    },
+    {
+      "label": "确认展示抬起的方块9杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g369_fire_reveal_prompt",
+        "g369_diamond9_slash_shown_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "以同一张方块9杀作为火攻弃牌",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.415,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g369_fire_discard_suit_prompt",
+        "g369_diamond9_slash_for_fuel"
+      ]
+    },
+    {
+      "label": "确认弃置方块9杀，自身承受火焰伤害",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g369_fire_discard_suit_prompt",
+        "g369_diamond9_slash_fuel_selected"
+      ]
+    },
+    {
+      "label": "火攻扣血后发动去疾",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.807,
+        0.868
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g369_quji_usable_after_damage"
+      ]
+    },
+    {
+      "label": "去疾选择点数10的方块杀作弃牌",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.432,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g369_quji_lose_one_card",
+        "g369_diamond10_slash_for_quji"
+      ]
+    },
+    {
+      "label": "确认去疾只弃方块10杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g369_quji_lose_one_card",
+        "g369_diamond10_slash_for_quji_up"
+      ]
+    },
+    {
+      "label": "去疾选上偏左主公步骘回血",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.3328125,
+        0.18981481481481483
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g369_quji_choose_buzhi",
+          "g369_buzhi_selected_to_heal"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g369_quji_choose_buzhi"
+      ]
+    },
+    {
+      "label": "步骘已选中，确认去疾",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g369_buzhi_selected_to_heal",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g369_quji_choose_buzhi"
+      ]
+    },
+    {
+      "label": "保留桃，选择方块K杀",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.432,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g369_diamondk_slash"
+      ]
+    },
+    {
+      "label": "将方块K杀指定为上偏右张飞",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6713541666666667,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g369_diamondk_slash_targeted",
+          "g369_zhangfei_selected_by_slash"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g369_diamondk_slash_up",
+        "g369_slash_select_zhangfei"
+      ]
+    },
+    {
+      "label": "再次核对张飞的选中边框并确认出杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g369_zhangfei_selected_by_slash",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g369_diamondk_slash_targeted"
+      ]
+    },
+    {
+      "label": "张飞受伤结算后结束出牌",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g369_heart3_peach_before_turn_end"
+      ]
+    },
+    {
+      "label": "弃牌阶段选2/3方块2闪",
+      "expect": [
+        "battle_countdown",
+        "g369_native_discard_ready"
+      ],
+      "skip_if": [
+        "g369_native_discard_green",
+        "g369_native_discard_selected"
+      ],
+      "prefer_skip": true,
+      "timeout": 12,
+      "settle": 0,
+      "auxiliary": [
+        "g369_discard_one_gray",
+        "g369_discard_one_at_turn_end",
+        "g369_diamond2_jink_for_discard"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    {
+      "label": "点亮起的弃牌键，保留红桃3桃",
+      "tap": [
+        0.4708333333333333,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "g369_native_discard_green",
+        "g369_native_discard_selected"
+      ],
+      "timeout": 12,
+      "settle": 0,
+      "auxiliary": [
+        "g369_diamond2_jink_selected_for_discard",
+        "g369_discard_one_at_turn_end",
+        "g369_discard_one_active"
+      ]
+    },
+    {
+      "label": "主公濒死时确认客户端自动抬起的红桃3桃",
+      "timeout": 22,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g369_zhangfei_green_label"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g369_buzhi_urgent_rescue",
+        "g369_heart3_peach_auto_selected"
+      ]
+    },
+    {
+      "label": "郡兵给张飞返还1/2方块J闪",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "junbing_standard_2_1_ready"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "junbing_standard_2_1_raised"
+      ],
+      "prefer_skip": true,
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    {
+      "label": "确认郡兵给张飞返还1张手牌",
+      "expect": [
+        "battle_active_confirm",
+        "junbing_standard_2_1_raised"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g369_junbing_zhangfei_return_one"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    }
+  ],
+  "kind": "rehearsed"
+}

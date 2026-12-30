@@ -1,0 +1,1479 @@
+{
+  "stage": 333,
+  "title": "或事可成",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1JFKJ6iEHT/?p=1",
+  "locators": {
+    "s333_borrow_sword_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/d5b0fb18dcf2ce586e607678d62d9e2acd422f7e7f8259606e877c146dc523f4.webp",
+      "max_distance": 0.063
+    },
+    "s333_borrow_sword_two_roles_prompt": {
+      "region": [
+        0.3796875,
+        0.7148148148148148,
+        0.7078125,
+        0.7481481481481481
+      ],
+      "template": "ui/79a13aef9c26a4e54a4e034c621c98c8efc59938dc47f105e693e0e235e51310.webp",
+      "max_distance": 0.07
+    },
+    "s333_chain_choose_two": {
+      "region": [
+        0.34427083333333336,
+        0.7166666666666667,
+        0.6432291666666666,
+        0.7462962962962963
+      ],
+      "template": "ui/004159d698b5a6b9086012935127cc62a77a5ec01565e2c4c24aee8b7758703a.webp",
+      "max_distance": 0.051
+    },
+    "s333_chain_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/e6757499a799d6cfd068ef14c5a273db3cdd9c09168f4b1e838f46905797eb96.webp",
+      "max_distance": 0.063
+    },
+    "s333_club2_slash_drawn": {
+      "region": [
+        0.2671875,
+        0.7601851851851852,
+        0.32708333333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/8a4c636ecdd957f9f093eca031bf8cbf938aa2ad0ea1779809e052d3b9330cdd.webp",
+      "max_distance": 0.058
+    },
+    "s333_club2_slash_ready": {
+      "region": [
+        0.07604166666666666,
+        0.7601851851851852,
+        0.1359375,
+        0.8314814814814815
+      ],
+      "template": "ui/cd334758dcb62d0a01950f071bd89e407e38044010e7fd5281aa459176048040.webp",
+      "max_distance": 0.058
+    },
+    "s333_club7_invasion_raised": {
+      "region": [
+        0.16875,
+        0.7583333333333333,
+        0.18854166666666666,
+        0.9351851851851852
+      ],
+      "template": "ui/bc22ab20e9d6d4902cd0e8c38e927cfcd9c077b868618d66913e5622102af903.webp",
+      "max_distance": 0.055
+    },
+    "s333_club7_invasion_ready": {
+      "region": [
+        0.1734375,
+        0.7601851851851852,
+        0.23333333333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/9fe41996898d9e1263e30c250183b27977b6bd311ec60cc398755f9c06ec50e4.webp",
+      "max_distance": 0.058
+    },
+    "s333_clubq_borrow_sword_raised": {
+      "region": [
+        0.16614583333333333,
+        0.7601851851851852,
+        0.18489583333333334,
+        0.9398148148148148
+      ],
+      "template": "ui/73bf50c7689e2737e121fe1e6bcb4790102015803bb5a516e1776efcd6f0ff79.webp",
+      "max_distance": 0.067
+    },
+    "s333_clubq_borrow_sword_ready": {
+      "region": [
+        0.171875,
+        0.7601851851851852,
+        0.23177083333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/5204be20d215b3d0f6cd53a5e2eb38e63af5e9c4b3b45805a9a08fc7882bbdcd.webp",
+      "max_distance": 0.058
+    },
+    "s333_clubq_borrow_sword_slot": {
+      "region": [
+        0.7416666666666667,
+        0.2518518518518518,
+        0.8307291666666666,
+        0.3962962962962963
+      ],
+      "template": "ui/86ac56d99d3a2f2777e7f804dd6476a908f23ce0ceeb8bc676152e1c797e30e0.webp",
+      "max_distance": 0.065
+    },
+    "s333_clubq_borrow_sword_third_slot": {
+      "region": [
+        0.2708333333333333,
+        0.7601851851851852,
+        0.3302083333333333,
+        0.8314814814814815
+      ],
+      "template": "ui/931ddbb80050d34996f3ded513cd75c8c72768742db741872eed7ad0eabc61d2.webp",
+      "max_distance": 0.058
+    },
+    "s333_diamond3_snatch_ready": {
+      "region": [
+        0.075,
+        0.7601851851851852,
+        0.134375,
+        0.8314814814814815
+      ],
+      "template": "ui/1be77e66eca7abf3869accf4445f90d563dda5aa2e05490b6b44cd31f682d2ca.webp",
+      "max_distance": 0.058
+    },
+    "s333_diamond_ace_duel_ready": {
+      "region": [
+        0.171875,
+        0.7601851851851852,
+        0.23177083333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/620ad139544010054cbf0846881e93e6cb5bd935c07ab2a5544e0e54211c037d.webp",
+      "max_distance": 0.058,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_01.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_discard_spade5_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/4469fa584effd36b49451ff324ba4ea31213791e2fbe529d1595cdb428003c1f.webp",
+      "max_distance": 0.063
+    },
+    "s333_duel_at_first_jieming": {
+      "region": [
+        0.4510416666666667,
+        0.40370370370370373,
+        0.5296875,
+        0.562962962962963
+      ],
+      "template": "ui/06239bad305eb8bc4cf084afa646530a9439a4b8760a227a7280c091dc0d543a.webp",
+      "max_distance": 0.1
+    },
+    "s333_duel_at_first_jieming_step2_0231": {
+      "region": [
+        0.45989583333333334,
+        0.39814814814814814,
+        0.5380208333333333,
+        0.5861111111111111
+      ],
+      "template": "ui/0f9fd0c1cc659138a478c098ef32e04bda9d2710d39501838d83a766584ade0a.webp",
+      "max_distance": 0.084
+    },
+    "s333_duel_cancel": {
+      "region": [
+        0.6208333333333333,
+        0.6101851851851852,
+        0.7395833333333334,
+        0.7148148148148148
+      ],
+      "template": "ui/288129816da01cb0750165399c66c5f7c81ec0f66f1b23424378134e5d0a9b69.webp",
+      "max_distance": 0.063
+    },
+    "s333_duel_response_prompt": {
+      "region": [
+        0.37604166666666666,
+        0.7166666666666667,
+        0.6208333333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/092c1f41fad09a3a78b9cb4430d2f76b276043f8889080eccd965a7c441465e2.webp",
+      "max_distance": 0.054
+    },
+    "s333_fire_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/97ead31635b77d7cf92ce4b31ae081bb25c8266193ccbb41e1f6862b6a70e41a.webp",
+      "max_distance": 0.063
+    },
+    "s333_fire_matching_suit_prompt": {
+      "region": [
+        0.3067708333333333,
+        0.7166666666666667,
+        0.7192708333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/30fa11a3138841da513d90486484221ad8a1d922f5c3e6d7b8308241e6c3e5c7.webp",
+      "max_distance": 0.057
+    },
+    "s333_fire_self_selected": {
+      "region": [
+        0.8541666666666666,
+        0.8314814814814815,
+        0.8739583333333333,
+        0.9814814814814815
+      ],
+      "template": "ui/1f4543316654af4ec4ddf2183b68779ff6770ca50701ddf4536b70b200c6d418.webp",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_15.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_fire_show_prompt": {
+      "region": [
+        0.31145833333333334,
+        0.7166666666666667,
+        0.7088541666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/c54de90244e4b17620c90570410e5b4dfa279f83bcc0667b95d47707e75578b6.webp",
+      "max_distance": 0.06
+    },
+    "s333_fire_target_prompt": {
+      "region": [
+        0.3104166666666667,
+        0.7166666666666667,
+        0.715625,
+        0.7481481481481481
+      ],
+      "template": "ui/e2e1faefcd39f850605be134fb1fcce8ff3aa0903f30fc49066d4bd1186eb36e.webp",
+      "max_distance": 0.075
+    },
+    "s333_first_jieming_prompt": {
+      "region": [
+        0.28,
+        0.716,
+        0.45,
+        0.744
+      ],
+      "template": "ui/s332_jieming_prompt_live.png",
+      "max_distance": 0.051
+    },
+    "s333_first_jieming_prompt_step2_0231": {
+      "region": [
+        0.25104166666666666,
+        0.7175925925925926,
+        0.7484375,
+        0.7444444444444445
+      ],
+      "template": "ui/42decfefefa8f4a88dc8bb4e467aff8a6ab02740b51ff11502b18cd18056db66.webp",
+      "max_distance": 0.084
+    },
+    "s333_garden_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/8171a1c0cade1789a5fed07bf4c18df960db4e1a2d4656b228d9af3ee150dd8d.webp",
+      "max_distance": 0.063
+    },
+    "s333_heart2_fire_raised": {
+      "region": [
+        0.16510416666666666,
+        0.7583333333333333,
+        0.1828125,
+        0.9231481481481482
+      ],
+      "template": "ui/f3116e793d2b89ac6dc414893ed904dbcb44f8f5a3cad52f706ea2aaabdb02ac.webp",
+      "max_distance": 0.06
+    },
+    "s333_heart2_fire_ready": {
+      "region": [
+        0.16979166666666667,
+        0.7601851851851852,
+        0.2296875,
+        0.8314814814814815
+      ],
+      "template": "ui/1c8e0f806eb7039aa9479268407bc6951f9e0dd6a19cbd7b7b4fd83d09065351.webp",
+      "max_distance": 0.058,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_13.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_heart_ace_garden": {
+      "region": [
+        0.25052083333333336,
+        0.7601851851851852,
+        0.3104166666666667,
+        0.8314814814814815
+      ],
+      "template": "ui/a0d732762aa436be57ba54d6cbbd4d82d0e9eee026772ab112d464bab0faa331.webp",
+      "max_distance": 0.058
+    },
+    "s333_heart_ace_garden_raised": {
+      "region": [
+        0.246875,
+        0.7601851851851852,
+        0.26458333333333334,
+        0.9268518518518518
+      ],
+      "template": "ui/da6baf67f49d649d6d07dd99f3223c80b417cef17232c96663d37ac2a398ea10.webp",
+      "max_distance": 0.055
+    },
+    "s333_huangfu_chain_selected": {
+      "region": [
+        0.42864583333333334,
+        0.19166666666666668,
+        0.44375,
+        0.3296296296296296
+      ],
+      "template": "ui/252d3783f1a33ed52fcccaae543df9145ce68b0da6848f55b1cc6ff084c4313e.webp",
+      "max_distance": 0.077,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_11.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_huangfu_chain_shown": {
+      "region": [
+        0.43333333333333335,
+        0.13518518518518519,
+        0.5635416666666667,
+        0.18518518518518517
+      ],
+      "template": "ui/7df918e04ec7add1fcac480cd57bb93327a371d130913a869d027fd0e2bae052.webp",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_13.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_huangfu_dead": {
+      "region": [
+        0.4661458333333333,
+        0.075,
+        0.5390625,
+        0.2935185185185185
+      ],
+      "template": "ui/1a73ab9a676bde2edf1cc097c0c0b278e0ab3c8a76c27f2b4be1eeff3348a8c9.webp",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_31.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g333_huangfu_dying_native": {
+      "dying_response": {
+        "seat_roi": [
+          0.47760416666666666,
+          0.10648148148148148,
+          0.5296875,
+          0.23425925925925925
+        ]
+      }
+    },
+    "g333_zhujun_dying_native": {
+      "dying_response": {
+        "seat_roi": [
+          0.8994791666666667,
+          0.27314814814814814,
+          0.9515625,
+          0.4009259259259259
+        ]
+      }
+    },
+    "s333_huangfu_dying_prompt": {
+      "region": [
+        0.38645833333333335,
+        0.7148148148148148,
+        0.6208333333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/bca69d2818c3cca5a86184bd6564c89f360f4f0a0ca2bb51c2131134a0cff64f.webp",
+      "max_distance": 0.07
+    },
+    "s333_huangfu_rescue_cancel": {
+      "region": [
+        0.6208333333333333,
+        0.6101851851851852,
+        0.7395833333333334,
+        0.7148148148148148
+      ],
+      "template": "ui/84548c53ec58e6533bd26ef8bfdb7cd1b938d2951df57ef0757611c84045a979.webp",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_30.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_invasion_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/c01b169a0fd41a564190a9592c2a76bf6d373572fdec8e36c11286258eb861e1.webp",
+      "max_distance": 0.063
+    },
+    "s333_jieming_self_target_selected": {
+      "region": [
+        0.8541666666666666,
+        0.8333333333333334,
+        0.875,
+        0.9833333333333333
+      ],
+      "template": "ui/ba524f4697c0ee2ec88cb66b5618ae308326d354dd447559af5ace15d26a7815.webp",
+      "max_distance": 0.087,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_04.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_pindian_confirm": {
+      "region": [
+        0.4427083333333333,
+        0.5768518518518518,
+        0.5578125,
+        0.6583333333333333
+      ],
+      "template": "ui/390608c879c9687aa3d29a567c6b611fbf4458be1e9d66ed4caaa47312426c33.webp",
+      "max_distance": 0.07
+    },
+    "s333_pindian_spade_j_selected": {
+      "region": [
+        0.39947916666666666,
+        0.31296296296296294,
+        0.4864583333333333,
+        0.44351851851851853
+      ],
+      "template": "ui/ab04762cb0270e647e6f20b38a240d2fd192f3163e2a646a399d2eea9b01a98b.webp",
+      "max_distance": 0.063
+    },
+    "s333_quhu_choose_damage_recipient": {
+      "region": [
+        0.309375,
+        0.7166666666666667,
+        0.75,
+        0.75
+      ],
+      "template": "ui/48602c42b48d63e9f71b814cca76d85391b2bbc95b263b3f57e3d312227c7c68.webp",
+      "max_distance": 0.054
+    },
+    "s333_quhu_choose_zhujun_prompt": {
+      "region": [
+        0.36770833333333336,
+        0.7166666666666667,
+        0.6677083333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/f15a7be2fb3b13104e0d16a042df4197d21119a039ad918d29eea81f1981077b.webp",
+      "max_distance": 0.057
+    },
+    "s333_quhu_huangfu_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/6dc59a67d767d432991c951f9b50fad96f7279d286379c1dd3bf42a96f1465e7.webp",
+      "max_distance": 0.063
+    },
+    "s333_quhu_huangfu_selected": {
+      "region": [
+        0.42864583333333334,
+        0.1962962962962963,
+        0.4453125,
+        0.3296296296296296
+      ],
+      "template": "ui/ad39dfb71d489684c689747899bf22f34a791fe80a2ba8f0b7c2972d11266f3d.webp",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_29.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_quhu_no_damage_target": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/4fc864e7324ec919a1d2e332a648f82ad1d473b4c85e7e9f7a09285078221190.webp",
+      "max_distance": 0.055
+    },
+    "s333_quhu_pindian_panel": {
+      "region": [
+        0.46145833333333336,
+        0.21851851851851853,
+        0.5505208333333333,
+        0.275
+      ],
+      "template": "ui/4d52ec0740ad9888e566d495fb4c4f415a7c332b87faffcebc6bcb84934304f7.webp",
+      "max_distance": 0.063,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_26.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_quhu_pindian_panel_selected": {
+      "region": [
+        0.46041666666666664,
+        0.2351851851851852,
+        0.553125,
+        0.2962962962962963
+      ],
+      "template": "ui/b3f9cc6d36a9e8adfc9dcd24103fe0d7f12ed01a6c41fd51a703193a9a7877ef.webp",
+      "max_distance": 0.08
+    },
+    "s333_quhu_skill_ready": {
+      "region": [
+        0.7625,
+        0.825,
+        0.846875,
+        0.9064814814814814
+      ],
+      "template": "ui/de7651376e96804c34dcae3b9a4fb6e3f58bdc6d2e613c134a57b77557ce13e6.webp",
+      "max_distance": 0.11
+    },
+    "s333_quhu_zhujun_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/37037475a07070ee91af8ec04674f573fb03c551e836f5f6ec695c5b99e5e2bf.webp",
+      "max_distance": 0.063
+    },
+    "s333_quhu_zhujun_selected": {
+      "region": [
+        0.8552083333333333,
+        0.375,
+        0.8729166666666667,
+        0.5398148148148149
+      ],
+      "template": "ui/209c34f43ba30804df0f83f8153422ff2a9aae6f5af8f585d5cce4b87ac8bd22.webp",
+      "max_distance": 0.075
+    },
+    "s333_second_jieming_prompt": {
+      "region": [
+        0.28,
+        0.716,
+        0.45,
+        0.744
+      ],
+      "template": "ui/s332_jieming_prompt_live.png",
+      "max_distance": 0.056
+    },
+    "s333_self_fire_contents": {
+      "region": [
+        0.37604166666666666,
+        0.3962962962962963,
+        0.6234375,
+        0.5333333333333333
+      ],
+      "template": "ui/ef5409aa6fc149488ef25a7c9718f2889718e6ffe2f651ea959912de3b6547bc.webp",
+      "max_distance": 0.104
+    },
+    "s333_self_jieming_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/10d51fbacc292850fa1163a9dcb6851db65c99836c912163b6f65996a5cf5139.webp",
+      "max_distance": 0.063
+    },
+    "s333_show_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/2ed27b0863dfec36f56f9282ad3715543169be3eac1c1ab66e520ddcc17c3c07.webp",
+      "max_distance": 0.063
+    },
+    "s333_snatch_panel": {
+      "region": [
+        0.40989583333333335,
+        0.15833333333333333,
+        0.5880208333333333,
+        0.21296296296296297
+      ],
+      "template": "ui/5ea76a6ccdcf3dc8c827db5378f844d0b13849cd322809748b68bced7ac53028.webp",
+      "max_distance": 0.063,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_23.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_spade5_sword_raised_to_discard": {
+      "region": [
+        0.16614583333333333,
+        0.7601851851851852,
+        0.18854166666666666,
+        0.9268518518518518
+      ],
+      "template": "ui/77a94eaccd7907911746e32cfa1e6ca7eb83b9406650973db8ef1ec3e0aacebf.webp",
+      "max_distance": 0.058
+    },
+    "s333_spade5_sword_shown": {
+      "region": [
+        0.5223958333333333,
+        0.4064814814814815,
+        0.5625,
+        0.49166666666666664
+      ],
+      "template": "ui/a879bbb1c9560c967ed67ad01d7db12c67f24e77bb0d28e764ebd3ac53be3961.webp",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_19.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_spade5_sword_to_discard": {
+      "region": [
+        0.1734375,
+        0.7601851851851852,
+        0.23333333333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/8ec0b3a89cd501955c63171396dcff44bb64d27bb364116362b101ac0a32c1da.webp",
+      "max_distance": 0.058
+    },
+    "s333_spade5_sword_to_show": {
+      "region": [
+        0.1734375,
+        0.7601851851851852,
+        0.23333333333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/f8111b83e2e1f48b0ab63ef7714290aa69abb66118ff73c2ce83509c8f7015ac.webp",
+      "max_distance": 0.058
+    },
+    "s333_spade5_sword_to_show_raised": {
+      "region": [
+        0.16770833333333332,
+        0.7601851851851852,
+        0.1875,
+        0.9166666666666666
+      ],
+      "template": "ui/ff314abf64e8072ad0ec11c0372817de021ee491a909725f342f596e54626adb.webp",
+      "max_distance": 0.063
+    },
+    "s333_spade_j_chain_after_draw": {
+      "region": [
+        0.5213541666666667,
+        0.7601851851851852,
+        0.58125,
+        0.8314814814814815
+      ],
+      "template": "ui/d01b684eff73fa9a249bdf163b9636032b2e1f1977bfbb971af8b3258b36bd41.webp",
+      "max_distance": 0.058
+    },
+    "s333_spade_j_chain_raised": {
+      "region": [
+        0.3609375,
+        0.7583333333333333,
+        0.38333333333333336,
+        0.9333333333333333
+      ],
+      "template": "ui/4ecea3d50a708d583f3efb523d8b7412523128bd04f510bd6df374fcc5314511.webp",
+      "max_distance": 0.055
+    },
+    "s333_spade_j_chain_ready": {
+      "region": [
+        0.36875,
+        0.7601851851851852,
+        0.42864583333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/2d4ff71ed5ba0cf9487a7e5a274542af210e3a688ab1d922a0109328ec1a4372.webp",
+      "max_distance": 0.058,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_09.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_spade_j_pindian_card": {
+      "region": [
+        0.075,
+        0.7601851851851852,
+        0.134375,
+        0.8314814814814815
+      ],
+      "template": "ui/8c0b7d5cc89f55129477cc01e0d886b64f96b39f47fda41362dadbd6894e59a7.webp",
+      "max_distance": 0.058
+    },
+    "s333_thunder_spade_ace_guding": {
+      "region": [
+        0.5880208333333333,
+        0.3962962962962963,
+        0.6630208333333333,
+        0.5601851851851852
+      ],
+      "template": "ui/4fcfb17137505b27e2e3ac2910cd1de211c635965552a2568c88e6f95052c73c.webp",
+      "max_distance": 0.102,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_36.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_zhangjiao_first_borrow_target_selected": {
+      "region": [
+        0.03958333333333333,
+        0.3333333333333333,
+        0.05625,
+        0.5296296296296297
+      ],
+      "template": "ui/5c73f53a23494e1b9694ff2bfc9cbdc3136e7f4aea3bbafa09418503f73120d2.webp",
+      "max_distance": 0.076
+    },
+    "s333_zhangjiao_jieming_confirm": {
+      "region": [
+        0.375,
+        0.6148148148148148,
+        0.5635416666666667,
+        0.7101851851851851
+      ],
+      "template": "ui/64982210094accc3fae49e2dc9dff112951bfad35a4251e2461a7fc180e1544a.webp",
+      "max_distance": 0.063
+    },
+    "s333_zhangjiao_jieming_selected": {
+      "region": [
+        0.03854166666666667,
+        0.3296296296296296,
+        0.058333333333333334,
+        0.5268518518518519
+      ],
+      "template": "ui/674cc86b15bca30f94780af14335ac70dc94dbe3855f4326e7ec33bce809a0b1.webp",
+      "max_distance": 0.071
+    },
+    "s333_zhujun_chain_selected": {
+      "region": [
+        0.8552083333333333,
+        0.38333333333333336,
+        0.8729166666666667,
+        0.5398148148148149
+      ],
+      "template": "ui/40d5745a9103a11af11b1c367d1adcfa352a4375c1415350649c74b172d6eb98.webp",
+      "max_distance": 0.075
+    },
+    "s333_zhujun_chain_shown": {
+      "region": [
+        0.8598958333333333,
+        0.31851851851851853,
+        0.9875,
+        0.375
+      ],
+      "template": "ui/bd945b00c0a00b949adb59003fc6138f7aa24afe297a88a5f2c4c5e86bd94e55.webp",
+      "max_distance": 0.12
+    },
+    "s333_zhujun_dying_prompt": {
+      "region": [
+        0.36302083333333335,
+        0.7148148148148148,
+        0.6234375,
+        0.7462962962962963
+      ],
+      "template": "ui/82cb1a6a032546dad782fd71fafd4e37a198df828c2379f17022ee884dd99aa1.webp",
+      "max_distance": 0.07
+    },
+    "s333_zhujun_rescue_cancel": {
+      "region": [
+        0.6208333333333333,
+        0.6101851851851852,
+        0.7395833333333334,
+        0.7148148148148148
+      ],
+      "template": "ui/3ad4a2377af9aa075f30be4bc4f22b1a737a1b46341c1794de07d6f888b5eb5a.webp",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "333_1_36.png",
+        "channel": "jiuyou"
+      }
+    },
+    "s333_zhujun_second_borrow_target_selected": {
+      "region": [
+        0.8552083333333333,
+        0.37037037037037035,
+        0.8729166666666667,
+        0.5398148148148149
+      ],
+      "template": "ui/d5343dfd3893b56af9f57ab9bbe4daff88d4eca8b9901df744cbf174170a4754.webp",
+      "max_distance": 0.085
+    },
+    "g333_table_picker_wide_equipment_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g333_table_picker_1462_388_30_present": {
+      "region": [
+        0.7458333333333333,
+        0.26481481481481484,
+        0.7770833333333333,
+        0.3277777777777778
+      ],
+      "min_brightness": 0.52
+    },
+    "pindian_selection_countdown": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "pindian_confirmation_countdown": {
+      "countdown_layout": "pindian_reward"
+    },
+    "pindian_own_card_present_1": {
+      "region": [
+        0.40520833333333334,
+        0.31851851851851853,
+        0.47604166666666664,
+        0.37777777777777777
+      ],
+      "min_brightness": 0.48
+    },
+    "pindian_active_confirm": {
+      "region": [
+        0.4515625,
+        0.575,
+        0.5484375,
+        0.6212962962962963
+      ],
+      "green_button": 0.24
+    },
+    "pindian_standard_1_3_ready": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 1
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "将方块A决斗拖给正上皇甫嵩",
+      "timeout": 18,
+      "settle": 0.14,
+      "swipe": {
+        "start": [
+          0.21197916666666666,
+          0.8629629629629629
+        ],
+        "end": [
+          0.5015625,
+          0.18333333333333332
+        ],
+        "milliseconds": 510
+      },
+      "expect": [
+        "s333_diamond_ace_duel_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "皇甫嵩应杀后取消应战",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.6796875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_duel_response_prompt",
+        "s333_duel_cancel"
+      ],
+      "skip_if": [
+        [
+          "s333_first_jieming_prompt_step2_0231",
+          "s333_duel_at_first_jieming_step2_0231"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次节命选择自己",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.9255208333333333,
+        0.8231481481481482
+      ],
+      "expect": [
+        "s333_first_jieming_prompt"
+      ],
+      "expect_any": [
+        [
+          "s333_first_jieming_prompt_step2_0231",
+          "s333_duel_at_first_jieming_step2_0231"
+        ]
+      ],
+      "auxiliary": [
+        "s333_duel_at_first_jieming"
+      ]
+    },
+    {
+      "label": "确认节命选择自己",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_first_jieming_prompt",
+        "s333_jieming_self_target_selected",
+        "s333_self_jieming_confirm"
+      ]
+    },
+    {
+      "label": "选择红桃A桃园结义",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.2859375,
+        0.8666666666666667
+      ],
+      "expect": [
+        "s333_heart_ace_garden",
+        "s333_spade_j_chain_after_draw",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认桃园结义",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_heart_ace_garden_raised",
+        "s333_garden_confirm"
+      ]
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.20833333333333334,
+        0.8666666666666667
+      ],
+      "expect": [
+        "s333_club7_invasion_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认南蛮入侵",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_club7_invasion_raised",
+        "s333_invasion_confirm"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.4041666666666667,
+        0.8666666666666667
+      ],
+      "expect": [
+        "s333_spade_j_chain_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "先选正上皇甫嵩为铁索目标",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.5,
+        0.17685185185185184
+      ],
+      "expect": [
+        "s333_spade_j_chain_raised",
+        "s333_chain_choose_two"
+      ]
+    },
+    {
+      "label": "再选右侧朱儁为铁索目标",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.9244791666666666,
+        0.37037037037037035
+      ],
+      "expect": [
+        "s333_spade_j_chain_raised",
+        "s333_chain_choose_two",
+        "s333_huangfu_chain_selected"
+      ]
+    },
+    {
+      "label": "确认横置皇甫嵩和朱儁",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_spade_j_chain_raised",
+        "s333_huangfu_chain_selected",
+        "s333_zhujun_chain_selected",
+        "s333_chain_confirm"
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.20729166666666668,
+        0.8666666666666667
+      ],
+      "expect": [
+        "s333_heart2_fire_ready",
+        "battle_idle",
+        "s333_huangfu_chain_shown",
+        "s333_zhujun_chain_shown"
+      ]
+    },
+    {
+      "label": "指定界荀彧自己为火攻目标",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.9255208333333333,
+        0.8231481481481482
+      ],
+      "expect": [
+        "s333_heart2_fire_raised",
+        "s333_fire_target_prompt"
+      ]
+    },
+    {
+      "label": "确认对自己火攻",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_heart2_fire_raised",
+        "s333_fire_target_prompt",
+        "s333_fire_self_selected",
+        "s333_fire_confirm"
+      ]
+    },
+    {
+      "label": "选黑桃5青龙偃月刀用于展示",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.20729166666666668,
+        0.8666666666666667
+      ],
+      "expect": [
+        "s333_spade5_sword_to_show",
+        "s333_fire_show_prompt"
+      ]
+    },
+    {
+      "label": "确认展示黑桃5青龙偃月刀",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_spade5_sword_to_show_raised",
+        "s333_show_confirm",
+        "s333_fire_show_prompt"
+      ]
+    },
+    {
+      "label": "选同一张黑桃5青龙偃月刀用于弃牌",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.20729166666666668,
+        0.8666666666666667
+      ],
+      "expect": [
+        "s333_spade5_sword_to_discard",
+        "s333_fire_matching_suit_prompt"
+      ]
+    },
+    {
+      "label": "确认弃掉青龙偃月刀",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_spade5_sword_raised_to_discard",
+        "s333_discard_spade5_confirm",
+        "s333_fire_matching_suit_prompt"
+      ],
+      "auxiliary": [
+        "s333_spade5_sword_shown"
+      ]
+    },
+    {
+      "label": "第二次节命选左侧张角",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.10885416666666667,
+        0.37037037037037035
+      ],
+      "expect": [
+        "s333_second_jieming_prompt",
+        "s333_self_fire_contents"
+      ]
+    },
+    {
+      "label": "确认给张角节命",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_second_jieming_prompt",
+        "s333_zhangjiao_jieming_selected",
+        "s333_zhangjiao_jieming_confirm"
+      ]
+    },
+    {
+      "label": "将方块3顺手牵羊拖给右侧朱儁",
+      "timeout": 18,
+      "settle": 0.14,
+      "swipe": {
+        "start": [
+          0.121875,
+          0.8685185185185185
+        ],
+        "end": [
+          0.9234375,
+          0.3648148148148148
+        ],
+        "milliseconds": 500
+      },
+      "expect": [
+        "s333_diamond3_snatch_ready",
+        "s333_club2_slash_drawn",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "顺手牵羊取朱儁手牌7/7梅花Q借刀杀人",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g333_table_picker_wide_equipment_progress",
+        "g333_table_picker_1462_388_30_present"
+      ],
+      "auxiliary": [
+        "s333_snatch_panel",
+        "s333_clubq_borrow_sword_slot"
+      ],
+      "tap": [
+        0.7614583333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 7,
+        "count": 7,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "点击驱虎",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.8036458333333333,
+        0.8648148148148148
+      ],
+      "expect": [
+        "s333_quhu_skill_ready",
+        "s333_clubq_borrow_sword_third_slot",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "对朱儁确认发动驱虎",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_quhu_choose_zhujun_prompt",
+        "s333_quhu_zhujun_selected",
+        "s333_quhu_zhujun_confirm"
+      ]
+    },
+    {
+      "label": "拼点选1/3黑桃J顺手牵羊",
+      "expect": [
+        "pindian_selection_countdown",
+        "pindian_standard_1_3_ready"
+      ],
+      "expect_any": [
+        [
+          "pindian_confirmation_countdown",
+          "pindian_standard_1_3_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "pindian_selection_countdown",
+          "pindian_own_card_present_1",
+          "pindian_active_confirm"
+        ],
+        [
+          "pindian_confirmation_countdown",
+          "pindian_own_card_present_1",
+          "pindian_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "s333_quhu_pindian_panel",
+        "s333_spade_j_pindian_card"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "count": 3,
+        "slot": 1
+      }
+    },
+    {
+      "label": "确认以黑桃J顺手牵羊拼点",
+      "tap": [
+        0.5,
+        0.6018518518518519
+      ],
+      "expect": [
+        "pindian_selection_countdown",
+        "pindian_own_card_present_1",
+        "pindian_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "pindian_confirmation_countdown",
+          "pindian_own_card_present_1",
+          "pindian_active_confirm"
+        ]
+      ],
+      "timeout": 14,
+      "settle": 0
+    },
+    {
+      "label": "指定正上皇甫嵩承受驱虎伤害",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.5,
+        0.17685185185185184
+      ],
+      "expect": [
+        "s333_quhu_choose_damage_recipient",
+        "s333_quhu_no_damage_target"
+      ]
+    },
+    {
+      "label": "确定让朱儁对皇甫嵩造成伤害",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_quhu_choose_damage_recipient",
+        "s333_quhu_huangfu_selected",
+        "s333_quhu_huangfu_confirm"
+      ]
+    },
+    {
+      "label": "取消救援皇甫嵩",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6796875,
+        0.662962962962963
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "g333_huangfu_dying_native"
+      ],
+      "skip_if": [
+        "s333_huangfu_dead",
+        "s333_clubq_borrow_sword_ready",
+        "battle_idle"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "s333_huangfu_dying_prompt",
+        "s333_huangfu_rescue_cancel"
+      ]
+    },
+    {
+      "label": "选择2/2梅花Q借刀杀人",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "s333_huangfu_dead",
+        "s333_clubq_borrow_sword_ready",
+        "battle_idle"
+      ],
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "count": 2,
+        "slot": 2
+      }
+    },
+    {
+      "label": "借刀第一目标选择左侧张角",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.10885416666666667,
+        0.37037037037037035
+      ],
+      "expect": [
+        "s333_clubq_borrow_sword_raised",
+        "s333_borrow_sword_two_roles_prompt"
+      ]
+    },
+    {
+      "label": "借刀第二目标选择右侧朱儁",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.9244791666666666,
+        0.37037037037037035
+      ],
+      "expect": [
+        "s333_clubq_borrow_sword_raised",
+        "s333_borrow_sword_two_roles_prompt",
+        "s333_zhangjiao_first_borrow_target_selected"
+      ]
+    },
+    {
+      "label": "确认张角向朱儁出杀",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.46875,
+        0.662962962962963
+      ],
+      "expect": [
+        "s333_clubq_borrow_sword_raised",
+        "s333_zhangjiao_first_borrow_target_selected",
+        "s333_zhujun_second_borrow_target_selected",
+        "s333_borrow_sword_confirm"
+      ]
+    },
+    {
+      "label": "将梅花2杀拖给左侧张角",
+      "timeout": 18,
+      "settle": 0.14,
+      "swipe": {
+        "start": [
+          0.12395833333333334,
+          0.8648148148148148
+        ],
+        "end": [
+          0.11145833333333334,
+          0.35648148148148145
+        ],
+        "milliseconds": 510
+      },
+      "expect": [
+        "s333_club2_slash_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "张角改判雷击后取消救援朱儁",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6796875,
+        0.662962962962963
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "g333_zhujun_dying_native"
+      ],
+      "skip_if": [
+        "victory"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "s333_zhujun_rescue_cancel",
+        "s333_zhujun_dying_prompt",
+        "s333_thunder_spade_ace_guding"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

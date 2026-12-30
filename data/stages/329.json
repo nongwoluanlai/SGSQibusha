@@ -1,0 +1,550 @@
+{
+  "stage": 329,
+  "title": "方寸之间",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1JFKJ6iEHT/?p=1",
+  "locators": {
+    "g329_club5_horse": {
+      "region": [
+        0.07760416666666667,
+        0.7675925925925926,
+        0.15833333333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/eaa69e346e0b6569c282902cdbad4fd3587ebd8769478809b4fa58a8cdc1a7ec.webp",
+      "max_distance": 0.059,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_06.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_club5_horse_installed": {
+      "region": [
+        0.884375,
+        0.9472222222222222,
+        0.9302083333333333,
+        0.987037037037037
+      ],
+      "template": "ui/1b1721d9e1c201049c94a54b54ff7d36969069a8ca984e9a77c00d90b69be9c4.webp",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_08.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_club5_horse_raised": {
+      "region": [
+        0.0765625,
+        0.75,
+        0.15625,
+        0.8175925925925925
+      ],
+      "template": "ui/68570a5a248c39432296af61ec7159218e3501615071f03aff665103613089ce.webp",
+      "max_distance": 0.06
+    },
+    "g329_clubq_nullification_raised": {
+      "region": [
+        0.1734375,
+        0.7481481481481481,
+        0.2578125,
+        0.8101851851851852
+      ],
+      "template": "ui/4fb9b7f2f987d0fc1241df6d6bf2ef9b3d9799b4631e94aa28159e3a54dfc442.webp",
+      "max_distance": 0.06
+    },
+    "g329_clubq_nullification_ready": {
+      "region": [
+        0.1734375,
+        0.7657407407407407,
+        0.2598958333333333,
+        0.8277777777777777
+      ],
+      "template": "ui/8524f02a7cfffbab84a362ce264f5b8b637774680986c99c885c412dcbd95d0c.webp",
+      "max_distance": 0.06
+    },
+    "g329_diamonda_duel": {
+      "region": [
+        0.078125,
+        0.7666666666666667,
+        0.15885416666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/d3fc3569190a58ca5de446707a21f84f0f10d11d2d82f19b1676715bf8df1f46.webp",
+      "max_distance": 0.059,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_11.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_diamonda_duel_raised": {
+      "region": [
+        0.07708333333333334,
+        0.7490740740740741,
+        0.15677083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/0579b94b65a3052b8a432933a9c4aae27d7f674c09f681ce62adc7fbf16173b5.webp",
+      "max_distance": 0.06
+    },
+    "g329_fire_club_discard_prompt": {
+      "region": [
+        0.4890625,
+        0.7157407407407408,
+        0.6822916666666666,
+        0.7416666666666667
+      ],
+      "template": "ui/17e6ea68966a1ba4133906c94b2ec7199183215663424416ed77321077027749.webp",
+      "max_distance": 0.087,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_05.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_guohuai_dead": {
+      "region": [
+        0.4666666666666667,
+        0.06111111111111111,
+        0.5453125,
+        0.28888888888888886
+      ],
+      "template": "ui/aa8bd897f554944cb01322363dc8e00c20a629a2eca73982f1f4007a95259964.webp",
+      "max_distance": 0.09
+    },
+    "g329_guohuai_dying": {
+      "region": [
+        0.48489583333333336,
+        0.11574074074074074,
+        0.515625,
+        0.2537037037037037
+      ],
+      "template": "ui/f1eb954fb149eb579d62f22fcd5ffd4039d4364e0bf1a74430a533b21f237ed5.webp",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_13.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_guohuai_near": {
+      "region": [
+        0.465625,
+        0.03888888888888889,
+        0.5375,
+        0.11388888888888889
+      ],
+      "template": "ui/cbc04503f2f14930858f5f33999703c72a840c8a04a874392624bbcb63a3e7e0.webp",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_01.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_guohuai_only_hand_card": {
+      "region": [
+        0.13802083333333334,
+        0.25,
+        0.20208333333333334,
+        0.4166666666666667
+      ],
+      "template": "ui/234bad87093d8a0b971c95b31b1a34a514abc782ec4d99ab50bf44ce88199fc8.webp",
+      "max_distance": 0.11
+    },
+    "g329_guohuai_selected": {
+      "region": [
+        0.5583333333333333,
+        0.16296296296296298,
+        0.5739583333333333,
+        0.2851851851851852
+      ],
+      "selected_glow": 0.11
+    },
+    "g329_guohuai_zero_hand": {
+      "region": [
+        0.4359375,
+        0.2898148148148148,
+        0.46770833333333334,
+        0.33425925925925926
+      ],
+      "template": "ui/a62822491b17b57eea57d4b48e19de29c41f3623dd02034b89a4783a4198595b.webp",
+      "max_distance": 0.058
+    },
+    "g329_heart2_fire_raised": {
+      "region": [
+        0.3729166666666667,
+        0.7518518518518519,
+        0.45260416666666664,
+        0.8157407407407408
+      ],
+      "template": "ui/f66738cc7c71193714e7cc589d6dbf82f976648bc1d66c3cafe26cc63eab7a57.webp",
+      "max_distance": 0.054
+    },
+    "g329_heart2_fire_raised_step2_0231": {
+      "region": [
+        0.3692708333333333,
+        0.7416666666666667,
+        0.4630208333333333,
+        0.8277777777777777
+      ],
+      "template": "ui/38c4652fb4951a30c51e77becd92f94de93f52fdd007ce71d377226dd0ca8712.webp",
+      "max_distance": 0.084
+    },
+    "g329_heart2_fire_ready": {
+      "region": [
+        0.37083333333333335,
+        0.7675925925925926,
+        0.45729166666666665,
+        0.8305555555555556
+      ],
+      "template": "ui/c2a1bc940f5841b239eecd0d684f889ac85a6c206a0650317e3795bc8e9c5dd8.webp",
+      "max_distance": 0.064
+    },
+    "g329_nullification_offer": {
+      "region": [
+        0.6145833333333334,
+        0.7148148148148148,
+        0.728125,
+        0.7425925925925926
+      ],
+      "template": "ui/5883a8fed47cd3cf9e6c6e27ca29b5fccfb73c448ebf2eb7acfd0fe51a0f0f4e.webp",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_03.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_tiaoxin_discard_title": {
+      "region": [
+        0.4640625,
+        0.13240740740740742,
+        0.5354166666666667,
+        0.18055555555555555
+      ],
+      "template": "ui/a2a154b79413d89b3dbf9502f7e72e7f549d148a9cbc132f9c90b29b01fb1889.webp",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_10.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_tiaoxin_ready": {
+      "region": [
+        0.7713541666666667,
+        0.8444444444444444,
+        0.8359375,
+        0.8833333333333333
+      ],
+      "template": "ui/14c31d4e6890b5d0577813b31b0cdd3d6c8ae8898a658e9de72dfef8ade9f8e1.webp",
+      "max_distance": 0.086,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_08.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_tiaoxin_target_prompt": {
+      "region": [
+        0.2604166666666667,
+        0.7157407407407408,
+        0.515625,
+        0.7425925925925926
+      ],
+      "template": "ui/da09155cd215b763dd0a48be745f2fae81ca9630d1c95876cb8afc577965ad27.webp",
+      "max_distance": 0.087,
+      "reference_capture": {
+        "run": "repair_picker_329_333",
+        "frame": "329_1_09.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g329_victory_confirmed": {
+      "region": [
+        0.4119791666666667,
+        0.13425925925925927,
+        0.5859375,
+        0.33055555555555555
+      ],
+      "template": "ui/24d5b7bbdd2ecf8b8c5953d1d1c6513284ae2428cb55ee813a8d21ec44e9217f.webp",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g329_table_picker_wide_equipment_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g329_table_picker_286_388_30_present": {
+      "region": [
+        0.13333333333333333,
+        0.26481481481481484,
+        0.16458333333333333,
+        0.3277777777777778
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "actions": [
+    {
+      "label": "选中红桃2火攻，录像自动选中正上郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g329_heart2_fire_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g329_heart2_fire_ready",
+        "g329_guohuai_near"
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选中红桃2火攻，录像自动选中正上郭淮",
+        "count": 4,
+        "slot": 4,
+        "card": "红桃2火攻",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认火攻指定郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g329_heart2_fire_raised",
+        "g329_guohuai_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g329_heart2_fire_raised_step2_0231",
+          "g329_guohuai_selected"
+        ]
+      ]
+    },
+    {
+      "label": "火攻的无懈可击询问选择取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g329_nullification_offer"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g329_fire_club_discard_prompt",
+          "g329_clubq_nullification_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选梅花Q无懈可击作为同花色弃牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g329_clubq_nullification_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g329_fire_club_discard_prompt",
+        "g329_clubq_nullification_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 4,
+        "label": "选梅花Q无懈可击作为同花色弃牌",
+        "count": 3,
+        "slot": 2,
+        "card": "梅花Q无懈可击",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确定弃置梅花Q，结算火攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g329_fire_club_discard_prompt",
+        "g329_clubq_nullification_raised"
+      ]
+    },
+    {
+      "label": "选择梅花5的卢",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g329_club5_horse",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g329_club5_horse"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "选择梅花5的卢",
+        "count": 2,
+        "slot": 1,
+        "card": "梅花5的卢",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确定装备梅花5的卢",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g329_club5_horse_raised"
+      ]
+    },
+    {
+      "label": "发动挑衅并自动锁定正上郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g329_tiaoxin_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g329_tiaoxin_ready",
+        "g329_club5_horse_installed"
+      ]
+    },
+    {
+      "label": "确认挑衅郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g329_guohuai_selected",
+        "g329_tiaoxin_target_prompt"
+      ]
+    },
+    {
+      "label": "挑衅弃郭淮手牌1/1盖牌",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g329_table_picker_wide_equipment_progress",
+        "g329_table_picker_286_388_30_present"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g329_tiaoxin_discard_title",
+        "g329_guohuai_only_hand_card"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选方块A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g329_diamonda_duel",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g329_diamonda_duel"
+      ],
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "选方块A决斗",
+        "count": 1,
+        "slot": 1,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      },
+      "auxiliary": [
+        "g329_guohuai_zero_hand"
+      ]
+    },
+    {
+      "label": "确认决斗空手郭淮",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g329_diamonda_duel_raised",
+        "g329_guohuai_selected"
+      ]
+    },
+    {
+      "label": "郭淮求桃时选择取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g329_guohuai_dying"
+      ],
+      "skip_if": [
+        [
+          "g329_guohuai_dead"
+        ],
+        [
+          "g329_victory_confirmed"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

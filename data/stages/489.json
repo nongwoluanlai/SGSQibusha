@@ -1,0 +1,1408 @@
+{
+  "stage": 489,
+  "title": "狂风暴雨",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=89",
+  "locators": {
+    "g489_club10_iron_chain": {
+      "template": "ui/7bc14d7b9587e02d04fad56640a81c6a775049ac1073f1c53c79bff77025a22f.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club10_iron_chain_raised": {
+      "template": "ui/d4bba7fb122dccfb78afc078675335ca1f5203d66ee86c21764222dcfd0f1248.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club10_iron_chain_raised_suit_rank": {
+      "template": "ui/2c467f7bfd85997f2b4ef03706be174651bf53c0ab2eb017ecc7a31f44fd6b54.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club10_iron_chain_step2_0231": {
+      "region": [
+        0.17083333333333334,
+        0.7638888888888888,
+        0.26458333333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/272c164e2c7bd1e36d4cf8f748e6a2c17d3968202bb9a077c87f0c47f4d58a65.webp",
+      "max_distance": 0.14
+    },
+    "g489_club10_iron_chain_suit_rank": {
+      "template": "ui/99354dbb7a26ca29af7da159589ecf167146be92f44209d6caff545a2f2c4bcd.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club10_iron_chain_suit_rank_step2_0231": {
+      "region": [
+        0.171875,
+        0.7666666666666667,
+        0.19114583333333332,
+        0.8314814814814815
+      ],
+      "template": "ui/96fd28ec882b5f88bfb6bdf67414ceba4acccebbddee414b0086eb9ccede3002.webp",
+      "max_distance": 0.14
+    },
+    "g489_club7_savage_assault": {
+      "template": "ui/9fc28511781733c56f19f248fa442874db8f73c72328bd3b5a7f0dea774d48b5.webp",
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club7_savage_assault_raised": {
+      "template": "ui/895fd031b7cac3a5da0056b26c22697ab567b5896f3e22a646fb1def2bf5c907.webp",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club7_savage_assault_raised_suit_rank": {
+      "template": "ui/58d2bb47fffe123b4ae0154b0098bb440bd8e4e46ea33c44b01ceeb518ef4623.webp",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.3854166666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.14
+    },
+    "g489_club7_savage_assault_suit_rank": {
+      "template": "ui/a7560f5b5a6e9a0eb05b90d0d9fba7a8f7f7006563870f6310aa760db3e6c8ca.webp",
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.3854166666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_just_obtained_in_sixth_slot": {
+      "template": "ui/0b5edb7fb4339e326fe4b8bbee033926e6fcea03aae789ad84f77cafa2ca0a74.webp",
+      "region": [
+        0.5661458333333333,
+        0.7638888888888888,
+        0.6447916666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_just_obtained_in_sixth_slot_suit_rank": {
+      "template": "ui/cd76f44bf9b5cd34cace02228da1eb8efe73553416291123d18d003c128c1531.webp",
+      "region": [
+        0.5661458333333333,
+        0.7638888888888888,
+        0.5822916666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_preserved_for_chain": {
+      "template": "ui/0b5edb7fb4339e326fe4b8bbee033926e6fcea03aae789ad84f77cafa2ca0a74.webp",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_preserved_for_chain_suit_rank": {
+      "template": "ui/715b71a537adb914859bd116c7e951920ad06459fbafbb833117cbfce3bfb50b.webp",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.48385416666666664,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_preserved_into_end_phase": {
+      "template": "ui/9a83a6ed99442ae997e9a3712f2a926c4fc423e4d86987cc6de663b4299220fd.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_preserved_into_end_phase_suit_rank": {
+      "template": "ui/a9cfe2084de796aa8341a54dd40f8e23fa5a537f7ca3e3b18375dcfb2b01b38b.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_raised_at_lightning": {
+      "template": "ui/0b5edb7fb4339e326fe4b8bbee033926e6fcea03aae789ad84f77cafa2ca0a74.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.14
+    },
+    "g489_clubq_nullify_raised_at_lightning_suit_rank": {
+      "template": "ui/0b84e27b7efd13405cf0d205c630f267fba61b60c5019d1f2cd5539b1350d95c.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond2_peach_after_guanwei": {
+      "template": "ui/a86606ed7aee72f545219ae3912c1046d04642e569117c6d448c247f49d9c825.webp",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond2_peach_after_guanwei_suit_rank": {
+      "template": "ui/ee040a2587a91bb0ff2d9378e0fa101fc20746c65da5cfe86be45ebc7f8c695f.webp",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.48385416666666664,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond3_peach_after_guanwei": {
+      "template": "ui/e264bf98a26872adf269aeba8d3e7cdf5979661cc7e9ab25ae08ab7fab6b09d1.webp",
+      "region": [
+        0.5661458333333333,
+        0.7638888888888888,
+        0.6447916666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond3_peach_after_guanwei_suit_rank": {
+      "template": "ui/6448eb876fa669cb310b58fa0e8a05c42aea4e7fddb1e47d532785cd9e2abf19.webp",
+      "region": [
+        0.5661458333333333,
+        0.7638888888888888,
+        0.5822916666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond6_slash": {
+      "template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond6_slash_raised": {
+      "template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond6_slash_raised_suit_rank": {
+      "template": "ui/d850ad63cffc3e6747e6cd25ed670dab2353422d6a5b4bee8d20905a1951627d.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond6_slash_suit_rank": {
+      "template": "ui/fb6183a87b10c9e1a5278c06586f15873287c17bb072e0969f6dd3f072f28e96.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond_a_fan_after_observation": {
+      "template": "ui/1da4581d617c1c5f41cebaf74cc7f68dc428094b783b618676531dc685d3c266.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond_a_fan_after_observation_suit_rank": {
+      "template": "ui/1ea291386fea42c8f0fe636fa584e2989129643c109c1a5483d2a9c5141e135c.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond_a_fan_before_observation": {
+      "template": "ui/766199cbeaa6b8217f0e5c35bb5e3d64b9c6dfa52f5a98daa2c5556ea42ff1f7.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond_a_fan_before_observation_suit_rank": {
+      "template": "ui/d58e01b134a413248c094a4b35b36be2e5020d9e0aae6706904f672102423a93.webp",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond_a_fan_raised": {
+      "template": "ui/205eade0f8cccaf053179813e80a1088af8aeed1eab089999db85f461f65d790.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.14
+    },
+    "g489_diamond_a_fan_raised_suit_rank": {
+      "template": "ui/cbca7fed8bdd655b90f6221703612227a905b1ae28cba9e141cdca9c6b5d3c74.webp",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.14
+    },
+    "g489_duliang_choose_actor_prompt": {
+      "template": "ui/25ca53edb2a7f69fc9f610a3f60a1c4b3dc4053622a20dd98d1ad6e6de042f0f.webp",
+      "region": [
+        0.29739583333333336,
+        0.7101851851851851,
+        0.6427083333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.105
+    },
+    "g489_duliang_extra_draw_option": {
+      "template": "ui/6d43b4bdf349480c75df9df5acccaf8bafd776c6ebdc12f57f5a6bb68081f81d.webp",
+      "region": [
+        0.5296875,
+        0.6148148148148148,
+        0.696875,
+        0.6907407407407408
+      ],
+      "max_distance": 0.107
+    },
+    "g489_duliang_panel": {
+      "template": "ui/75d69f8647cd9248dd23c2ed1d03d2ad14025f5134f4c9b1396efffa1df7e530.webp",
+      "region": [
+        0.4588541666666667,
+        0.26296296296296295,
+        0.5286458333333334,
+        0.31203703703703706
+      ],
+      "max_distance": 0.121
+    },
+    "g489_duliang_ready": {
+      "region": [
+        0.7630208333333334,
+        0.8324074074074074,
+        0.8489583333333334,
+        0.9027777777777778
+      ],
+      "template": "ui/bc8ee74621fbc29595d8a2fa2a335022777cca2445ae3f127f04ea2aa8215cdf.webp",
+      "max_distance": 0.14
+    },
+    "g489_duliang_watch_deck_option": {
+      "template": "ui/4d3ceba7f76d88978fbef007f22bc4c7f07ff485341a51e0650d490dde964480.webp",
+      "region": [
+        0.32447916666666665,
+        0.6148148148148148,
+        0.490625,
+        0.6898148148148148
+      ],
+      "max_distance": 0.104
+    },
+    "g489_fan_convert_confirm": {
+      "template": "ui/88f1c28312899f3e5506c68ff26c6a9ac7156637b9fd8979c3a3bb3493b5105a.webp",
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "max_distance": 0.114
+    },
+    "g489_fan_convert_slash_to_fire_prompt": {
+      "template": "ui/d24f1eae8c1e163aa2dcf9be688ebc5217534bad4ee2f71775f64546028784c0.webp",
+      "region": [
+        0.36822916666666666,
+        0.7101851851851851,
+        0.653125,
+        0.7314814814814815
+      ],
+      "max_distance": 0.093
+    },
+    "g489_fan_equipped": {
+      "template": "ui/7b27ecd7e48a0af6d7e36541a5b39defbe9812c5bf2785ed61a92b39de1623b5.webp",
+      "region": [
+        0.88125,
+        0.9,
+        0.9875,
+        0.9453703703703704
+      ],
+      "max_distance": 0.125
+    },
+    "g489_first_end_hand_count": {
+      "template": "ui/0b6af038e1c866a8c35ac2b7aa7a15283c6166c4cbc0ed81c9bc1a69afe41557.webp",
+      "region": [
+        0.80625,
+        0.95,
+        0.8473958333333333,
+        0.9888888888888889
+      ],
+      "max_distance": 0.14
+    },
+    "g489_iron_chain_choose_targets": {
+      "template": "ui/13523a348e5838f70fba2d01d0ba866e1556aea428274b631a73a8b794a50e6e.webp",
+      "region": [
+        0.3072916666666667,
+        0.7101851851851851,
+        0.6411458333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.11
+    },
+    "g489_iron_chain_for_machao_nullify_prompt": {
+      "template": "ui/317c0e3f45725c6775c04e624430b68220493504c21f8b57aa6b5ddd323a0b80.webp",
+      "region": [
+        0.3203125,
+        0.7101851851851851,
+        0.5255208333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.14
+    },
+    "g489_iron_chain_for_shamoke_nullify_prompt": {
+      "template": "ui/88f9b46687ef753c77949557a9ef5609e95dbaea7619cfe292049a70f9fe7459.webp",
+      "region": [
+        0.3203125,
+        0.7101851851851851,
+        0.5255208333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.14
+    },
+    "g489_judgment_popup_cancel": {
+      "template": "ui/6c43fe3ed3e4af075369cd4ac8e21171cdd53821406d8701ccb82d666a106f93.webp",
+      "region": [
+        0.6046875,
+        0.4638888888888889,
+        0.6953125,
+        0.5092592592592593
+      ],
+      "max_distance": 0.1
+    },
+    "g489_judgment_popup_confirm": {
+      "template": "ui/2d9cc6aff70e4c9e84a3a59b12a8c3e04c9390f849e9040d32767054de121675.webp",
+      "region": [
+        0.44583333333333336,
+        0.44907407407407407,
+        0.55625,
+        0.5194444444444445
+      ],
+      "max_distance": 0.114
+    },
+    "g489_juyi_heart6_indulgence_card": {
+      "template": "ui/2f9ac5a49a5f216a1fcfdd25a0f37507f01046dd70f949da5fcf0dcc70c2fa97.webp",
+      "region": [
+        0.35885416666666664,
+        0.175,
+        0.43697916666666664,
+        0.37037037037037035
+      ],
+      "max_distance": 0.103
+    },
+    "g489_juyi_indulgence_judgment_prompt": {
+      "template": "ui/fab7e5b187a15f46c13fef4b84179373376d60328bfe94500b6e6f921c23d63a.webp",
+      "region": [
+        0.31927083333333334,
+        0.5583333333333333,
+        0.6510416666666666,
+        0.5879629629629629
+      ],
+      "max_distance": 0.104
+    },
+    "g489_juyi_lightning_judgment_prompt": {
+      "template": "ui/4276be4539181850cf17e238a496a02ef0ec4e7558633acf90ca19657a7b9efc.webp",
+      "region": [
+        0.325,
+        0.5583333333333333,
+        0.6447916666666667,
+        0.5879629629629629
+      ],
+      "max_distance": 0.107
+    },
+    "g489_juyi_spadea_lightning_judgment": {
+      "template": "ui/2197d5bc067eb9800eb97afc5f251b2a37e96e24a0d59b1541dbd695dfc29c37.webp",
+      "region": [
+        0.359375,
+        0.17685185185185184,
+        0.4375,
+        0.37037037037037035
+      ],
+      "max_distance": 0.12
+    },
+    "g489_machao_available_chain": {
+      "template": "ui/70827375ca66249d657897d24222e0ba7520e744eb2dc97ffa8058cd586dd39c.webp",
+      "region": [
+        0.625,
+        0.11203703703703703,
+        0.7020833333333333,
+        0.24444444444444444
+      ],
+      "max_distance": 0.147
+    },
+    "g489_machao_chain_now_on": {
+      "template": "ui/cdc05e8af07510364aaf2c5899ab425f063b49e07f44de4b9c7be2dedc1759fa.webp",
+      "region": [
+        0.6114583333333333,
+        0.1259259259259259,
+        0.7239583333333334,
+        0.16111111111111112
+      ],
+      "max_distance": 0.103
+    },
+    "g489_machao_dead": {
+      "template": "ui/eb83296303667da0f7d998964945de3696fde7d6e7f421a62b7ea8981ce10c57.webp",
+      "region": [
+        0.6479166666666667,
+        0.09537037037037037,
+        0.7135416666666666,
+        0.2935185185185185
+      ],
+      "max_distance": 0.118
+    },
+    "g489_machao_dying_portrait": {
+      "template": "ui/ab93c9c9218b7dc3768b9e34901c65924c1e9482637d3820125f6d345ec82c36.webp",
+      "region": [
+        0.65,
+        0.12037037037037036,
+        0.7015625,
+        0.23425925925925925
+      ],
+      "max_distance": 0.133
+    },
+    "g489_machao_rescue_prompt": {
+      "template": "ui/c6093e0329d84ee9469e90d0c80d5cfeaaf99b8d30ded1a175338b86127d0e22.webp",
+      "region": [
+        0.3729166666666667,
+        0.7101851851851851,
+        0.6171875,
+        0.7314814814814815
+      ],
+      "max_distance": 0.14
+    },
+    "g489_machao_selected_chain": {
+      "template": "ui/c0b27e16f21adc7dd1cd9e8ad191aaba64cd482fa4123ae3f7f5c98ba30f0187.webp",
+      "region": [
+        0.6151041666666667,
+        0.3296296296296296,
+        0.7197916666666667,
+        0.3537037037037037
+      ],
+      "max_distance": 0.101
+    },
+    "g489_savage_assault_for_juyi_nullify_prompt": {
+      "template": "ui/383c219ab7e5864c64ccf649fa64db47f09764a5f93af6fbb335451d992a2aea.webp",
+      "region": [
+        0.31302083333333336,
+        0.7101851851851851,
+        0.5375,
+        0.7314814814814815
+      ],
+      "max_distance": 0.14
+    },
+    "g489_savage_assault_for_machao_nullify_prompt": {
+      "template": "ui/89b0a8a4d446269a87428cd338390f4a4e9f2cb10543e9faa80ef731c2f148a8.webp",
+      "region": [
+        0.31302083333333336,
+        0.7101851851851851,
+        0.5375,
+        0.7314814814814815
+      ],
+      "max_distance": 0.14
+    },
+    "g489_savage_assault_ignore_this_round": {
+      "template": "ui/0bff18f46bc49d983231a24cd922d6810ad416f0aa63e63161be28e680192ff7.webp",
+      "region": [
+        0.26458333333333334,
+        0.6277777777777778,
+        0.3692708333333333,
+        0.6925925925925925
+      ],
+      "max_distance": 0.115
+    },
+    "g489_savage_assault_juyi_cancel_without_highlight": {
+      "template": "ui/9c6eff2027cfee7276325ba4b9f40ac4cd83b338137b7716bdf61a2d95dcbea5.webp",
+      "region": [
+        0.6223958333333334,
+        0.6305555555555555,
+        0.73125,
+        0.687962962962963
+      ],
+      "max_distance": 0.14
+    },
+    "g489_savage_assault_on_table": {
+      "template": "ui/eb85b112b0b14aada6f9de7bece55cfb25fb79184d04c51912c331156eaa3a94.webp",
+      "region": [
+        0.453125,
+        0.39351851851851855,
+        0.5296875,
+        0.5527777777777778
+      ],
+      "max_distance": 0.11
+    },
+    "g489_savage_assault_target_prompt": {
+      "template": "ui/64f0ef72f1ec8d8a6997a9f0bfe9825b4c0ccb8e22509f9bdbc048558c0e545a.webp",
+      "region": [
+        0.30520833333333336,
+        0.7101851851851851,
+        0.6015625,
+        0.7314814814814815
+      ],
+      "max_distance": 0.105
+    },
+    "g489_shamoke_available_chain": {
+      "template": "ui/6bb9ac1fa0ac7d8f6642070c7ed731cc7b9c3cd371345c411eb29bec18c4e587.webp",
+      "region": [
+        0.2921875,
+        0.11296296296296296,
+        0.378125,
+        0.25555555555555554
+      ],
+      "max_distance": 0.147
+    },
+    "g489_shamoke_available_duliang": {
+      "template": "ui/abd7d5b34b610a6ac237876175b5cb23dca6d3579d3e5c00b33ae7a69109c38d.webp",
+      "region": [
+        0.2921875,
+        0.11296296296296296,
+        0.378125,
+        0.25555555555555554
+      ],
+      "max_distance": 0.147
+    },
+    "g489_shamoke_available_slash": {
+      "template": "ui/bbff400923c3efd389f9680b9de02dfb0b8b80e9b650799e87a9067a8defef0f.webp",
+      "region": [
+        0.2921875,
+        0.11296296296296296,
+        0.378125,
+        0.25555555555555554
+      ],
+      "max_distance": 0.147
+    },
+    "g489_shamoke_chain_now_on": {
+      "template": "ui/36125007598dc33934b6ea608b71ab2422c48ab6a924cb3325fc757dab4ca642.webp",
+      "region": [
+        0.278125,
+        0.1259259259259259,
+        0.3932291666666667,
+        0.16203703703703703
+      ],
+      "max_distance": 0.103
+    },
+    "g489_shamoke_duliang_mark": {
+      "template": "ui/1d5a03c877ad5d577a7dbb3b9bd4123ccb6b1ee3be631a9c8a4f26693539b9e0.webp",
+      "region": [
+        0.2911458333333333,
+        0.18518518518518517,
+        0.359375,
+        0.2212962962962963
+      ],
+      "max_distance": 0.1
+    },
+    "g489_shamoke_dying_portrait": {
+      "template": "ui/5b9f0477490a5889db66d5ea1ee2ef5b1d04276308ded220e946434c9b48e1da.webp",
+      "region": [
+        0.3098958333333333,
+        0.12962962962962962,
+        0.35989583333333336,
+        0.25462962962962965
+      ],
+      "max_distance": 0.133
+    },
+    "g489_shamoke_only_card_back": {
+      "template": "ui/824188d4aa6ccf8934af22a0ff7a800d0b692f09b1a4889709543bc8b37a714f.webp",
+      "region": [
+        0.1265625,
+        0.3685185185185185,
+        0.2203125,
+        0.5453703703703704
+      ],
+      "max_distance": 0.112
+    },
+    "g489_shamoke_out": {
+      "template": "ui/a6ca18517ad419511e2e6c422dd18fdad08e12a33eb9604ca6a3fa1cd0737ed5.webp",
+      "region": [
+        0.3046875,
+        0.09814814814814815,
+        0.3802083333333333,
+        0.3101851851851852
+      ],
+      "max_distance": 0.122
+    },
+    "g489_shamoke_rescue_prompt": {
+      "template": "ui/4f53b1a0ec53727d2f58b1d24276d3857263d955794b41148f09a7c0eef0d2f6.webp",
+      "region": [
+        0.3619791666666667,
+        0.7101851851851851,
+        0.5979166666666667,
+        0.7314814814814815
+      ],
+      "max_distance": 0.14
+    },
+    "g489_shamoke_selected_chain": {
+      "template": "ui/94d6ebb135aa64d4be4feb03efd2361ddafb7a8a1e9a09b3e5dbd2f9a64d16a2.webp",
+      "region": [
+        0.2875,
+        0.33055555555555555,
+        0.39010416666666664,
+        0.35462962962962963
+      ],
+      "max_distance": 0.101
+    },
+    "g489_shamoke_selected_duliang": {
+      "region": [
+        0.2875,
+        0.33055555555555555,
+        0.39010416666666664,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.05
+    },
+    "g489_shamoke_selected_slash": {
+      "template": "ui/cb9d4b0d93df66a2e02f70224d13c427c6f70922a5c5e7542e72b3007ce061cc.webp",
+      "region": [
+        0.2875,
+        0.33055555555555555,
+        0.39010416666666664,
+        0.35462962962962963
+      ],
+      "max_distance": 0.101
+    },
+    "g489_view_deck_close": {
+      "template": "ui/200ffab9e3d589c94eb34f9fce0165ac7f40adc60076bb319becec20d8a57754.webp",
+      "region": [
+        0.44479166666666664,
+        0.5935185185185186,
+        0.5505208333333333,
+        0.6527777777777778
+      ],
+      "max_distance": 0.121
+    },
+    "g489_view_deck_title": {
+      "template": "ui/f40e83fed2996b01d916a23ad2a3a51ab49c69f2e6f5de1c0c030c50425f97e5.webp",
+      "region": [
+        0.421875,
+        0.14907407407407408,
+        0.5666666666666667,
+        0.2111111111111111
+      ],
+      "max_distance": 0.108
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g489_shamoke_native_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.3359375,
+          0.09444444444444444,
+          0.38697916666666665,
+          0.22037037037037038
+        ]
+      }
+    },
+    "g489_table_picker_wide_single_row_lower_progress": {
+      "countdown_layout": "judgment",
+      "countdown_control_row": "lower"
+    },
+    "g489_table_picker_286_496_30_present": {
+      "region": [
+        0.13333333333333333,
+        0.3648148148148148,
+        0.16458333333333333,
+        0.42777777777777776
+      ],
+      "min_brightness": 0.52
+    },
+    "duliang_option_777": {
+      "region": [
+        0.34739583333333335,
+        0.6305555555555555,
+        0.46197916666666666,
+        0.6814814814814815
+      ],
+      "green_button": 0.24
+    },
+    "duliang_option_1135": {
+      "region": [
+        0.5338541666666666,
+        0.6305555555555555,
+        0.6484375,
+        0.6814814814814815
+      ],
+      "green_button": 0.24
+    }
+  },
+  "actions": [
+    {
+      "label": "发动督粮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g489_duliang_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g489_duliang_ready",
+          "g489_club10_iron_chain_step2_0231",
+          "g489_club10_iron_chain_suit_rank_step2_0231"
+        ]
+      ],
+      "auxiliary": [
+        "g489_club10_iron_chain_suit_rank",
+        "g489_duliang_ready",
+        "g489_club10_iron_chain"
+      ]
+    },
+    {
+      "label": "点击左上沙摩柯",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.359375,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g489_duliang_choose_actor_prompt",
+        "g489_shamoke_selected_duliang"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_shamoke_available_duliang",
+        "g489_duliang_choose_actor_prompt"
+      ]
+    },
+    {
+      "label": "核对沙摩柯橙框，确定督粮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g489_duliang_choose_actor_prompt",
+        "g489_shamoke_selected_duliang"
+      ]
+    },
+    {
+      "label": "督粮从沙摩柯取得1/1槽梅花Q无懈可击",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g489_table_picker_wide_single_row_lower_progress",
+        "g489_table_picker_286_496_30_present"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.45925925925925926
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "wide_single_row_lower"
+      }
+    },
+    {
+      "label": "督粮选择额外摸牌",
+      "tap": [
+        0.5911458333333334,
+        0.6527777777777778
+      ],
+      "expect": [
+        "battle_countdown",
+        "duliang_option_777",
+        "duliang_option_1135"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": []
+    },
+    {
+      "label": "抬起♣10铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21510416666666668,
+        0.8629629629629629
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "抬起♣10铁索连环",
+        "count": 6,
+        "slot": 2,
+        "card": "黑桃10铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      },
+      "auxiliary": [
+        "g489_club10_iron_chain_suit_rank",
+        "g489_shamoke_duliang_mark",
+        "g489_club10_iron_chain"
+      ]
+    },
+    {
+      "label": "铁索先选左上沙摩柯",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.359375,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g489_club10_iron_chain_raised",
+        "g489_shamoke_selected_chain"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_club10_iron_chain_raised_suit_rank",
+        "g489_shamoke_available_chain",
+        "g489_club10_iron_chain_raised",
+        "g489_iron_chain_choose_targets"
+      ]
+    },
+    {
+      "label": "铁索再选右上神马超",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.64375,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g489_club10_iron_chain_raised",
+        "g489_shamoke_selected_chain",
+        "g489_machao_selected_chain"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_club10_iron_chain_raised_suit_rank",
+        "g489_machao_available_chain",
+        "g489_club10_iron_chain_raised",
+        "g489_shamoke_selected_chain"
+      ]
+    },
+    {
+      "label": "双橙框后确定铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g489_club10_iron_chain_raised_suit_rank",
+        "g489_club10_iron_chain_raised",
+        "g489_shamoke_selected_chain",
+        "g489_machao_selected_chain"
+      ]
+    },
+    {
+      "label": "铁索对神马超生效，取消无懈可击",
+      "timeout": 18,
+      "settle": 0.075,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g489_iron_chain_for_shamoke_nullify_prompt",
+        "g489_machao_chain_now_on"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_clubq_nullify_preserved_for_chain_suit_rank",
+        "g489_iron_chain_for_machao_nullify_prompt",
+        "g489_clubq_nullify_preserved_for_chain"
+      ]
+    },
+    {
+      "label": "铁索对沙摩柯生效，继续取消无懈可击",
+      "timeout": 18,
+      "settle": 0.075,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g489_machao_chain_now_on",
+        "g489_shamoke_chain_now_on",
+        "g489_club7_savage_assault"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_iron_chain_for_shamoke_nullify_prompt",
+        "g489_machao_chain_now_on"
+      ]
+    },
+    {
+      "label": "抬起♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.05,
+      "tap": [
+        0.4119791666666667,
+        0.8629629629629629
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "抬起♣7南蛮入侵",
+        "count": 5,
+        "slot": 4,
+        "card": "黑桃7南蛮入侵",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      },
+      "auxiliary": [
+        "g489_club7_savage_assault_suit_rank",
+        "g489_club7_savage_assault",
+        "g489_machao_chain_now_on",
+        "g489_shamoke_chain_now_on"
+      ]
+    },
+    {
+      "label": "确定使用南蛮入侵",
+      "timeout": 18,
+      "settle": 0.05,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g489_club7_savage_assault_raised_suit_rank",
+        "g489_club7_savage_assault_raised",
+        "g489_savage_assault_target_prompt"
+      ]
+    },
+    {
+      "label": "南蛮对麹义生效，点取消保留无懈",
+      "timeout": 18,
+      "settle": 0.075,
+      "tap": "g489_savage_assault_juyi_cancel_without_highlight",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g489_savage_assault_for_machao_nullify_prompt",
+        "g489_savage_assault_ignore_this_round"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_savage_assault_on_table",
+        "g489_savage_assault_for_juyi_nullify_prompt",
+        "g489_savage_assault_juyi_cancel_without_highlight"
+      ]
+    },
+    {
+      "label": "南蛮对神马超生效，点左侧本轮忽略",
+      "timeout": 18,
+      "settle": 0.6,
+      "tap": [
+        0.3169270833333333,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_savage_assault_on_table",
+        "g489_savage_assault_for_machao_nullify_prompt",
+        "g489_savage_assault_ignore_this_round"
+      ]
+    },
+    {
+      "label": "本轮忽略防吞点重试",
+      "timeout": 4,
+      "settle": 0.6,
+      "tap": [
+        0.3169270833333333,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次点结束出牌，等待观微",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g489_diamond_a_fan_before_observation_suit_rank",
+        "g489_diamond_a_fan_before_observation",
+        "g489_machao_chain_now_on",
+        "g489_shamoke_chain_now_on",
+        "g489_first_end_hand_count"
+      ]
+    },
+    {
+      "label": "抬起♦A朱雀羽扇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21510416666666668,
+        0.8629629629629629
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 17,
+        "label": "抬起♦A朱雀羽扇",
+        "count": 6,
+        "slot": 2,
+        "card": "方块A朱雀羽扇",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      },
+      "auxiliary": [
+        "g489_diamond_a_fan_after_observation_suit_rank",
+        "g489_diamond2_peach_after_guanwei_suit_rank",
+        "g489_diamond3_peach_after_guanwei_suit_rank",
+        "g489_diamond_a_fan_after_observation",
+        "g489_diamond2_peach_after_guanwei",
+        "g489_diamond3_peach_after_guanwei"
+      ]
+    },
+    {
+      "label": "装备朱雀羽扇并替换原诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g489_diamond_a_fan_raised_suit_rank",
+        "g489_diamond_a_fan_raised"
+      ]
+    },
+    {
+      "label": "抬起♦6普通杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21510416666666668,
+        0.8629629629629629
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 19,
+        "label": "抬起♦6普通杀",
+        "count": 5,
+        "slot": 2,
+        "card": "方块6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      },
+      "auxiliary": [
+        "g489_fan_equipped",
+        "g489_diamond6_slash_suit_rank",
+        "g489_diamond6_slash"
+      ]
+    },
+    {
+      "label": "点左上沙摩柯为杀目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.359375,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g489_diamond6_slash_raised",
+        "g489_shamoke_selected_slash"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_diamond6_slash_raised_suit_rank",
+        "g489_shamoke_available_slash",
+        "g489_diamond6_slash_raised"
+      ]
+    },
+    {
+      "label": "核对沙摩柯橙框后确定出♦6杀",
+      "timeout": 18,
+      "settle": 0.025,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g489_diamond6_slash_raised_suit_rank",
+        "g489_diamond6_slash_raised",
+        "g489_shamoke_selected_slash"
+      ]
+    },
+    {
+      "label": "点确定，发动朱雀羽扇把当前杀转为火杀",
+      "timeout": 18,
+      "settle": 0.04,
+      "tap": "g489_fan_convert_confirm",
+      "expect": [
+        "g489_fan_convert_confirm",
+        "g489_fan_convert_slash_to_fire_prompt"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g489_machao_rescue_prompt",
+        "g489_machao_dying_portrait"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "神马超濒死求桃，点击取消防止救援",
+      "timeout": 18,
+      "settle": 0.075,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g489_machao_dead"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g489_machao_rescue_prompt",
+        "g489_machao_dying_portrait"
+      ]
+    },
+    {
+      "label": "核对神马超阵亡，保留无懈并结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g489_clubq_nullify_preserved_into_end_phase_suit_rank",
+        "g489_machao_dead",
+        "g489_clubq_nullify_preserved_into_end_phase"
+      ]
+    },
+    {
+      "label": "乐不思蜀判定弹窗点取消，保留无懈可击",
+      "tap": "judgment_upper_cancel",
+      "expect": [
+        "judgment_upper_cancel"
+      ],
+      "judgment_countdown": "first",
+      "timeout": 24,
+      "settle": 0,
+      "auxiliary": [
+        "g489_juyi_heart6_indulgence_card",
+        "g489_juyi_indulgence_judgment_prompt",
+        "g489_judgment_popup_cancel"
+      ]
+    },
+    {
+      "label": "麹义闪电判定，核对♣Q无懈已抬起后点弹窗确定",
+      "tap": "judgment_upper_confirm",
+      "expect": [
+        "judgment_upper_confirm"
+      ],
+      "judgment_countdown": "next",
+      "timeout": 24,
+      "settle": 0,
+      "auxiliary": [
+        "g489_juyi_spadea_lightning_judgment",
+        "g489_juyi_lightning_judgment_prompt",
+        "g489_judgment_popup_confirm",
+        "g489_clubq_nullify_raised_at_lightning",
+        "g489_clubq_nullify_raised_at_lightning_suit_rank"
+      ]
+    },
+    {
+      "label": "沙摩柯濒死，点取消保留桃",
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "timeout": 24,
+      "settle": 0,
+      "auxiliary": [
+        "g489_shamoke_native_dying"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

@@ -1,0 +1,1042 @@
+{
+  "stage": 323,
+  "title": "苍天已死",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=123",
+  "locators": {
+    "g323_borrow_prompt": {
+      "region": [
+        0.3390625,
+        0.7203703703703703,
+        0.6515625,
+        0.7407407407407407
+      ],
+      "template": "ui/s301_ordered_targets_prompt_live.png",
+      "max_distance": 0.11
+    },
+    "g323_caocao_selected": {
+      "region": [
+        0.043229166666666666,
+        0.5268518518518519,
+        0.1796875,
+        0.5481481481481482
+      ],
+      "selected_glow": 0.08
+    },
+    "g323_caocao_slash_prompt": {
+      "region": [
+        0.33645833333333336,
+        0.7166666666666667,
+        0.5875,
+        0.7416666666666667
+      ],
+      "template": "ui/d9f23590df513759597af5a35c9f5cc1b488e16379a49e3b2e9c43c5fdf8e884.webp",
+      "max_distance": 0.079
+    },
+    "g323_chain_prompt": {
+      "region": [
+        0.35989583333333336,
+        0.7166666666666667,
+        0.6197916666666666,
+        0.7416666666666667
+      ],
+      "template": "ui/c19ee0a2fbd1eb38274a8261f51ef5b7ebe4566a48e265b9d2e2874dc5091db8.webp",
+      "max_distance": 0.079
+    },
+    "g323_diamond_2_jink_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/8854278dc9b98e9194fcdc55ed52197e4ecd7fd96ef384b3ba38c1d0a752acf9.webp",
+      "max_distance": 0.11
+    },
+    "g323_dismantle_title": {
+      "region": [
+        0.41458333333333336,
+        0.15833333333333333,
+        0.5979166666666667,
+        0.22037037037037038
+      ],
+      "template": "ui/1e6e191afac93e5f4e8922bc9da6f3e0fbe543c63f164cb535b7568092370a38.webp",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "323_1_18.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g323_dongzhuo_dying": {
+      "region": [
+        0.3567708333333333,
+        0.7166666666666667,
+        0.490625,
+        0.7416666666666667
+      ],
+      "template": "ui/fce5e9a87c8e69dc6062f3b756dbe7f6e8920ec41006b3e17e31ad23d7c12481.webp",
+      "max_distance": 0.07
+    },
+    "g323_dongzhuo_not_selected": {
+      "region": [
+        0.26979166666666665,
+        0.325,
+        0.4036458333333333,
+        0.3537037037037037
+      ],
+      "unselected_glow": 0.082
+    },
+    "g323_dongzhuo_selected": {
+      "region": [
+        0.26979166666666665,
+        0.325,
+        0.4036458333333333,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.082
+    },
+    "g323_enemy_diamond_q_peach": {
+      "region": [
+        0.12291666666666666,
+        0.25277777777777777,
+        0.21197916666666666,
+        0.46111111111111114
+      ],
+      "template": "ui/89baac41b04641ecbb9dc51db2747645d4e09d9baf319daed0cb001d0367e988.webp",
+      "max_distance": 0.093
+    },
+    "g323_first_baonue_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.6222222222222222,
+        0.7234375,
+        0.6546296296296297
+      ],
+      "template": "ui/911c43c3611e76a2d8fffd129b545dc76e2bc1424d51e41b6baf1bf021028d00.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "323_1_14.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g323_guidao_prompt": {
+      "region": [
+        0.37864583333333335,
+        0.6583333333333333,
+        0.6197916666666666,
+        0.7055555555555556
+      ],
+      "template": "ui/ac3cf698f23c3faf2a95acf67fce7135b8ec66215f5af3377b7fdee8c9ab4213.webp",
+      "max_distance": 0.09
+    },
+    "g323_heart_q_dismantle": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/280032a9c4b8b0863b08826832afb49d878f567dae5a8e6baf9bae2bc348846f.webp",
+      "max_distance": 0.079
+    },
+    "g323_judgment_gray": {
+      "region": [
+        0.4427083333333333,
+        0.537962962962963,
+        0.5541666666666667,
+        0.587037037037037
+      ],
+      "template": "ui/4cce450e5adcfa63bebd34b6b198779cfb38b17c8694c69a46ecc5cc9d7846e7.webp",
+      "max_distance": 0.063
+    },
+    "g323_leiji_target_prompt": {
+      "region": [
+        0.21354166666666666,
+        0.7166666666666667,
+        0.7447916666666666,
+        0.7416666666666667
+      ],
+      "template": "ui/ebc75b27ba54a32e6a190c7f54cac40157574ab422ac4825c40444b80e0f623b.webp",
+      "max_distance": 0.08
+    },
+    "g323_second_baonue_prompt": {
+      "region": [
+        0.26197916666666665,
+        0.7166666666666667,
+        0.7229166666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/7038498c41e685d97c33c1011a8282649e7f342e68084fad5802cf34b3b8c162.webp",
+      "max_distance": 0.081
+    },
+    "g323_self_chained": {
+      "region": [
+        0.8666666666666667,
+        0.8009259259259259,
+        0.9125,
+        0.8462962962962963
+      ],
+      "template": "ui/0721d6678a6aec773da4406f66fd9e216ea795851d58d8a8e2f20a11958a3d92.webp",
+      "max_distance": 0.11
+    },
+    "g323_self_not_selected": {
+      "region": [
+        0.865625,
+        0.9703703703703703,
+        0.9854166666666667,
+        0.9990740740740741
+      ],
+      "unselected_glow": 0.08
+    },
+    "g323_self_selected": {
+      "region": [
+        0.865625,
+        0.9703703703703703,
+        0.9854166666666667,
+        0.9990740740740741
+      ],
+      "selected_glow": 0.08
+    },
+    "g323_self_unchained": {
+      "region": [
+        0.8546875,
+        0.7851851851851852,
+        0.9682291666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/73e61fa68809bd1cbb807a2fb05b49b7b8620ca301e933394d66eda96dd1596f.webp",
+      "max_distance": 0.099
+    },
+    "g323_spade_2_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/813b5d1e69df6b2456fbb08dc833200f009e673281b70e4bc5e4ccbe99a53c4b.webp",
+      "max_distance": 0.084
+    },
+    "g323_spade_2_slash_judgment": {
+      "region": [
+        0.4640625,
+        0.2601851851851852,
+        0.5385416666666667,
+        0.4166666666666667
+      ],
+      "template": "ui/16d2b8f9f12db315663c5fdb88773e06493d76d3b7b860859232ac1bff075afe.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "323_1_12.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g323_spade_3_snatch": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/9c25d6d416e7cec7f87afb9b86a3b40edc3877894bda40deba8f4d7ac4868226.webp",
+      "max_distance": 0.11
+    },
+    "g323_spade_3_snatch_judgment": {
+      "region": [
+        0.4640625,
+        0.2601851851851852,
+        0.5385416666666667,
+        0.4166666666666667
+      ],
+      "template": "ui/a2ed10300496ec836c7dae7c059a3bfe803517283187f0bfa1a762aca9634d7a.webp",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "323_1_14.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g323_spade_3_snatch_up": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/2f944dce2bcdc5b144d89700603f2b825f33a3551fccb9c2460dc972335fcbe6.webp",
+      "max_distance": 0.11
+    },
+    "g323_spade_a_blade": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/339a2eaa8bfdbecd067d3a7d0b819d5eac6163db4ec90b6c1f799645a1123073.webp",
+      "max_distance": 0.079
+    },
+    "g323_spade_a_blade_up": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/21caf4ac0f66003984ee2e566de3b384ba93b40ebfd84b9dcdadfad22eefa9fa.webp",
+      "max_distance": 0.11
+    },
+    "g323_spade_a_lightning": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/e515267e53bed40322f05465fe5eb086cac1b82b8290873c6ad64d818fb340af.webp",
+      "max_distance": 0.063
+    },
+    "g323_spade_a_lightning_after_dismantle": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/019aababce304b2f0729d615302a840b4f2aae824f24d13d1e3fd9702dfde2d1.webp",
+      "max_distance": 0.067
+    },
+    "g323_spade_j_chain": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/ea5c1581edd074e15f126be8824d72ba6d9ca7a5903bafc7fef0bb8490cc4382.webp",
+      "max_distance": 0.079
+    },
+    "g323_spade_j_chain_step2_0231": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.26614583333333336,
+        0.8305555555555556
+      ],
+      "template": "ui/177becfbd1f54af86c0565df69bcc48447c195bbd1e34452fddd8349591ea30f.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "323_1_01.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g323_spade_j_chain_up": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/812011f2292fae896bec8d68cba4be4400629c9565d2d17f310c8550d3bba31f.webp",
+      "max_distance": 0.11
+    },
+    "g323_spade_k_borrow": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/f840474bb83af556a50c3a70de62dc4847c97db056d3f4c447b078a70a03577c.webp",
+      "max_distance": 0.075
+    },
+    "g323_spade_k_borrow_up": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/ac8d4ca105ff71a9955b853cda23cbb7b3fa7a324aff295a434d4132a770db0f.webp",
+      "max_distance": 0.093
+    },
+    "g323_spade_q_borrow": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/80b7ebe80060aa28ed66e40f6ba74dbdb7db852222ee389f228c5bd9e4e69f14.webp",
+      "max_distance": 0.079
+    },
+    "g323_spade_q_borrow_up": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/717f90e5d0b7eb304b789edb9100f31d3558783c66f0123cc218ae333807dc65.webp",
+      "max_distance": 0.1
+    },
+    "g323_sunjian_not_selected": {
+      "region": [
+        0.5916666666666667,
+        0.325,
+        0.7348958333333333,
+        0.3537037037037037
+      ],
+      "unselected_glow": 0.08
+    },
+    "g323_sunjian_selected": {
+      "region": [
+        0.5916666666666667,
+        0.325,
+        0.7348958333333333,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.08
+    },
+    "g323_zhangliang_dying": {
+      "region": [
+        0.3567708333333333,
+        0.7166666666666667,
+        0.490625,
+        0.7416666666666667
+      ],
+      "template": "ui/c6023652122b39d81ac117c5c05ab9261a165e598a806e5fdf33f6ff2156ef15.webp",
+      "max_distance": 0.07
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "judgment_cost_standard_1_1_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "judgment_cost_standard_1_1_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g323_table_picker_wide_equipment_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g323_table_picker_286_388_30_present": {
+      "region": [
+        0.13333333333333333,
+        0.26481481481481484,
+        0.16458333333333333,
+        0.3277777777777778
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "actions": [
+    {
+      "label": "选第二槽黑桃J铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.20625,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g323_spade_j_chain"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g323_spade_j_chain_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g323_spade_j_chain_up",
+          "g323_chain_prompt",
+          "g323_dongzhuo_not_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索先选左上董卓，使其横置",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.32864583333333336,
+        0.1388888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g323_spade_j_chain_up",
+        "g323_chain_prompt",
+        "g323_dongzhuo_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g323_spade_j_chain_up",
+          "g323_chain_prompt",
+          "g323_dongzhuo_selected",
+          "g323_self_not_selected",
+          "g323_self_chained"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓亮橙框后再选右下自己，给自己解链",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.8435185185185186
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_spade_j_chain_up",
+        "g323_chain_prompt",
+        "g323_dongzhuo_selected",
+        "g323_self_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g323_spade_j_chain_up",
+          "g323_chain_prompt",
+          "g323_dongzhuo_selected",
+          "g323_self_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g323_self_chained"
+      ]
+    },
+    {
+      "label": "董卓和自己均亮橙框后确认铁索，张梁保持横置",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_spade_j_chain_up",
+        "g323_chain_prompt",
+        "g323_dongzhuo_selected",
+        "g323_self_selected"
+      ]
+    },
+    {
+      "label": "自己解链后选第三槽黑桃Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.30416666666666664,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g323_spade_q_borrow"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g323_spade_q_borrow_up",
+          "g323_borrow_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g323_self_unchained"
+      ]
+    },
+    {
+      "label": "黑桃Q借刀的出杀者先选左侧曹操",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.1109375,
+        0.3453703703703704
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g323_spade_q_borrow_up",
+        "g323_borrow_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g323_spade_q_borrow_up",
+          "g323_borrow_prompt",
+          "g323_caocao_selected",
+          "g323_self_not_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g323_spade_q_borrow_up",
+          "g323_borrow_prompt",
+          "g323_caocao_selected",
+          "g323_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操亮橙框后把承受杀者选为自己",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.8435185185185186
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g323_spade_q_borrow_up",
+        "g323_borrow_prompt",
+        "g323_caocao_selected",
+        "g323_self_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g323_spade_q_borrow_up",
+          "g323_borrow_prompt",
+          "g323_caocao_selected",
+          "g323_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认曹操先选且自己后选的借刀目标顺序",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_spade_q_borrow_up",
+        "g323_borrow_prompt",
+        "g323_caocao_selected",
+        "g323_self_selected"
+      ]
+    },
+    {
+      "label": "曹操出杀后确认自动抬起的方块2闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_caocao_slash_prompt",
+        "g323_diamond_2_jink_raised"
+      ]
+    },
+    {
+      "label": "雷击询问中选已横置的左上董卓",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.32864583333333336,
+        0.1388888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g323_leiji_target_prompt",
+        "g323_dongzhuo_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g323_leiji_target_prompt",
+          "g323_dongzhuo_selected"
+        ],
+        [
+          "g323_judgment_gray",
+          "g323_guidao_prompt",
+          "g323_spade_2_slash_judgment",
+          "g323_spade_3_snatch"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓选中后确认雷击",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_leiji_target_prompt",
+        "g323_dongzhuo_selected"
+      ],
+      "skip_if": [
+        [
+          "g323_judgment_gray",
+          "g323_guidao_prompt",
+          "g323_spade_2_slash_judgment",
+          "g323_spade_3_snatch"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "鬼道选手牌区1/1黑桃3顺手牵羊改判",
+      "expect": [
+        "judgment_lower_countdown",
+        "judgment_cost_standard_1_1_ready"
+      ],
+      "skip_if": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm",
+        "judgment_cost_standard_1_1_selected"
+      ],
+      "prefer_skip": true,
+      "timeout": 15,
+      "settle": 0,
+      "auxiliary": [
+        "g323_guidao_prompt",
+        "g323_spade_2_slash_judgment",
+        "g323_spade_3_snatch"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    {
+      "label": "确认鬼道用黑桃3顺手牵羊替换判定牌",
+      "expect": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm",
+        "judgment_cost_standard_1_1_selected"
+      ],
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.5648148148148148
+      ],
+      "fixed_control": "judgment_lower_confirm"
+    },
+    {
+      "label": "取消判定面板下的首次暴虐询问",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "judgment_lower_cancel",
+      "expect": [
+        "judgment_lower_confirm",
+        "judgment_lower_cancel",
+        "g323_first_baonue_prompt",
+        "g323_spade_3_snatch_judgment"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g323_zhangliang_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "连环雷伤令张梁濒死，取消求桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g323_zhangliang_dying"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g323_second_baonue_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拿到牌后取消普通战场上的再次暴虐询问",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g323_second_baonue_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g323_heart_q_dismantle"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第三槽红桃Q过河拆桥拖向左上董卓",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.30416666666666664,
+          0.8685185185185185
+        ],
+        "end": [
+          0.32864583333333336,
+          0.1388888888888889
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g323_heart_q_dismantle"
+      ]
+    },
+    {
+      "label": "过拆面板点董卓手牌区1/1方块Q桃",
+      "settle": 0,
+      "timeout": 15,
+      "expect": [
+        "g323_table_picker_wide_equipment_progress",
+        "g323_table_picker_286_388_30_present"
+      ],
+      "auxiliary": [
+        "g323_dismantle_title",
+        "g323_enemy_diamond_q_peach"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选第二槽黑桃K借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.20625,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g323_spade_k_borrow",
+        "g323_spade_a_lightning_after_dismantle"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g323_spade_k_borrow_up",
+          "g323_borrow_prompt",
+          "g323_sunjian_not_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀出杀者先选右上孙坚",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6651041666666667,
+        0.13055555555555556
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g323_spade_k_borrow_up",
+        "g323_borrow_prompt",
+        "g323_sunjian_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g323_spade_k_borrow_up",
+          "g323_borrow_prompt",
+          "g323_sunjian_selected",
+          "g323_dongzhuo_not_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g323_spade_k_borrow_up",
+          "g323_borrow_prompt",
+          "g323_sunjian_selected",
+          "g323_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孙坚已有橙框，再选左上董卓承受杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.32864583333333336,
+        0.1388888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g323_spade_k_borrow_up",
+        "g323_borrow_prompt",
+        "g323_sunjian_selected",
+        "g323_dongzhuo_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g323_spade_k_borrow_up",
+          "g323_borrow_prompt",
+          "g323_sunjian_selected",
+          "g323_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认孙坚和董卓的有序借刀选择",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_spade_k_borrow_up",
+        "g323_borrow_prompt",
+        "g323_sunjian_selected",
+        "g323_dongzhuo_selected"
+      ]
+    },
+    {
+      "label": "借刀拿到古锭刀后选第三槽黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.30416666666666664,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g323_spade_a_blade"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g323_spade_a_blade_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g323_spade_a_blade_up"
+      ]
+    },
+    {
+      "label": "将第一槽黑桃2杀拖向已空手的董卓",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.1078125,
+          0.8685185185185185
+        ],
+        "end": [
+          0.32864583333333336,
+          0.1388888888888889
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g323_spade_2_slash",
+        "g323_spade_a_lightning"
+      ]
+    },
+    {
+      "label": "董卓濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g323_dongzhuo_dying"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

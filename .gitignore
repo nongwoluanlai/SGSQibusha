@@ -1,0 +1,11 @@
+logs/
+debug/
+build/
+*.apk
+*.zip
+*.log
+*.pyc
+__pycache__/
+tools/obf_deps/
+.DS_Store
+Thumbs.db

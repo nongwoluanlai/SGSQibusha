@@ -1,0 +1,590 @@
+{
+  "stage": 414,
+  "title": "造势以图",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=14",
+  "locators": {
+    "g414_army_at_the_gates_option": {
+      "region": [
+        0.6171875,
+        0.4009259259259259,
+        0.6963541666666667,
+        0.5805555555555556
+      ],
+      "template": "ui/5bda859c655f5c34c74845ff4c210fbcf111ed365c08f0bc52f968182dc916a3.webp",
+      "max_distance": 0.09
+    },
+    "g414_borrow_trick": {
+      "region": [
+        0.5421875,
+        0.3435185185185185,
+        0.6213541666666667,
+        0.5675925925925925
+      ],
+      "template": "ui/f6464f4fd5df168c35c744cf002ffa68a55d4fb9022a8952786b7e8da3aef268.webp",
+      "max_distance": 0.13
+    },
+    "g414_confirm_xu_sheng": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.5484375,
+        0.6925925925925925
+      ],
+      "template": "ui/977577dce769d1db8005dfdbf4365f679d77493885545441af497c643afd2d7f.webp",
+      "max_distance": 0.09
+    },
+    "g414_diamond6_auto_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/89dc096e07afeeb0d18b24e0a5b3b6e199b70b280a5ba75e3d8856ab57d152ba.webp",
+      "max_distance": 0.085
+    },
+    "g414_diamond7_slash": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/f7bcbc5b1ba7f55cb0c6b03d4664272d2c698765887f6f3a95829357216f76f4.webp",
+      "max_distance": 0.085
+    },
+    "g414_end_play": {
+      "region": [
+        0.6213541666666667,
+        0.6305555555555555,
+        0.7375,
+        0.6898148148148148
+      ],
+      "template": "ui/a22e4421fa0ad1feb74bf29832ffd79aa03eb3fdb753b2d126845dbc86175699.webp",
+      "max_distance": 0.09
+    },
+    "g414_equip_selected": {
+      "region": [
+        0.2713541666666667,
+        0.7083333333333334,
+        0.665625,
+        0.7425925925925926
+      ],
+      "template": "ui/b82cd43251d4019850168c7a1466bec04f25dfafbaa0443bb9414529d9045ab5.webp",
+      "max_distance": 0.085
+    },
+    "g414_equip_spell_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.5484375,
+        0.6925925925925925
+      ],
+      "template": "ui/2dd81a3f75566d483fe6f5d8d3479e49106789321dda47f45b735df6615df8b5.webp",
+      "max_distance": 0.09
+    },
+    "g414_heart3_steal": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/27387e7c24b6eb1ac6170c2bb5bd2d39fd9425c35ce414eab8c3589b8bc63c30.webp",
+      "max_distance": 0.085
+    },
+    "g414_heart3_steal_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/59b92bd51de81e75c958773d23f097ce7f2fd864583c474f1fc60c920b7ab5d9.webp",
+      "max_distance": 0.084
+    },
+    "g414_left_zhangfei": {
+      "region": [
+        0.2760416666666667,
+        0.044444444444444446,
+        0.4015625,
+        0.3148148148148148
+      ],
+      "template": "ui/9ca59599f24ba5e323fdd2852f0bb721e5d624dcf7fd713305afc1b12037b887.webp",
+      "max_distance": 0.13
+    },
+    "g414_left_zhangfei_slash": {
+      "region": [
+        0.27447916666666666,
+        0.04722222222222222,
+        0.4005208333333333,
+        0.32037037037037036
+      ],
+      "template": "ui/23618dab62b2f233cb145fa425a8b9158c6f465cb7c636d931198b21a53119d9.webp",
+      "max_distance": 0.13
+    },
+    "g414_left_zhangfei_step2_0231": {
+      "region": [
+        0.29375,
+        0.09537037037037037,
+        0.41770833333333335,
+        0.30462962962962964
+      ],
+      "template": "ui/928ed2e288b6a98f12a6b3ed4f9d884cde288659ceac7ed7436dfa34cd6b88d6.webp",
+      "max_distance": 0.084
+    },
+    "g414_opening_idle": {
+      "region": [
+        0.2713541666666667,
+        0.7083333333333334,
+        0.665625,
+        0.7425925925925926
+      ],
+      "template": "ui/ab323fceaa204383b0108cabc867b9201970509a8a29e77f25f366f61a8f610c.webp",
+      "max_distance": 0.085
+    },
+    "g414_opening_idle_step2_0231": {
+      "region": [
+        0.37604166666666666,
+        0.7175925925925926,
+        0.6171875,
+        0.7453703703703703
+      ],
+      "template": "ui/9cf08c1732027802419529dc57219f02765abe65a5ee93f3b013e040c7848b18.webp",
+      "max_distance": 0.084
+    },
+    "g414_spade_a_blade_enemy": {
+      "region": [
+        0.13072916666666667,
+        0.5231481481481481,
+        0.20104166666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/06eaaf304b556e43fd350aee21dc197d3fe96adad245e1e9d0c57a3952232abe.webp",
+      "max_distance": 0.09
+    },
+    "g414_spade_a_blade_hand": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/c062eab0dd35b8d75703050241cf5e7baff44ee0604887ed42d0638984fdbb19.webp",
+      "max_distance": 0.085
+    },
+    "g414_spade_a_blade_selected": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/5c7beb1b356bca134bb8ae6a4d8529ffb215d707c073db39d9b4aded83d48795.webp",
+      "max_distance": 0.085
+    },
+    "g414_steal_panel": {
+      "region": [
+        0.41041666666666665,
+        0.15092592592592594,
+        0.596875,
+        0.22962962962962963
+      ],
+      "template": "ui/cf35d74cba5b68a475d3a568f275624205a2853b1c66b66ece531901e9615303.webp",
+      "max_distance": 0.09
+    },
+    "g414_terminal_cancel": {
+      "region": [
+        0.61875,
+        0.6305555555555555,
+        0.7239583333333334,
+        0.6898148148148148
+      ],
+      "template": "ui/70a62132ab8cea4f353c55d1d3fb99e7023058c2964e64da270cbb744bbec449.webp",
+      "max_distance": 0.09
+    },
+    "g414_weipo_active": {
+      "region": [
+        0.7604166666666666,
+        0.8333333333333334,
+        0.8453125,
+        0.9111111111111111
+      ],
+      "template": "ui/ce7a6fec6cc9d0016e4ae9f9a4b04143344f911ed86b71fee31f2185d1221e09.webp",
+      "max_distance": 0.105,
+      "auxiliary": true
+    },
+    "g414_weipo_available": {
+      "region": [
+        0.7604166666666666,
+        0.8333333333333334,
+        0.8453125,
+        0.9111111111111111
+      ],
+      "template": "ui/102a8d536aa51fd9bc660217068dc60064689ba8a848504b6f39cfb714d59ba5.webp",
+      "max_distance": 0.12,
+      "auxiliary": true
+    },
+    "g414_weipo_choose_recipient": {
+      "region": [
+        0.2713541666666667,
+        0.7083333333333334,
+        0.665625,
+        0.7425925925925926
+      ],
+      "template": "ui/51a0ce854b90d1d56c1b7aacbe2551a4e69ba9b35ff79570f0cc6f1ef603af4b.webp",
+      "max_distance": 0.085,
+      "auxiliary": true
+    },
+    "g414_weipo_select_trick": {
+      "region": [
+        0.45729166666666665,
+        0.22962962962962963,
+        0.571875,
+        0.3074074074074074
+      ],
+      "template": "ui/b3bdbf597a607a24354e9226386e386db58b0089d3c6e8de6a1b90680e8bdc26.webp",
+      "max_distance": 0.09
+    },
+    "g414_xu_sheng_borrow": {
+      "region": [
+        0.18333333333333332,
+        0.7055555555555556,
+        0.7901041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/522d33293384b4d60cb888220b23ab0fdba91568a17376099b4a32a769cb22ea.webp",
+      "max_distance": 0.085,
+      "auxiliary": true
+    },
+    "g414_xu_sheng_has_army_at_gates": {
+      "region": [
+        0.6067708333333334,
+        0.2916666666666667,
+        0.7682291666666666,
+        0.35185185185185186
+      ],
+      "template": "ui/deee0f6e43f3785f4567cf88aa7b14b0bd586d99acb01d014a52e96a3ed296c7.webp",
+      "max_distance": 0.13,
+      "auxiliary": true
+    },
+    "g414_xu_sheng_selected": {
+      "region": [
+        0.604,
+        0.175,
+        0.619,
+        0.305
+      ],
+      "selected_glow": 0.1,
+      "auxiliary": true
+    },
+    "g414_zhangfei_defeated": {
+      "region": [
+        0.28177083333333336,
+        0.049074074074074076,
+        0.4005208333333333,
+        0.31296296296296294
+      ],
+      "template": "ui/592e5d4a5965c4f4b8fc838118ff5b276ed506b3a565e3a2701b7f3ecb06b506.webp",
+      "max_distance": 0.14
+    },
+    "g414_zhangfei_needs_two_peaches": {
+      "region": [
+        0.3609375,
+        0.7083333333333334,
+        0.6494791666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/db1f43c2a02c931218db53af8e07af8f70d6799876eb647ad79400ad0d356962.webp",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g414_table_picker_wide_equipment_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g414_table_picker_286_670_48_present": {
+      "region": [
+        0.1359375,
+        0.512962962962963,
+        0.1609375,
+        0.5546296296296296
+      ],
+      "min_brightness": 0.52
+    },
+    "weipo_card_face_643": {
+      "region": [
+        0.31197916666666664,
+        0.35555555555555557,
+        0.3578125,
+        0.40925925925925927
+      ],
+      "min_brightness": 0.58
+    },
+    "weipo_card_face_1275": {
+      "region": [
+        0.6411458333333333,
+        0.35555555555555557,
+        0.6869791666666667,
+        0.40925925925925927
+      ],
+      "min_brightness": 0.58
+    },
+    "weipo_panel_cancel": {
+      "region": [
+        0.4588541666666667,
+        0.625,
+        0.5411458333333333,
+        0.6657407407407407
+      ],
+      "green_button": 0.15
+    },
+    "s414_兀突骨_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.33958333333333335,
+          0.10648148148148148,
+          0.37604166666666666,
+          0.22870370370370371
+        ]
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "第1槽方块3顺手牵羊拖至左上反贼兀突骨",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.11666666666666667,
+          0.8722222222222222
+        ],
+        "end": [
+          0.3359375,
+          0.16944444444444445
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g414_heart3_steal",
+        "g414_opening_idle",
+        "g414_left_zhangfei"
+      ],
+      "expect_any": [
+        [
+          "g414_heart3_steal_step2_0231",
+          "g414_opening_idle_step2_0231",
+          "g414_left_zhangfei_step2_0231"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "第1槽方块3顺手牵羊拖至左上反贼兀突骨",
+        "count": 4,
+        "slot": 1,
+        "card": "♦3顺手牵羊",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "顺手牵羊点兀突骨装备区武器黑桃A古锭刀",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g414_table_picker_wide_equipment_progress",
+        "g414_table_picker_286_670_48_present"
+      ],
+      "auxiliary": [
+        "g414_steal_panel",
+        "g414_spade_a_blade_enemy"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "weapon",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "点手中第四槽古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g414_spade_a_blade_hand",
+      "expect": [
+        "battle_disabled_confirm",
+        "g414_spade_a_blade_hand"
+      ],
+      "skip_if": [
+        [
+          "g414_equip_spell_confirm",
+          "g414_equip_selected",
+          "g414_spade_a_blade_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "点手中第四槽古锭刀",
+        "count": 4,
+        "slot": 4,
+        "card": "♠A古锭刀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "核对古锭刀抬起后确认装备",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g414_equip_spell_confirm",
+      "expect": [
+        "g414_spade_a_blade_selected",
+        "g414_equip_selected",
+        "g414_equip_spell_confirm"
+      ]
+    },
+    {
+      "label": "第2槽方块7杀拖至左上反贼，保留方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.21770833333333334,
+          0.8675925925925926
+        ],
+        "end": [
+          0.3328125,
+          0.16944444444444445
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g414_diamond7_slash",
+        "battle_disabled_confirm",
+        "g414_left_zhangfei_slash"
+      ],
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "第2槽方块7杀拖至左上反贼，保留方块6杀",
+        "count": 3,
+        "slot": 2,
+        "card": "♦7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "点右下危迫",
+      "timeout": 18,
+      "settle": 0.45,
+      "tap": [
+        0.807,
+        0.87
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点右上界徐盛为危迫目标",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6697916666666667,
+        0.17222222222222222
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对右上界徐盛为目标后确认",
+      "timeout": 18,
+      "settle": 0.45,
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "危迫从四项中选择兵临城下",
+      "tap": [
+        0.6640625,
+        0.41574074074074074
+      ],
+      "expect": [
+        "weipo_card_face_643",
+        "weipo_card_face_1275",
+        "weipo_panel_cancel"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g414_weipo_select_trick",
+        "g414_army_at_the_gates_option"
+      ]
+    },
+    {
+      "label": "界徐盛已获标记，点结束出牌",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": "battle_idle",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "借刀杀人响应里方块6杀虽已抬起，点取消并交出古锭刀",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g414_borrow_trick",
+        "g414_diamond6_auto_raised",
+        "battle_cancel_button"
+      ]
+    },
+    {
+      "label": "兀突骨求桃时取消",
+      "tap": "battle_cancel_button",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "s414_兀突骨_dying"
+      ],
+      "unless": [
+        "battle_active_confirm"
+      ],
+      "timeout": 42,
+      "settle": 0
+    }
+  ],
+  "kind": "rehearsed"
+}

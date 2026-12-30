@@ -1,0 +1,1546 @@
+{
+  "stage": 345,
+  "title": "将门虎女",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=145",
+  "locators": {
+    "g345_backwater_discard_red": {
+      "region": [
+        0.41041666666666665,
+        0.7157407407407408,
+        0.59375,
+        0.7444444444444445
+      ],
+      "template": "ui/d87f68d020a99565194e468869655eb42313a9299c879c8fc539c27ed6f54cde.webp",
+      "max_distance": 0.13
+    },
+    "g345_borrow_two_roles": {
+      "region": [
+        0.18229166666666666,
+        0.7157407407407408,
+        0.7682291666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/2f8eb375c89c876e64eb7629b8004d7d4ceb6eb3fe04551ea7a886c399f95572.webp",
+      "max_distance": 0.13
+    },
+    "g345_d2_jink_auto_raised": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/0abddbfe785c75711f3904c29c052997876cdf36a2657aaa5fc31c4dab31ead9.webp",
+      "max_distance": 0.058
+    },
+    "g345_d2_marked_slash_zhou_ready": {
+      "region": [
+        0.17552083333333332,
+        0.762962962962963,
+        0.24114583333333334,
+        0.8277777777777777
+      ],
+      "template": "ui/05264b9cc051d1a1252bab18bba21a2d3c83036a6072b2d40457f7d1d603ac93.webp",
+      "max_distance": 0.058
+    },
+    "g345_d2_snow_raised": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/27511394aceb3c8ead29fde718f1627ca4566d0a1f7a591d5f579bad03a65da6.webp",
+      "max_distance": 0.058
+    },
+    "g345_d2_snow_raised_with_all": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/6d3cd8220ff90a31551389a8782f9b6eff23bb51aeb8607b6ff290061b69955f.webp",
+      "max_distance": 0.058
+    },
+    "g345_d2_snow_ready": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/4a1ae83910caf2e9e23c2978c57767c4db2396b45521e1dec188a13c77cd97d9.webp",
+      "max_distance": 0.058
+    },
+    "g345_da_duel_after_zhouchu": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/9d0a89a58738ad399b96d3fa3007a09d534e45697bb78156c2be0c297217b7b1.webp",
+      "max_distance": 0.058
+    },
+    "g345_da_duel_gong_ready": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/9d0a89a58738ad399b96d3fa3007a09d534e45697bb78156c2be0c297217b7b1.webp",
+      "max_distance": 0.058
+    },
+    "g345_double_sword_gongsunzan_draw": {
+      "region": [
+        0.4942708333333333,
+        0.6277777777777778,
+        0.6817708333333333,
+        0.6824074074074075
+      ],
+      "template": "ui/f13a6e90eec51f68ad5125b76f38e3b831e38c559c613bf733ff28e739dd4002.webp",
+      "max_distance": 0.1
+    },
+    "g345_double_sword_prompt": {
+      "region": [
+        0.1953125,
+        0.7157407407407408,
+        0.7755208333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/d0fb06863d38a502fd7fe19e816c8d70543d47d0af05ebd34d018ed43b1d42a1.webp",
+      "max_distance": 0.13
+    },
+    "g345_gongsunzan_dead": {
+      "region": [
+        0.08333333333333333,
+        0.25,
+        0.14895833333333333,
+        0.49722222222222223
+      ],
+      "template": "ui/e547aa3be83e38e5cfef33dc419774b657b26bc9a7deadceaee68b0b69c102f3.webp",
+      "max_distance": 0.12
+    },
+    "g345_gongsunzan_rescue": {
+      "region": [
+        0.35052083333333334,
+        0.7157407407407408,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/0b0f2cc6f8639f39ede6ff823b11ac1e332455cde6fc4d507f4c2f5224bc870e.webp",
+      "max_distance": 0.13
+    },
+    "g345_gongsunzan_selected": {
+      "region": [
+        0.0640625,
+        0.5074074074074074,
+        0.1625,
+        0.5444444444444444
+      ],
+      "template": "ui/f476e73b5cdfadd4850a29892bf4f6bd52d712f3c8b9aa90ad761211e76ec3f7.webp",
+      "max_distance": 0.13
+    },
+    "g345_gongsunzan_slash_response": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.665625,
+        0.7444444444444445
+      ],
+      "template": "ui/05f3e7f20da1d84205dd2561ba0aa4d2b8f1e3596fe97010b61276b5894790e4.webp",
+      "max_distance": 0.13
+    },
+    "g345_gongsunzan_visible": {
+      "region": [
+        0.07708333333333334,
+        0.25,
+        0.14635416666666667,
+        0.3648148148148148
+      ],
+      "template": "ui/c4f33026ce9243bd66971e084498337623a190de1f27e5a30804bf67e5748b65.webp",
+      "max_distance": 0.14
+    },
+    "g345_h4_fire_after_zhouchu_wine": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.14322916666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/8c79295eaf817a31ea39f757acf7dca6b3e0768a5f6af3f353df457ce0508815.webp",
+      "max_distance": 0.058
+    },
+    "g345_h4_fire_slash_obtained": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/6eb7ae1e32275a075d737619f56a9c4497833e3cde9e3fbb70cf03fe67ad4419.webp",
+      "max_distance": 0.058
+    },
+    "g345_h4_fire_slash_zhou_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.14322916666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/8c79295eaf817a31ea39f757acf7dca6b3e0768a5f6af3f353df457ce0508815.webp",
+      "max_distance": 0.058
+    },
+    "g345_h7_draw_confirm": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/cdf00d412c642e8dc85df22a04ae91cf9e6b0a6db2a3c930efd38385f461db44.webp",
+      "max_distance": 0.058
+    },
+    "g345_h7_draw_ready": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/e30c5270f41e7e6f24958ae8d8a7f91781809ec8c7eb457a454f0edd464a9ac6.webp",
+      "max_distance": 0.058
+    },
+    "g345_hq_lightning_discard_raised": {
+      "region": [
+        0.17552083333333332,
+        0.75,
+        0.24114583333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/733c854ce87978f399bdbe73eec69b004dc164702dfe678141bbe4a11063737b.webp",
+      "max_distance": 0.058
+    },
+    "g345_hq_lightning_discard_ready": {
+      "region": [
+        0.17552083333333332,
+        0.762962962962963,
+        0.24114583333333334,
+        0.8277777777777777
+      ],
+      "template": "ui/0bf4e869ff2c1c577e8082ff64e0db0f45788a1a64550f6559af5d7f33c73716.webp",
+      "max_distance": 0.058
+    },
+    "g345_hujinding_selected": {
+      "region": [
+        0.8859375,
+        0.5074074074074074,
+        0.9838541666666667,
+        0.5444444444444444
+      ],
+      "template": "ui/eb0bfb158b8786b0be2b3116e01c72cc450dc2bbcbc1a03b8d69cef1f9ca7a80.webp",
+      "max_distance": 0.13
+    },
+    "g345_hujinding_visible": {
+      "region": [
+        0.9036458333333334,
+        0.24722222222222223,
+        0.9666666666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/eea7e257a86620bf96d27a0ad035313a9c6e697395744bfd6a6b6c9a785f60b7.webp",
+      "max_distance": 0.12
+    },
+    "g345_huxiao_activate": {
+      "region": [
+        0.7802083333333333,
+        0.8361111111111111,
+        0.8552083333333333,
+        0.8981481481481481
+      ],
+      "template": "ui/cc53f8a2f181b19b637962dc171837258b3d7fe75508fe39a235429c0367f8ba.webp",
+      "max_distance": 0.1
+    },
+    "g345_huxiao_backwater": {
+      "region": [
+        0.590625,
+        0.6222222222222222,
+        0.7140625,
+        0.6796296296296296
+      ],
+      "template": "ui/12e3ff6ac7178eaf706bbc54a4b1c5102a6c63171f547e32a521eb9dba0703ea.webp",
+      "max_distance": 0.1
+    },
+    "g345_huxiao_backwater_target": {
+      "region": [
+        0.240625,
+        0.7157407407407408,
+        0.7546875,
+        0.7444444444444445
+      ],
+      "template": "ui/c857e27e7accb4ae1b59c1bc70180deb5629a4353ef5ae9dfe8e53324fc792ae.webp",
+      "max_distance": 0.13
+    },
+    "g345_huxiao_distance": {
+      "region": [
+        0.3067708333333333,
+        0.6222222222222222,
+        0.5338541666666666,
+        0.6796296296296296
+      ],
+      "template": "ui/4e588a4234d8d7adec1f25a0f4fa5a5d5de7df3955e33a5ad30c41f41b334eb4.webp",
+      "max_distance": 0.1
+    },
+    "g345_mvp": {
+      "region": [
+        0.5265625,
+        0.2111111111111111,
+        0.8911458333333333,
+        0.40370370370370373
+      ],
+      "template": "ui/e7834861a0acbae4d0a420305ff23b8cd420b2e18ad2984c717414703b0d0bc9.webp",
+      "max_distance": 0.135
+    },
+    "g345_s2_marked_slash_zhou_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.14322916666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/b045fd46085afc2a5a33649ab88ba7a0e861dd842b03c1ee7b2624e6097ece9a.webp",
+      "max_distance": 0.058
+    },
+    "g345_s2_snow_raised": {
+      "region": [
+        0.07708333333333334,
+        0.75,
+        0.14322916666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/99cefdc41f80ded5224d55005431b97bb60322728476829353b203eb1bee25d6.webp",
+      "max_distance": 0.058
+    },
+    "g345_s2_snow_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.14322916666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/a8eb5d8c0ee1bbf99ac3dc4c1309e14885c8ea12761d6513fe999b0fe61a0099.webp",
+      "max_distance": 0.058
+    },
+    "g345_s3_marked_slash_hu_ready": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/60b16acacb9b7f7a8485cf6a8b7129e220009265ae4857745504ba2d0ad3df1f.webp",
+      "max_distance": 0.058
+    },
+    "g345_s3_slash_mark_raised": {
+      "region": [
+        0.371875,
+        0.75,
+        0.4375,
+        0.8148148148148148
+      ],
+      "template": "ui/dc4ddb3743fc6e0acfbbc3fc7e06632f5819212e81b6d366cfcfe4a0101548ec.webp",
+      "max_distance": 0.058
+    },
+    "g345_s3_slash_mark_ready": {
+      "region": [
+        0.371875,
+        0.762962962962963,
+        0.4375,
+        0.8277777777777777
+      ],
+      "template": "ui/dfb2115ce9e0f3a30d35a6ac73a26284fc934af84205fdec1d325d67d98e03fb.webp",
+      "max_distance": 0.058
+    },
+    "g345_sa_lightning_mark_raised": {
+      "region": [
+        0.07708333333333334,
+        0.75,
+        0.14322916666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/29214d8a486d6f05b45310c936b44ea4dfdc9824b5c9ef61fdd52fb9f5480913.webp",
+      "max_distance": 0.058
+    },
+    "g345_sa_lightning_mark_ready": {
+      "region": [
+        0.07239583333333334,
+        0.7648148148148148,
+        0.16510416666666666,
+        0.8305555555555556
+      ],
+      "template": "ui/cf60bb0c70fa62703f4f707d927c3cd5ae6fa85216e5e0f66e46d084af358a55.webp",
+      "max_distance": 0.084
+    },
+    "g345_sa_lightning_marked_with_s3": {
+      "region": [
+        0.07708333333333334,
+        0.75,
+        0.14322916666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/d2d7bc2a182207d22b2a935064e29b29e3824584f9cf3d33e883f7eb4b6cb348.webp",
+      "max_distance": 0.058
+    },
+    "g345_sa_marked_slash_gong_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.14322916666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/1ad6d8152dacea4a94cfb03d4a3682dfa3d73af5ca14ea2de38685a3602ed1f5.webp",
+      "max_distance": 0.058
+    },
+    "g345_self_selected_borrow": {
+      "region": [
+        0.8802083333333334,
+        0.9555555555555556,
+        0.9822916666666667,
+        0.9925925925925926
+      ],
+      "template": "ui/225b70525c5661abdc71e5157cac4db7b7b0eeca80a4287188d8e3cb4cf3d664.webp",
+      "max_distance": 0.13
+    },
+    "g345_sk_borrow_raised": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/df5765727fbcf51989be6e1adcbb0f5ed5e146e0371ee1cdf78abf2459b28d56.webp",
+      "max_distance": 0.058
+    },
+    "g345_sk_borrow_raised_with_gong": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/3770f1174b653c9ad7e1f873f0f658026bd434d620575b7acc27f9cbd2bbd591.webp",
+      "max_distance": 0.058
+    },
+    "g345_sk_borrow_raised_with_two": {
+      "region": [
+        0.2734375,
+        0.75,
+        0.33958333333333335,
+        0.8148148148148148
+      ],
+      "template": "ui/04e55dbfa6251803e8b4dc5bda1572111b7893e4630a46550f6d1ad0d94c598e.webp",
+      "max_distance": 0.058
+    },
+    "g345_sk_borrow_ready": {
+      "region": [
+        0.2734375,
+        0.762962962962963,
+        0.33958333333333335,
+        0.8277777777777777
+      ],
+      "template": "ui/cbe7bae3a7a0de3bb7135b62609b633beb9930cd5404ee6664b61548a6d06c87.webp",
+      "max_distance": 0.058
+    },
+    "g345_snow_mark_three": {
+      "region": [
+        0.16875,
+        0.7157407407407408,
+        0.6802083333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/67013553a51dc6030ca1d0edafecbcf1d4f59228b886480078c6ad3353379015.webp",
+      "max_distance": 0.13
+    },
+    "g345_snow_mark_two": {
+      "region": [
+        0.16875,
+        0.7157407407407408,
+        0.6802083333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/d0b046773ad77552189a24ac478213ec1b576d6adfb9218f8154e03ea6cab9ad.webp",
+      "max_distance": 0.13
+    },
+    "g345_sq_borrow_raised": {
+      "region": [
+        0.07708333333333334,
+        0.75,
+        0.14322916666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/0a6853050453c2738d999aa44a470b0d45c989c3fbb960eff741561c854c9b3e.webp",
+      "max_distance": 0.058
+    },
+    "g345_sq_borrow_raised_with_hu": {
+      "region": [
+        0.07708333333333334,
+        0.75,
+        0.14322916666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/a8d9bf6bdb8357a20abfd78c4f09b90c14cbb73a11f37bc1262025b8502e06cb.webp",
+      "max_distance": 0.058
+    },
+    "g345_sq_borrow_raised_with_two": {
+      "region": [
+        0.07708333333333334,
+        0.75,
+        0.14322916666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/886f90da8e3cfd49b70b0839d201fd800d2187bc458787d3b221a32378be7627.webp",
+      "max_distance": 0.058
+    },
+    "g345_sq_borrow_restored": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.14322916666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/e9e2177898c9fcb451fc529f3ec33ad3648242e86014b2836880decdad2330f4.webp",
+      "max_distance": 0.058
+    },
+    "g345_sq_borrow_snow_raised": {
+      "region": [
+        0.17552083333333332,
+        0.75,
+        0.24114583333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/de06be5b770883a6d0e19a1e4940f923dc98ae1eed510c5bbc5430cc946c3e2a.webp",
+      "max_distance": 0.058
+    },
+    "g345_sq_borrow_snow_raised_with_all": {
+      "region": [
+        0.17552083333333332,
+        0.75,
+        0.24114583333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/66f1a3b197d4a51a64d882eaf360b29222f68f3642c3397c7cd011d184d9d980.webp",
+      "max_distance": 0.058
+    },
+    "g345_sq_borrow_snow_ready": {
+      "region": [
+        0.17552083333333332,
+        0.762962962962963,
+        0.24114583333333334,
+        0.8277777777777777
+      ],
+      "template": "ui/d9d221a095d9eb1987cf4a78e8c1eae8818f4bc1733e5797ab60fd788e66a1ce.webp",
+      "max_distance": 0.058
+    },
+    "g345_wuji_activate": {
+      "region": [
+        0.7802083333333333,
+        0.7472222222222222,
+        0.8536458333333333,
+        0.8101851851851852
+      ],
+      "template": "ui/225df0960be07fbf1d5d37e6eb47b3c3869c7b7262776a2bdb06e0131c18a06c.webp",
+      "max_distance": 0.1
+    },
+    "g345_wuji_prompt": {
+      "region": [
+        0.27708333333333335,
+        0.7157407407407408,
+        0.5192708333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/714c5064441fd43be4a42b6ccaf9b319c082cc8fe1e520753ed74ab08584f582.webp",
+      "max_distance": 0.13
+    },
+    "g345_zhouchu_borrow_response": {
+      "region": [
+        0.42083333333333334,
+        0.39814814814814814,
+        0.496875,
+        0.48148148148148145
+      ],
+      "template": "ui/26224c865fdca55fbb68cc91139e252fc8efc7efb9d5c444c4640f73f6417663.webp",
+      "max_distance": 0.12
+    },
+    "g345_zhouchu_borrow_selected": {
+      "region": [
+        0.4473958333333333,
+        0.3148148148148148,
+        0.5572916666666666,
+        0.3435185185185185
+      ],
+      "template": "ui/f130fbcb7045c9cb8138a403f3ca64b8abc863f04ac69d533492fd4df5833337.webp",
+      "max_distance": 0.13
+    },
+    "g345_zhouchu_dead": {
+      "region": [
+        0.46927083333333336,
+        0.07037037037037037,
+        0.5411458333333333,
+        0.3074074074074074
+      ],
+      "template": "ui/ef82ade94c788e2977f20c7cd5af7203b6789aa08af960944fb4a4f1c94bd0f0.webp",
+      "max_distance": 0.12
+    },
+    "g345_zhouchu_fire_slash_response": {
+      "region": [
+        0.45729166666666665,
+        0.4009259259259259,
+        0.5364583333333334,
+        0.47962962962962963
+      ],
+      "template": "ui/efc7bb0358eea22b5b8b3cb0edec1ee7105997341429d293ae3ac164897bc54e.webp",
+      "max_distance": 0.12
+    },
+    "g345_zhouchu_rescue": {
+      "region": [
+        0.3651041666666667,
+        0.7157407407407408,
+        0.6302083333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/fd1732718cc57e9920807cbd44941dca5acc5588bc06d83a0dee3f55cb5b2526.webp",
+      "max_distance": 0.13
+    },
+    "g345_zhouchu_selected": {
+      "region": [
+        0.4328125,
+        0.08611111111111111,
+        0.44114583333333335,
+        0.27870370370370373
+      ],
+      "template": "ui/42e85a303570d7bffaf63174f2234eb0b941178481f2d15c34410c2da00d2faf.webp",
+      "max_distance": 0.13
+    },
+    "g345_zhouchu_survived_by_wine": {
+      "region": [
+        0.44114583333333335,
+        0.21388888888888888,
+        0.4796875,
+        0.3333333333333333
+      ],
+      "template": "ui/8f7d5c3af4bb87d531c9588ad63972835de5b9b4c3549d90f290b28bed7ab7ea.webp",
+      "max_distance": 0.13
+    },
+    "g345_zhouchu_visible": {
+      "region": [
+        0.478125,
+        0.03148148148148148,
+        0.546875,
+        0.14629629629629629
+      ],
+      "template": "ui/883f2e1c98de90572bcf94d9bf0316e8edb912c32ea407a3a66c6978c74d48da.webp",
+      "max_distance": 0.13
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "huxiao_option_1252": {
+      "region": [
+        0.5979166666666667,
+        0.6157407407407407,
+        0.70625,
+        0.6833333333333333
+      ],
+      "green_button": 0.24
+    },
+    "huxiao_option_1594": {
+      "region": [
+        0.7760416666666666,
+        0.6157407407407407,
+        0.884375,
+        0.6833333333333333
+      ],
+      "green_button": 0.24
+    },
+    "double_sword_receiver_discard": {
+      "region": [
+        0.3067708333333333,
+        0.6185185185185185,
+        0.4427083333333333,
+        0.6824074074074075
+      ],
+      "green_button": 0.24
+    },
+    "double_sword_receiver_draw": {
+      "region": [
+        0.48489583333333336,
+        0.6185185185185185,
+        0.6963541666666667,
+        0.6824074074074075
+      ],
+      "green_button": 0.24
+    }
+  },
+  "actions": [
+    {
+      "label": "发动武继",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g345_wuji_activate",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_wuji_activate"
+      ],
+      "skip_if": [
+        [
+          "battle_nirvana_confirm",
+          "g345_wuji_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "橙色确认武继",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "g345_wuji_prompt"
+      ]
+    },
+    {
+      "label": "发动虎啸",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g345_huxiao_activate",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_huxiao_activate"
+      ],
+      "skip_if": [
+        [
+          "g345_huxiao_distance",
+          "g345_huxiao_backwater"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "虎啸选择背水",
+      "tap": [
+        0.6520833333333333,
+        0.6518518518518519
+      ],
+      "expect": [
+        "battle_countdown",
+        "huxiao_option_1252",
+        "huxiao_option_1594"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g345_huxiao_distance",
+        "g345_huxiao_backwater"
+      ]
+    },
+    {
+      "label": "背水选择正上周处",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.16666666666666666
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_huxiao_backwater_target"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g345_huxiao_backwater_target",
+          "g345_zhouchu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认背水火焰伤害打周处",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_huxiao_backwater_target",
+        "g345_zhouchu_selected"
+      ]
+    },
+    {
+      "label": "雪恨选择黑桃A闪电",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.11875,
+        0.86
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_snow_mark_two"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g345_snow_mark_two",
+          "g345_sa_lightning_mark_ready"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "雪恨选择黑桃A闪电",
+        "count": 4,
+        "slot": 1,
+        "card": "♠A闪电",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_sa_lightning_mark_ready"
+      ]
+    },
+    {
+      "label": "雪恨再选择黑桃3杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4046875,
+        0.86
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_snow_mark_two"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "雪恨再选择黑桃3杀",
+        "count": 4,
+        "slot": 1,
+        "card": "♠A闪电",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_sa_lightning_mark_raised",
+        "g345_s3_slash_mark_ready"
+      ]
+    },
+    {
+      "label": "确认展示黑桃A闪电和黑桃3杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_snow_mark_two"
+      ],
+      "auxiliary": [
+        "g345_sa_lightning_marked_with_s3",
+        "g345_s3_slash_mark_raised"
+      ]
+    },
+    {
+      "label": "背水选弃红桃Q闪电",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.20833333333333331,
+        0.86
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_backwater_discard_red"
+      ],
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "背水选弃红桃Q闪电",
+        "count": 4,
+        "slot": 2,
+        "card": "♥Q闪电",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_hq_lightning_discard_ready"
+      ]
+    },
+    {
+      "label": "确认背水弃红桃Q闪电",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_backwater_discard_red"
+      ],
+      "auxiliary": [
+        "g345_hq_lightning_discard_raised"
+      ]
+    },
+    {
+      "label": "拖黑桃3标记杀打右侧胡金定",
+      "timeout": 18,
+      "settle": 0.3,
+      "swipe": {
+        "start": [
+          0.3177083333333333,
+          0.8722222222222222
+        ],
+        "end": [
+          0.9296875,
+          0.36203703703703705
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_hujinding_visible"
+      ],
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "拖黑桃3标记杀打右侧胡金定",
+        "count": 3,
+        "slot": 3,
+        "card": "♠3杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_s3_marked_slash_hu_ready"
+      ]
+    },
+    {
+      "label": "选择胡金定提供的红桃7无中生有",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.3065104166666667,
+        0.86
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 13,
+        "label": "选择胡金定提供的红桃7无中生有",
+        "count": 3,
+        "slot": 3,
+        "card": "♥7无中生有",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_h7_draw_ready"
+      ]
+    },
+    {
+      "label": "确认使用红桃7无中生有",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g345_h7_draw_confirm"
+      ]
+    },
+    {
+      "label": "拖黑桃A闪电转化杀打左侧公孙瓒",
+      "timeout": 18,
+      "settle": 0.3,
+      "swipe": {
+        "start": [
+          0.12135416666666667,
+          0.8722222222222222
+        ],
+        "end": [
+          0.109375,
+          0.36203703703703705
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_gongsunzan_visible"
+      ],
+      "recorded_hand_slot": {
+        "step": 15,
+        "label": "拖黑桃A闪电转化杀打左侧公孙瓒",
+        "count": 4,
+        "slot": 1,
+        "card": "♠A闪电",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_sa_marked_slash_gong_ready"
+      ]
+    },
+    {
+      "label": "选择黑桃K借刀杀人",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.3065104166666667,
+        0.86
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 16,
+        "label": "选择黑桃K借刀杀人",
+        "count": 4,
+        "slot": 3,
+        "card": "♣K借刀杀人",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_sk_borrow_ready"
+      ]
+    },
+    {
+      "label": "借刀先选左侧公孙瓒",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.109375,
+        0.36203703703703705
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_borrow_two_roles"
+      ],
+      "skip_if": [
+        [
+          "g345_borrow_two_roles",
+          "g345_gongsunzan_selected",
+          "g345_sk_borrow_raised_with_gong"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g345_sk_borrow_raised"
+      ]
+    },
+    {
+      "label": "借刀再指定自己",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.8203703703703704
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_borrow_two_roles",
+        "g345_gongsunzan_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g345_gongsunzan_selected",
+          "g345_self_selected_borrow"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g345_sk_borrow_raised_with_gong"
+      ]
+    },
+    {
+      "label": "确认公孙瓒对自己出杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_gongsunzan_selected"
+      ],
+      "auxiliary": [
+        "g345_self_selected_borrow",
+        "g345_sk_borrow_raised_with_two"
+      ]
+    },
+    {
+      "label": "雌雄双股剑选择令对手摸1张牌",
+      "tap": [
+        0.590625,
+        0.6509259259259259
+      ],
+      "expect": [
+        "double_sword_receiver_discard",
+        "double_sword_receiver_draw"
+      ],
+      "auxiliary": [
+        "g345_double_sword_prompt",
+        "g345_double_sword_gongsunzan_draw"
+      ],
+      "timeout": 14,
+      "settle": 0
+    },
+    {
+      "label": "取消出闪，承受公孙瓒的杀",
+      "timeout": 28,
+      "settle": 0.3,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_gongsunzan_slash_response",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g345_snow_mark_three",
+          "g345_d2_snow_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g345_d2_jink_auto_raised"
+      ]
+    },
+    {
+      "label": "雪恨选择方块2闪",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.3065104166666667,
+        0.86
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_snow_mark_three"
+      ],
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "雪恨选择方块2闪",
+        "count": 3,
+        "slot": 3,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_d2_snow_ready"
+      ]
+    },
+    {
+      "label": "雪恨选择黑桃Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.20833333333333331,
+        0.86
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_snow_mark_three"
+      ],
+      "recorded_hand_slot": {
+        "step": 23,
+        "label": "雪恨选择黑桃Q借刀杀人",
+        "count": 3,
+        "slot": 2,
+        "card": "♣Q借刀杀人",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_d2_snow_raised",
+        "g345_sq_borrow_snow_ready"
+      ]
+    },
+    {
+      "label": "雪恨选择黑桃2杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.11015625,
+        0.86
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_snow_mark_three"
+      ],
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "雪恨选择黑桃2杀",
+        "count": 3,
+        "slot": 1,
+        "card": "♠2杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_sq_borrow_snow_raised",
+        "g345_s2_snow_ready"
+      ]
+    },
+    {
+      "label": "确认展示黑桃2杀、黑桃Q借刀杀人、方块2闪",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_snow_mark_three"
+      ],
+      "auxiliary": [
+        "g345_s2_snow_raised",
+        "g345_sq_borrow_snow_raised_with_all",
+        "g345_d2_snow_raised_with_all"
+      ]
+    },
+    {
+      "label": "拖黑桃2标记杀打周处，触发仁王盾",
+      "timeout": 18,
+      "settle": 0.3,
+      "swipe": {
+        "start": [
+          0.12135416666666667,
+          0.8722222222222222
+        ],
+        "end": [
+          0.5,
+          0.16666666666666666
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_zhouchu_visible"
+      ],
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "拖黑桃2标记杀打周处，触发仁王盾",
+        "count": 3,
+        "slot": 1,
+        "card": "♠2杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_s2_marked_slash_zhou_ready"
+      ]
+    },
+    {
+      "label": "拖方块2闪转化杀打周处",
+      "timeout": 18,
+      "settle": 0.3,
+      "swipe": {
+        "start": [
+          0.21927083333333333,
+          0.8722222222222222
+        ],
+        "end": [
+          0.5,
+          0.16666666666666666
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_zhouchu_visible"
+      ],
+      "recorded_hand_slot": {
+        "step": 27,
+        "label": "拖方块2闪转化杀打周处",
+        "count": 3,
+        "slot": 2,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_d2_marked_slash_zhou_ready",
+        "g345_h4_fire_slash_obtained"
+      ]
+    },
+    {
+      "label": "选择已恢复为锦囊的黑桃Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.11015625,
+        0.86
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 28,
+        "label": "选择已恢复为锦囊的黑桃Q借刀杀人",
+        "count": 3,
+        "slot": 1,
+        "card": "♣Q借刀杀人",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_sq_borrow_restored"
+      ]
+    },
+    {
+      "label": "借刀先选右侧胡金定",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.36203703703703705
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_borrow_two_roles"
+      ],
+      "skip_if": [
+        [
+          "g345_borrow_two_roles",
+          "g345_hujinding_selected",
+          "g345_sq_borrow_raised_with_hu"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g345_sq_borrow_raised"
+      ]
+    },
+    {
+      "label": "借刀再选正上周处",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.5,
+        0.16666666666666666
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_borrow_two_roles",
+        "g345_hujinding_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g345_hujinding_selected",
+          "g345_zhouchu_borrow_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g345_sq_borrow_raised_with_hu"
+      ]
+    },
+    {
+      "label": "确认胡金定借刀杀周处",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g345_hujinding_selected",
+        "g345_zhouchu_borrow_selected"
+      ],
+      "auxiliary": [
+        "g345_sq_borrow_raised_with_two"
+      ]
+    },
+    {
+      "label": "取消周处第一次濒死救援，等他自行用酒",
+      "timeout": 28,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_zhouchu_rescue",
+        "g345_zhouchu_borrow_response",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g345_h4_fire_after_zhouchu_wine",
+          "g345_zhouchu_survived_by_wine"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拖红桃4火杀击杀周处",
+      "timeout": 18,
+      "settle": 0.3,
+      "swipe": {
+        "start": [
+          0.12135416666666667,
+          0.8722222222222222
+        ],
+        "end": [
+          0.5,
+          0.16666666666666666
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_zhouchu_visible",
+        "g345_zhouchu_survived_by_wine"
+      ],
+      "recorded_hand_slot": {
+        "step": 33,
+        "label": "拖红桃4火杀击杀周处",
+        "count": 2,
+        "slot": 1,
+        "card": "♥4火杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_h4_fire_slash_zhou_ready"
+      ]
+    },
+    {
+      "label": "取消火杀后周处的濒死救援",
+      "timeout": 28,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_zhouchu_rescue",
+        "g345_zhouchu_fire_slash_response",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g345_zhouchu_dead",
+          "battle_idle",
+          "g345_da_duel_after_zhouchu"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拖方块A决斗击杀公孙瓒",
+      "timeout": 18,
+      "settle": 0.3,
+      "swipe": {
+        "start": [
+          0.3177083333333333,
+          0.8722222222222222
+        ],
+        "end": [
+          0.109375,
+          0.36203703703703705
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g345_gongsunzan_visible"
+      ],
+      "recorded_hand_slot": {
+        "step": 35,
+        "label": "拖方块A决斗击杀公孙瓒",
+        "count": 4,
+        "slot": 3,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g345_da_duel_gong_ready",
+        "g345_zhouchu_dead"
+      ]
+    },
+    {
+      "label": "取消公孙瓒濒死救援",
+      "timeout": 28,
+      "settle": 0.3,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g345_gongsunzan_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g345_gongsunzan_dead",
+          "g345_zhouchu_dead"
+        ],
+        [
+          "g345_mvp"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g345_zhouchu_dead"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

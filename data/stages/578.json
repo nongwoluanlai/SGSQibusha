@@ -1,0 +1,626 @@
+{
+  "stage": 578,
+  "title": "立嫡宜长",
+  "source": "ext_v270",
+  "status": "replay_ready",
+  "skills": [
+    "雅俊",
+    "尊嫡"
+  ],
+  "requires_manual": false,
+  "max_attempts": 1,
+  "locators": {
+    "ext578_yajun_prompt": {
+      "region": [
+        0.2875,
+        0.711111,
+        0.7125,
+        0.742222
+      ],
+      "template": "ui/ext578/yajun_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext578_pindian_hint": {
+      "region": [
+        0.2625,
+        0.677778,
+        0.7375,
+        0.711111
+      ],
+      "template": "ui/ext578/yajun_pindian_hint.png",
+      "max_distance": 0.14
+    },
+    "ext578_pindian_confirm": {
+      "region": [
+        0.44375,
+        0.553333,
+        0.55625,
+        0.624444
+      ],
+      "template": "ui/ext578/pindian_confirm_green.png",
+      "max_distance": 0.1
+    },
+    "ext578_zundi_btn": {
+      "region": [
+        0.77,
+        0.833333,
+        0.8425,
+        0.893333
+      ],
+      "template": "ui/ext578/zundi_btn.png",
+      "max_distance": 0.14
+    },
+    "ext578_songwei_confirm": {
+      "region": [
+        0.44375,
+        0.538889,
+        0.55625,
+        0.605556
+      ],
+      "template": "ui/ext578/songwei_confirm.png",
+      "max_distance": 0.12
+    },
+    "ext578_songwei_prompt": {
+      "region": [
+        0.328125,
+        0.631111,
+        0.671875,
+        0.664444
+      ],
+      "template": "ui/ext578/songwei_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext578_huogong_prompt": {
+      "region": [
+        0.33,
+        0.711111,
+        0.7125,
+        0.742222
+      ],
+      "template": "ui/ext578/huogong_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext578_snatch_wuzhong": {
+      "region": [
+        0.09125,
+        0.25,
+        0.175,
+        0.457778
+      ],
+      "template": "ui/ext578/snatch_wuzhong.png",
+      "max_distance": 0.14
+    },
+    "ext578_nanman_ready": {
+      "hand_template": "ui/ext578/card_c7_nanman.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_wuxie_ready": {
+      "hand_template": "ui/ext578/card_sJ_wuxie.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_huogong_ready": {
+      "hand_template": "ui/ext578/card_h2_huogong.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_chitu_ready": {
+      "hand_template": "ui/ext578/card_h5_chitu.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_horse_ready": {
+      "hand_template": "ui/ext578/card_dK_horse.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_snatch_ready": {
+      "hand_template": "ui/ext578/card_d3_snatch.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_jiedao_ready": {
+      "hand_template": "ui/ext578/card_cK_jiedao.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_wuzhong_ready": {
+      "hand_template": "ui/ext578/card_h7_wuzhong.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.068
+    },
+    "ext578_thunder_ready": {
+      "hand_template": "ui/ext578/card_s4_thunder.png",
+      "hand_state": "ready",
+      "rank_distance": 0.085,
+      "face_distance": 0.068
+    }
+  },
+  "actions": [
+    {
+      "label": "雅俊选择拼点目标曹植",
+      "expect": [
+        "battle_disabled_confirm",
+        "ext578_yajun_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "ext578_yajun_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.25,
+      "timeout": 18.0
+    },
+    {
+      "label": "确认发动雅俊与曹植拼点",
+      "expect": [
+        "battle_active_confirm",
+        "ext578_yajun_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "雅俊拼点选择梅花A诸葛连弩故意输",
+      "expect": [
+        "ext578_pindian_hint"
+      ],
+      "unless": [
+        "ext578_pindian_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext578_pindian_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.405729,
+        0.874444
+      ],
+      "settle": 0.4,
+      "timeout": 15.0
+    },
+    {
+      "label": "雅俊拼点确认打出连弩",
+      "expect": [
+        "ext578_pindian_confirm"
+      ],
+      "tap": "ext578_pindian_confirm",
+      "settle": 0.8
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "expect": [
+        "battle_idle",
+        "ext578_nanman_ready"
+      ],
+      "tap": "ext578_nanman_ready",
+      "settle": 0.25,
+      "timeout": 18.0
+    },
+    {
+      "label": "确认打出南蛮入侵",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_nanman_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "第1次无懈询问取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "ext578_zundi_btn"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.7,
+      "timeout": 15.0
+    },
+    {
+      "label": "第2次无懈询问取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "ext578_zundi_btn"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.7,
+      "timeout": 15.0
+    },
+    {
+      "label": "点击右下角尊嫡技能",
+      "expect": [
+        "battle_idle",
+        "ext578_zundi_btn"
+      ],
+      "tap": "ext578_zundi_btn",
+      "settle": 0.35,
+      "timeout": 18.0
+    },
+    {
+      "label": "尊嫡弃置黑桃J无懈可击",
+      "expect": [
+        "battle_countdown",
+        "ext578_wuxie_ready"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext578_wuxie_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "尊嫡选择目标崔琰自己",
+      "expect": [
+        "battle_countdown"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_wuxie_ready"
+      ],
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.3
+    },
+    {
+      "label": "确认发动尊嫡黑判",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_wuxie_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "判定层内嵌颂威点击确定",
+      "expect": [
+        "ext578_songwei_prompt",
+        "ext578_songwei_confirm"
+      ],
+      "tap": "ext578_songwei_confirm",
+      "settle": 0.7,
+      "timeout": 15.0
+    },
+    {
+      "label": "选择红桃2火攻",
+      "expect": [
+        "battle_idle",
+        "ext578_huogong_ready"
+      ],
+      "tap": "ext578_huogong_ready",
+      "settle": 0.25,
+      "timeout": 18.0
+    },
+    {
+      "label": "火攻选择目标曹植",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_huogong_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "确认对曹植使用火攻",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_huogong_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5
+    },
+    {
+      "label": "火攻弃置红桃5赤兔",
+      "expect": [
+        "ext578_huogong_prompt",
+        "ext578_chitu_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "ext578_huogong_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "ext578_chitu_ready",
+      "settle": 0.25,
+      "timeout": 15.0
+    },
+    {
+      "label": "确认火攻弃红桃5赤兔烧藤甲",
+      "expect": [
+        "battle_active_confirm",
+        "ext578_huogong_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.7
+    },
+    {
+      "label": "选择方块K紫骍",
+      "expect": [
+        "battle_idle",
+        "ext578_horse_ready"
+      ],
+      "tap": "ext578_horse_ready",
+      "settle": 0.25,
+      "timeout": 18.0
+    },
+    {
+      "label": "确认装备紫骍",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_horse_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "选择方块3顺手牵羊",
+      "expect": [
+        "battle_idle",
+        "ext578_snatch_ready"
+      ],
+      "tap": "ext578_snatch_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "顺手选择目标曹植",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_snatch_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "确认对曹植顺手牵羊",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_snatch_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "顺手弹窗上排拿取无中生有",
+      "expect": [
+        "ext578_snatch_wuzhong"
+      ],
+      "tap": "ext578_snatch_wuzhong",
+      "settle": 0.6
+    },
+    {
+      "label": "选择梅花K借刀杀人",
+      "expect": [
+        "battle_idle",
+        "ext578_jiedao_ready"
+      ],
+      "tap": "ext578_jiedao_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "借刀先选曹丕",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_jiedao_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.924375,
+        0.357778
+      ],
+      "settle": 0.3
+    },
+    {
+      "label": "借刀再选杀目标曹植",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_jiedao_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.3
+    },
+    {
+      "label": "确认借刀曹丕火杀曹植",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_jiedao_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.8
+    },
+    {
+      "label": "曹植第一次濒死取消求桃",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "ext578_wuzhong_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 25.0
+    },
+    {
+      "label": "选择红桃7无中生有",
+      "expect": [
+        "battle_idle",
+        "ext578_wuzhong_ready"
+      ],
+      "tap": "ext578_wuzhong_ready",
+      "settle": 0.25,
+      "timeout": 22.0
+    },
+    {
+      "label": "确认打出无中生有",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext578_wuzhong_ready"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "选择黑桃雷杀",
+      "expect": [
+        "battle_idle",
+        "ext578_thunder_ready"
+      ],
+      "tap": "ext578_thunder_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "雷杀选择目标曹植",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "确认雷杀斩杀曹植",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "曹植终结濒死取消求桃",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.5,
+      "timeout": 20.0
+    }
+  ]
+}

@@ -1,0 +1,1254 @@
+{
+  "stage": 186,
+  "title": "屯兵御敌",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=6",
+  "locators": {
+    "g186_cao_death_mark": {
+      "region": [
+        0.46822916666666664,
+        0.11296296296296296,
+        0.5348958333333333,
+        0.24722222222222223
+      ],
+      "template": "ui/d8836372cea9a39d3e35b1930cb385ecd8d3be4bef05386fb7f65f04e808ddaf.webp",
+      "max_distance": 0.08
+    },
+    "g186_cao_dying_prompt": {
+      "region": [
+        0.353125,
+        0.7138888888888889,
+        0.6505208333333333,
+        0.7379629629629629
+      ],
+      "template": "ui/6978807b1a90e57e72c3f26f69eb3698d32bab2e0ce4f53ebc3ed88c0568dead.webp",
+      "max_distance": 0.105
+    },
+    "g186_cao_no_lion_equipment_phase_prompt": {
+      "region": [
+        0.4817708333333333,
+        0.2861111111111111,
+        0.5557291666666667,
+        0.3287037037037037
+      ],
+      "template": "ui/5342f877f651f9a8b1bea921fc9d289dbc7ee96129115cc3f7be55826bc1f01e.webp",
+      "max_distance": 0.095
+    },
+    "g186_cao_selected_glow": {
+      "region": [
+        0.4322916666666667,
+        0.10185185185185185,
+        0.43697916666666664,
+        0.25
+      ],
+      "selected_glow": 0.14
+    },
+    "g186_convert_d4_raised_slot_selected": {
+      "region": [
+        0.2682291666666667,
+        0.7444444444444445,
+        0.321875,
+        0.7907407407407407
+      ],
+      "template": "ui/eb25f783f599181b26556b14c2f86b2e5a2e6551c36888c15a2ce60a7b15aada.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_convert_d4_ready_slot_available": {
+      "region": [
+        0.2682291666666667,
+        0.7620370370370371,
+        0.321875,
+        0.8111111111111111
+      ],
+      "template": "ui/13942e494ac8d32e0e678946c9043875f1c26b94ec192098d99bd6e3af72d016.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "pick_d4_jink_for_spear.png"
+      }
+    },
+    "g186_convert_d8_raised_slot_selected": {
+      "region": [
+        0.36614583333333334,
+        0.7444444444444445,
+        0.4197916666666667,
+        0.7907407407407407
+      ],
+      "template": "ui/d45181653aa181b16e53509131f69468ac08b4b3a2f27bd00ba6226548b352ca.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 5
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "submit_converted_slash.png"
+      }
+    },
+    "g186_convert_d8_ready_slot_available": {
+      "region": [
+        0.36614583333333334,
+        0.7620370370370371,
+        0.4197916666666667,
+        0.8111111111111111
+      ],
+      "template": "ui/8eb81f2d5838a292756a60fb0ccb21a7a311bf01941e333a7fc579936563cfbf.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 5
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "pick_d8_jink_for_spear.png"
+      }
+    },
+    "g186_danshou_first_prompt": {
+      "region": [
+        0.2755208333333333,
+        0.7129629629629629,
+        0.7083333333333334,
+        0.7379629629629629
+      ],
+      "template": "ui/1f2f9340537fd1d3e869565c9e7eb3d9ce6a16882f158e90ab5b3256333eb2d3.webp",
+      "max_distance": 0.115
+    },
+    "g186_danshou_first_prompt_live0614c": {
+      "region": [
+        0.3,
+        0.7157407407407408,
+        0.703125,
+        0.7472222222222222
+      ],
+      "template": "ui/358aca5dbe53412423e9a1e7be072dee9fb74bdb7e8f1c6a5fe261f70ca0bf22.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "186_1_03.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g186_danshou_first_prompt_step2_0231": {
+      "region": [
+        0.3015625,
+        0.7166666666666667,
+        0.5963541666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/ea0bfec7f6e748850f6a8743f72e6ba2d9a2facc3c2e42ea24a369ce5ff320cf.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "186_1_03.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g186_danshou_panel_title": {
+      "region": [
+        0.45989583333333334,
+        0.1574074074074074,
+        0.534375,
+        0.21481481481481482
+      ],
+      "template": "ui/df25508c37852b90671f38d8a61f4300558c275ce53aba0e43b68a3b23838b14.webp",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "186_1_04.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g186_danshou_second_prompt": {
+      "region": [
+        0.28177083333333336,
+        0.7129629629629629,
+        0.7125,
+        0.737037037037037
+      ],
+      "template": "ui/9c2db5ac4e28e081f124a14d48e54bb14bae75d9e51fc877ce34b2d5575705c4.webp",
+      "max_distance": 0.115
+    },
+    "g186_danshou_skill_ready": {
+      "region": [
+        0.8046875,
+        0.8666666666666667,
+        0.8427083333333333,
+        0.9120370370370371
+      ],
+      "template": "ui/d4ac6bf7224472c93be3ee53d1d419384d79fa5d4434e663037f643a30283ebe.webp",
+      "max_distance": 0.1
+    },
+    "g186_danshou_third_prompt": {
+      "region": [
+        0.26614583333333336,
+        0.7129629629629629,
+        0.71875,
+        0.737037037037037
+      ],
+      "template": "ui/0ffa43710ad8f3fe96439214c89312c04295273ef8fe49c48a69c57bf31cd648.webp",
+      "max_distance": 0.11
+    },
+    "g186_diamond_a_duel_after_equipping_phase_prompt": {
+      "region": [
+        0.4640625,
+        0.7620370370370371,
+        0.5177083333333333,
+        0.8111111111111111
+      ],
+      "template": "ui/be71598fc1cf86ff2ee3e9ff544a0a9e18c059385226d5df6bd0a4587c711e53.webp",
+      "max_distance": 0.078
+    },
+    "g186_diamond_a_duel_before_first_slot_available": {
+      "region": [
+        0.5322916666666667,
+        0.7620370370370371,
+        0.5859375,
+        0.8111111111111111
+      ],
+      "template": "ui/4b42fcd9ff454a53bcc8861d5e98a528b088561be65af6f79f9f740bd5d49dcb.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 7,
+        "count": 8
+      },
+      "recorded_slot_selected": false
+    },
+    "g186_diamond_a_duel_first_raised_slot_selected": {
+      "region": [
+        0.5322916666666667,
+        0.7444444444444445,
+        0.5859375,
+        0.7907407407407407
+      ],
+      "template": "ui/40e11f30dd1baed7731b485a52963de857e522d28b6fa9ddd3b713f499e2645a.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 7,
+        "count": 8
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_duel_after_spear_slot_three_phase_prompt": {
+      "region": [
+        0.2682291666666667,
+        0.7620370370370371,
+        0.321875,
+        0.8111111111111111
+      ],
+      "template": "ui/dc9186e45abc9d702f6b0d9789c7e528ee3d67a1f5a790d53ff38e3dfcf96ece.webp",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "start_danshou_third.png"
+      }
+    },
+    "g186_duel_last_raised_slot_selected": {
+      "region": [
+        0.07239583333333334,
+        0.7444444444444445,
+        0.12604166666666666,
+        0.7907407407407407
+      ],
+      "template": "ui/414f93c360f346e852b6382fcc2545f6c92bbd961500ee584f6296817f80c2bc.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_duel_last_ready_slot_available": {
+      "region": [
+        0.07239583333333334,
+        0.7620370370370371,
+        0.12604166666666666,
+        0.8111111111111111
+      ],
+      "template": "ui/9a6880be6e8826cc4f84f0ffd7bebfc4bff63d8795d90fb93bad69979d8257bd.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "pick_last_diamond_a_duel.png"
+      }
+    },
+    "g186_duel_returned_slot_six_phase_prompt": {
+      "region": [
+        0.5619791666666667,
+        0.7620370370370371,
+        0.615625,
+        0.8111111111111111
+      ],
+      "template": "ui/125f66af5f17da18afc94bc5ee09208bf9fd72c0ab1ba8b128cfd903e99022d3.webp",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "186_1_11.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g186_equipped_spear_cost_raised_phase_prompt": {
+      "region": [
+        0.3723958333333333,
+        0.8287037037037037,
+        0.43802083333333336,
+        0.8842592592592593
+      ],
+      "template": "ui/acc2eca6df64c4d19f4de333233cabf6ec996df679f455ca008d2c2b214f41d2.webp",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "submit_third_danshou.png"
+      }
+    },
+    "g186_equipped_spear_cost_ready_phase_prompt": {
+      "region": [
+        0.3723958333333333,
+        0.8472222222222222,
+        0.43802083333333336,
+        0.9027777777777778
+      ],
+      "template": "ui/27fbd4f900f333d3218fd15b5de4c12209c6b2705882265bfb03f9a4f096348a.webp",
+      "max_distance": 0.078
+    },
+    "g186_first_cost_d6_raised_live0614c": {
+      "region": [
+        0.340625,
+        0.7444444444444445,
+        0.4359375,
+        0.8379629629629629
+      ],
+      "template": "ui/cfc0c408f41191c54e3ea5eb3144a3dab3d6ab6c52ff4e97fd100aaefb180a9d.webp",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 9
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_first_cost_d6_raised_slot_selected": {
+      "region": [
+        0.340625,
+        0.7444444444444445,
+        0.39427083333333335,
+        0.7907407407407407
+      ],
+      "template": "ui/f12a118ca5e0289b8d5d0afb5c481597eacbfac49b5a445125316052b607bfeb.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 9
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_first_cost_d6_ready_slot_available": {
+      "video_compatible": true,
+      "hand_template": "ui/15e2ad35b22af9c6159d4204b57e26c96bbc0a9eee6022d14619b10d4d0aca66.webp",
+      "hand_state": "ready",
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 9
+      },
+      "slot_hint": 654
+    },
+    "g186_lion_equipped_card": {
+      "region": [
+        0.22864583333333333,
+        0.4842592592592593,
+        0.30833333333333335,
+        0.5685185185185185
+      ],
+      "template": "ui/862e71b497bac2307b054e25e9cad690fbbeab443f1c89f7b493235fc6e40460.webp",
+      "max_distance": 0.108
+    },
+    "g186_lion_fixture_in_cao_equipment_phase_prompt": {
+      "region": [
+        0.4786458333333333,
+        0.2851851851851852,
+        0.546875,
+        0.31296296296296294
+      ],
+      "template": "ui/eb3f758186b9b2f3fddb3d786ec85261251cd79f46c8cf60b0522c09bc91f452.webp",
+      "max_distance": 0.106
+    },
+    "g186_player_play_phase_prompt": {
+      "region": [
+        0.3770833333333333,
+        0.7166666666666667,
+        0.584375,
+        0.7444444444444445
+      ],
+      "template": "ui/248cd36b635818e9da02936a14e45aba683daa41340fe4934005b2789d7f49d8.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "start_spear_conversion.png"
+      }
+    },
+    "g186_second_cost_d5_raised_slot_selected": {
+      "region": [
+        0.340625,
+        0.7444444444444445,
+        0.39427083333333335,
+        0.7907407407407407
+      ],
+      "template": "ui/32cf9a4045b28e135efed40b26d52aa676b3603e9519d6fb18e319bdb0d7e1b6.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 7
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_second_cost_d5_ready_slot_available": {
+      "region": [
+        0.340625,
+        0.7620370370370371,
+        0.39427083333333335,
+        0.8111111111111111
+      ],
+      "template": "ui/fdee19c4ba9cb052ff95286f24a92fb425361eabde4a971a6101f2897a0582f4.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 7
+      },
+      "recorded_slot_selected": false
+    },
+    "g186_second_cost_d7_raised_slot_selected": {
+      "region": [
+        0.43020833333333336,
+        0.7444444444444445,
+        0.48385416666666664,
+        0.7907407407407407
+      ],
+      "template": "ui/g186_d7_raised_new.png",
+      "max_distance": 0.09,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 7
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_second_cost_d7_ready_slot_available": {
+      "region": [
+        0.43020833333333336,
+        0.7620370370370371,
+        0.4838541666666667,
+        0.8111111111111111
+      ],
+      "template": "ui/f594e1a5e2781b936c7885de086ab87bc3883ec39c3993b1692f056cf9acd2b8.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 7
+      },
+      "recorded_slot_selected": false
+    },
+    "g186_serpent_spear_skill_ready": {
+      "region": [
+        0.8046875,
+        0.7703703703703704,
+        0.8427083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/d66a1b3b72fbb9cf55ead50c01a6e189f7897ed17ebb3e9269b166c90c89fb8c.webp",
+      "max_distance": 0.073,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "start_spear_conversion.png"
+      }
+    },
+    "g186_spear_convert_prompt": {
+      "region": [
+        0.32708333333333334,
+        0.7129629629629629,
+        0.6755208333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/877fee8ed665e604c1d629b3259d0900f8355669b5927ccacfb7dab4e370ae48.webp",
+      "max_distance": 0.1
+    },
+    "g186_spear_hand_before_second_phase_prompt": {
+      "region": [
+        0.6052083333333333,
+        0.762962962962963,
+        0.6588541666666666,
+        0.812037037037037
+      ],
+      "template": "ui/g186_spear_new.png",
+      "max_distance": 0.09
+    },
+    "g186_spear_spade_q_raised_slot_selected": {
+      "region": [
+        0.4640625,
+        0.7444444444444445,
+        0.5177083333333333,
+        0.7907407407407407
+      ],
+      "template": "ui/2ccf7666a9b0ecc8af1dc8a7fa3e7d9fe5fd5712faa4399cb79ecc62a6b99641.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 6
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_spear_spade_q_ready_slot_available": {
+      "region": [
+        0.4640625,
+        0.7620370370370371,
+        0.5177083333333333,
+        0.8111111111111111
+      ],
+      "template": "ui/21c8b740e3b91ed41203d5653246ad0e110af5114f99708578c5ed058b168be2.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 6
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "pick_spade_q_spear.png"
+      }
+    },
+    "g186_spear_use_equipment_prompt": {
+      "region": [
+        0.34479166666666666,
+        0.7092592592592593,
+        0.6630208333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/d14ec2691a15e95c5637ebad36e3ad22d5d69cfbb834ab59836db970359b0c5b.webp",
+      "max_distance": 0.115
+    },
+    "g186_third_cost_d2_raised_slot_selected": {
+      "region": [
+        0.07239583333333334,
+        0.7444444444444445,
+        0.12604166666666666,
+        0.7907407407407407
+      ],
+      "template": "ui/2ab8b165c619b61a1720fb3b8c5274d9c863bd86466a5a7995594c44dd7bf1fd.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g186_third_cost_d2_ready_slot_available": {
+      "region": [
+        0.07239583333333334,
+        0.7620370370370371,
+        0.12604166666666666,
+        0.8111111111111111
+      ],
+      "template": "ui/a90e045d0b2bb5a68798f73c83a1e9ed6cd5b936481f88b10ed4c84f358c3132.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "pick_d2_jink_for_third.png"
+      }
+    },
+    "g186_third_cost_d3_raised_slot_selected": {
+      "region": [
+        0.1703125,
+        0.7444444444444445,
+        0.22395833333333334,
+        0.7907407407407407
+      ],
+      "template": "ui/4c70ef2f76e54bb5cffba78627e8621c808bb6dc451e349583ba1f96aa4638cb.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "submit_third_danshou.png"
+      }
+    },
+    "g186_third_cost_d3_ready_slot_available": {
+      "region": [
+        0.1703125,
+        0.7620370370370371,
+        0.22395833333333334,
+        0.8111111111111111
+      ],
+      "template": "ui/ae541f7c0bda0bb37ebf2feeb40cecda5f3d77a0528b0fdd55de82bdd9c0d8e9.webp",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "pick_d3_jink_for_third.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_112101_ee5942",
+        "frame": "decline_dying_cao.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "曹操仍装备白银狮子时点第一次胆守",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g186_danshou_skill_ready",
+      "expect": [
+        "g186_player_play_phase_prompt",
+        "battle_idle",
+        "g186_danshou_skill_ready",
+        "g186_lion_fixture_in_cao_equipment_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_first_prompt",
+          "g186_cao_selected_glow",
+          "g186_first_cost_d6_ready_slot_available"
+        ],
+        [
+          "g186_danshou_first_prompt_step2_0231",
+          "g186_cao_selected_glow",
+          "g186_first_cost_d6_ready_slot_available"
+        ],
+        [
+          "g186_danshou_first_prompt_live0614c",
+          "g186_cao_selected_glow",
+          "g186_first_cost_d6_ready_slot_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块6闪作为第一次胆守代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.37395833333333334,
+        0.875
+      ],
+      "expect": [
+        "g186_danshou_first_prompt",
+        "g186_first_cost_d6_ready_slot_available",
+        "battle_disabled_confirm",
+        "g186_cao_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "g186_danshou_first_prompt_step2_0231",
+          "g186_first_cost_d6_ready_slot_available",
+          "battle_disabled_confirm",
+          "g186_cao_selected_glow"
+        ],
+        [
+          "g186_danshou_first_prompt_live0614c",
+          "g186_first_cost_d6_ready_slot_available",
+          "battle_disabled_confirm",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_first_prompt",
+          "g186_first_cost_d6_raised_slot_selected",
+          "battle_active_confirm",
+          "g186_cao_selected_glow"
+        ],
+        [
+          "g186_danshou_first_prompt_step2_0231",
+          "g186_first_cost_d6_raised_live0614c",
+          "battle_active_confirm",
+          "g186_cao_selected_glow"
+        ],
+        [
+          "g186_danshou_first_prompt_live0614c",
+          "g186_first_cost_d6_raised_live0614c",
+          "battle_active_confirm",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 2,
+        "label": "选择方块6闪作为第一次胆守代价",
+        "count": 9,
+        "slot": 5,
+        "card": "方块6闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "compact",
+        "players": 2
+      }
+    },
+    {
+      "label": "向正上曹操提交第一次胆守",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_danshou_first_prompt",
+        "g186_first_cost_d6_raised_slot_selected",
+        "battle_active_confirm",
+        "g186_cao_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "g186_danshou_first_prompt_step2_0231",
+          "g186_first_cost_d6_raised_live0614c",
+          "battle_active_confirm",
+          "g186_cao_selected_glow"
+        ],
+        [
+          "g186_danshou_first_prompt_live0614c",
+          "g186_first_cost_d6_raised_live0614c",
+          "battle_active_confirm",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "点曹操装备区梅花A白银狮子",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g186_lion_equipped_card",
+      "expect": [
+        "g186_danshou_panel_title",
+        "g186_lion_equipped_card"
+      ]
+    },
+    {
+      "label": "选本局第一次方块A决斗",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.56875,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "g186_player_play_phase_prompt",
+        "g186_diamond_a_duel_before_first_slot_available"
+      ],
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "选本局第一次方块A决斗",
+        "count": 8,
+        "slot": 7,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "compact",
+        "players": 2
+      },
+      "auxiliary": [
+        "g186_cao_no_lion_equipment_phase_prompt"
+      ]
+    },
+    {
+      "label": "对已自动选中的曹操提交第一次决斗",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_diamond_a_duel_first_raised_slot_selected",
+        "g186_cao_selected_glow",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "第一轮决斗后发动第二次胆守",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g186_danshou_skill_ready",
+      "expect": [
+        "battle_idle",
+        "g186_player_play_phase_prompt",
+        "g186_danshou_skill_ready",
+        "g186_spear_hand_before_second_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_second_prompt",
+          "g186_cao_selected_glow",
+          "g186_second_cost_d7_ready_slot_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "先点方块7闪作为第二次胆守第一张代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.4666666666666667,
+        0.875
+      ],
+      "expect": [
+        "g186_danshou_second_prompt",
+        "battle_disabled_confirm",
+        "g186_cao_selected_glow",
+        "g186_second_cost_d7_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_second_prompt",
+          "g186_second_cost_d7_raised_slot_selected",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "先点方块7闪作为第二次胆守第一张代价",
+        "count": 7,
+        "slot": 5,
+        "card": "方块7闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "compact",
+        "players": 2
+      }
+    },
+    {
+      "label": "再点方块5闪作为第二次胆守第二张代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.3770833333333333,
+        0.875
+      ],
+      "expect": [
+        "g186_danshou_second_prompt",
+        "battle_disabled_confirm",
+        "g186_cao_selected_glow",
+        "g186_second_cost_d7_raised_slot_selected",
+        "g186_second_cost_d5_ready_slot_available"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_second_prompt",
+          "g186_second_cost_d7_raised_slot_selected",
+          "g186_second_cost_d5_raised_slot_selected",
+          "g186_cao_selected_glow",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "再点方块5闪作为第二次胆守第二张代价",
+        "count": 7,
+        "slot": 4,
+        "card": "方块5闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "compact",
+        "players": 2
+      }
+    },
+    {
+      "label": "向曹操提交第二次胆守，用方块7闪和5闪令其交还决斗",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_danshou_second_prompt",
+        "g186_second_cost_d7_raised_slot_selected",
+        "g186_second_cost_d5_raised_slot_selected",
+        "g186_cao_selected_glow",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择黑桃Q丈八蛇矛",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.5020833333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "g186_player_play_phase_prompt",
+        "g186_spear_spade_q_ready_slot_available",
+        "g186_duel_returned_slot_six_phase_prompt"
+      ],
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "选择黑桃Q丈八蛇矛",
+        "count": 6,
+        "slot": 5,
+        "card": "黑桃Q丈八蛇矛",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "提交装备黑桃Q丈八蛇矛",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_spear_spade_q_raised_slot_selected",
+        "battle_active_confirm",
+        "g186_spear_use_equipment_prompt"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "点丈八蛇矛技能准备以两张闪转化杀",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g186_serpent_spear_skill_ready",
+      "expect": [
+        "battle_idle",
+        "g186_player_play_phase_prompt",
+        "g186_serpent_spear_skill_ready",
+        "g186_diamond_a_duel_after_equipping_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "g186_spear_convert_prompt",
+          "g186_convert_d8_ready_slot_available",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "先选方块8闪",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "expect": [
+        "g186_spear_convert_prompt",
+        "g186_convert_d8_ready_slot_available",
+        "g186_cao_selected_glow",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g186_spear_convert_prompt",
+          "g186_convert_d8_raised_slot_selected",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 14,
+        "label": "先选方块8闪",
+        "count": 5,
+        "slot": 4,
+        "card": "方块8闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "再选方块4闪",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "g186_spear_convert_prompt",
+        "g186_convert_d8_raised_slot_selected",
+        "g186_convert_d4_ready_slot_available",
+        "g186_cao_selected_glow",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g186_spear_convert_prompt",
+          "g186_convert_d8_raised_slot_selected",
+          "g186_convert_d4_raised_slot_selected",
+          "g186_cao_selected_glow",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 15,
+        "label": "再选方块4闪",
+        "count": 5,
+        "slot": 3,
+        "card": "方块4闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "提交方块4闪与8闪转化的杀，目标曹操",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_spear_convert_prompt",
+        "g186_convert_d8_raised_slot_selected",
+        "g186_convert_d4_raised_slot_selected",
+        "g186_cao_selected_glow",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "转化杀结算后发动第三次胆守",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g186_danshou_skill_ready",
+      "expect": [
+        "battle_idle",
+        "g186_player_play_phase_prompt",
+        "g186_danshou_skill_ready",
+        "g186_duel_after_spear_slot_three_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_third_prompt",
+          "g186_equipped_spear_cost_ready_phase_prompt",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "把已装备的黑桃Q丈八蛇矛列为第三次胆守代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g186_equipped_spear_cost_ready_phase_prompt",
+      "expect": [
+        "g186_danshou_third_prompt",
+        "g186_equipped_spear_cost_ready_phase_prompt",
+        "g186_cao_selected_glow",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_third_prompt",
+          "g186_equipped_spear_cost_raised_phase_prompt",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选方块3闪作为下一张代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "g186_danshou_third_prompt",
+        "g186_equipped_spear_cost_raised_phase_prompt",
+        "g186_third_cost_d3_ready_slot_available",
+        "g186_cao_selected_glow",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_third_prompt",
+          "g186_equipped_spear_cost_raised_phase_prompt",
+          "g186_third_cost_d3_raised_slot_selected",
+          "g186_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 19,
+        "label": "选方块3闪作为下一张代价",
+        "count": 3,
+        "slot": 2,
+        "card": "方块3闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "选方块2闪作为第三张代价",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "g186_danshou_third_prompt",
+        "g186_equipped_spear_cost_raised_phase_prompt",
+        "g186_third_cost_d3_raised_slot_selected",
+        "g186_third_cost_d2_ready_slot_available",
+        "g186_cao_selected_glow",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g186_danshou_third_prompt",
+          "g186_equipped_spear_cost_raised_phase_prompt",
+          "g186_third_cost_d3_raised_slot_selected",
+          "g186_third_cost_d2_raised_slot_selected",
+          "g186_cao_selected_glow",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 20,
+        "label": "选方块2闪作为第三张代价",
+        "count": 3,
+        "slot": 1,
+        "card": "方块2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认弃两张闪和丈八蛇矛，对曹操造成1点伤害",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_danshou_third_prompt",
+        "g186_third_cost_d2_raised_slot_selected",
+        "g186_third_cost_d3_raised_slot_selected",
+        "g186_equipped_spear_cost_raised_phase_prompt",
+        "g186_cao_selected_glow",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择仅剩的方块A决斗",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "g186_player_play_phase_prompt",
+        "g186_duel_last_ready_slot_available"
+      ],
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "选择仅剩的方块A决斗",
+        "count": 1,
+        "slot": 1,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认向曹操发出最后一次决斗",
+      "timeout": 24,
+      "settle": 0,
+      "unless": [
+        "g186_danshou_third_prompt"
+      ],
+      "expect": [
+        "g186_duel_last_raised_slot_selected",
+        "g186_cao_selected_glow",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "取消曹操求桃",
+      "timeout": 24,
+      "settle": 0,
+      "expect": [
+        "g186_cao_dying_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g186_cao_death_mark"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [
+    "g186_first_cost_d6_ready_slot_available",
+    "g186_second_cost_d7_raised_slot_selected"
+  ],
+  "kind": "recipe"
+}

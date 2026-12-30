@@ -1,0 +1,667 @@
+{
+  "stage": 238,
+  "title": "以武结缘",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=8",
+  "locators": {
+    "g238_blade": {
+      "region": [
+        0.27239583333333334,
+        0.7685185185185185,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/20766a147d438c803b8bb75eb9d321e142d00ea268c454f3840461a9b40539f2.webp",
+      "max_distance": 0.095
+    },
+    "g238_blade_in_panel": {
+      "region": [
+        0.12864583333333332,
+        0.5083333333333333,
+        0.22135416666666666,
+        0.7314814814814815
+      ],
+      "template": "ui/66b6f7ddf394e519d01fc466c9c3c672cba2e88e0296510b1b3605880069b003.webp",
+      "max_distance": 0.084
+    },
+    "g238_blade_table": {
+      "region": [
+        0.4661458333333333,
+        0.39814814814814814,
+        0.5322916666666667,
+        0.48148148148148145
+      ],
+      "template": "ui/37c11ad7d597ab6df01ab4cbaa2260cc0074c7c936540f437abd9210740d3121.webp",
+      "max_distance": 0.08
+    },
+    "g238_blade_up": {
+      "region": [
+        0.27239583333333334,
+        0.7527777777777778,
+        0.346875,
+        0.8148148148148148
+      ],
+      "template": "ui/a7b729b922292067ce0091283511f19a5421b800a8ef9c4e0e44082af51b0be1.webp",
+      "max_distance": 0.095
+    },
+    "g238_club2": {
+      "region": [
+        0.17395833333333333,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/bbb385d6bfb1f215c2bbecb90a3114816f093c0c37720a4c30d067e0ef9e0558.webp",
+      "max_distance": 0.095
+    },
+    "g238_club2_up": {
+      "region": [
+        0.17395833333333333,
+        0.7527777777777778,
+        0.24895833333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/39227be1952e6a8cd1d79b62323485cf8f92bd8d2f0474133c91206b0d5aeb6c.webp",
+      "max_distance": 0.095
+    },
+    "g238_club3": {
+      "region": [
+        0.27239583333333334,
+        0.7685185185185185,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/391546ed52147f8d398902a7aeb6a6f4a243e2af22fd15a546195a4461144b8b.webp",
+      "max_distance": 0.095
+    },
+    "g238_club3_up": {
+      "region": [
+        0.27239583333333334,
+        0.7527777777777778,
+        0.346875,
+        0.8148148148148148
+      ],
+      "template": "ui/b3cabf4075aca5435cbbe4263946ceaf5fa91e4124c2a3060c613b5f669ea4cb.webp",
+      "max_distance": 0.095
+    },
+    "g238_fire_on_mayunlu": {
+      "region": [
+        0.42083333333333334,
+        0.39351851851851855,
+        0.5088541666666667,
+        0.5833333333333334
+      ],
+      "template": "ui/a85aec329b8d74f6fba85d1521f7bc1a9cad640aa60430315742eab478c6c8a1.webp",
+      "max_distance": 0.1
+    },
+    "g238_fire_prompt": {
+      "region": [
+        0.11614583333333334,
+        0.7055555555555556,
+        0.8807291666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/87afe4ca906ef5db3f54f4054fff206f35885ca8a42396a8f13c75c19b80d395.webp",
+      "max_distance": 0.07
+    },
+    "g238_hualiu": {
+      "region": [
+        0.3380208333333333,
+        0.48055555555555557,
+        0.43020833333333336,
+        0.7055555555555556
+      ],
+      "template": "ui/4bfcb06a47c7232c54182838dff03409c5b07f8e7c4a57d42ee8a7980bbcffbe.webp",
+      "max_distance": 0.084
+    },
+    "g238_incoming_d7": {
+      "region": [
+        0.46197916666666666,
+        0.39814814814814814,
+        0.5364583333333334,
+        0.48148148148148145
+      ],
+      "template": "ui/8b87d66df37299c3a837e26dfe2f943eff5c14def64a493e05e32ee25bce8ddd.webp",
+      "max_distance": 0.075
+    },
+    "g238_jink_prompt": {
+      "region": [
+        0.20052083333333334,
+        0.7175925925925926,
+        0.4765625,
+        0.7453703703703703
+      ],
+      "template": "ui/e65cd4baff4737a4d63f83e4797b9004c7f3aeb3291ec1d73aef9fcd51290d21.webp",
+      "max_distance": 0.084
+    },
+    "g238_longhun_button": {
+      "region": [
+        0.775,
+        0.8333333333333334,
+        0.8541666666666666,
+        0.8981481481481481
+      ],
+      "template": "ui/157cf016e886472ff9d2a58ad28495d38c538a6b2d3cc21ca34080da8b1c2843.webp",
+      "max_distance": 0.11
+    },
+    "g238_longhun_panel": {
+      "region": [
+        0.453125,
+        0.14074074074074075,
+        0.5614583333333333,
+        0.21851851851851853
+      ],
+      "template": "ui/16ba796e4b36520be17dbc95c8705646ff26ed97cd5094ca5c6807c7bf184891.webp",
+      "max_distance": 0.075
+    },
+    "g238_longhun_selected": {
+      "region": [
+        0.7630208333333334,
+        0.8222222222222222,
+        0.8515625,
+        0.9046296296296297
+      ],
+      "template": "ui/0981bb04495a8e105135774dbcdadb6302fcc4ead9d0fecd668fb62e4a75ff3f.webp",
+      "max_distance": 0.084
+    },
+    "g238_mayunlu_dead": {
+      "region": [
+        0.4708333333333333,
+        0.07037037037037037,
+        0.5307291666666667,
+        0.29444444444444445
+      ],
+      "template": "ui/b867c4e96cd8eb98775b14d19b5ed509715fda0e69780579a1da846790d718e4.webp",
+      "max_distance": 0.11
+    },
+    "g238_mayunlu_dying": {
+      "region": [
+        0.35208333333333336,
+        0.7027777777777777,
+        0.6447916666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/d27104fdfdd525fd5a7b7b0775e58f421c0a08a80047da012bdbf1d14a910318.webp",
+      "max_distance": 0.07
+    },
+    "g238_mayunlu_fire_selected": {
+      "region": [
+        0.4265625,
+        0.23148148148148148,
+        0.4401041666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/0d24c4732013f2e992e92c4403eea0a780b7965b014b0189525eeac4a90fe25b.webp",
+      "max_distance": 0.09
+    },
+    "g238_mayunlu_selected": {
+      "region": [
+        0.4328125,
+        0.28888888888888886,
+        0.5661458333333333,
+        0.3333333333333333
+      ],
+      "template": "ui/2675d19334bbf399736636f59ad5d1efa30110c5deb5d2ec78efd9024172a1c9.webp",
+      "max_distance": 0.1
+    },
+    "g238_red_horse": {
+      "region": [
+        0.17395833333333333,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/e0202d2b78654782c03952e42c569dd2ba1af4820685aa1a17d2584f57353d40.webp",
+      "max_distance": 0.095
+    },
+    "g238_red_horse_up": {
+      "region": [
+        0.17395833333333333,
+        0.7527777777777778,
+        0.24895833333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/f4eb7b3a1fbf3b851fcd6b7a8ddb2108b0d0ea231a2551bce18b37726ec0d86f.webp",
+      "max_distance": 0.095
+    },
+    "g238_red_slash": {
+      "region": [
+        0.07604166666666666,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/f8fd045efc84130bee52969fdf89eee7fefc3919ee98ade6fa38907235e85c6f.webp",
+      "max_distance": 0.095
+    },
+    "g238_red_slash_up": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/c3eb705fefc0c6260c42fbc28161885b6ce710981d890b463ce558d13c1efa52.webp",
+      "max_distance": 0.095
+    },
+    "g238_snatch": {
+      "region": [
+        0.27239583333333334,
+        0.7685185185185185,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/823b17f59cfae29f7284502eae0f223cb25a04f57b9706862e31b3a4b4f64e6d.webp",
+      "max_distance": 0.095
+    },
+    "g238_snatch_nullify": {
+      "region": [
+        0.23020833333333332,
+        0.7083333333333334,
+        0.7765625,
+        0.7472222222222222
+      ],
+      "template": "ui/89a3b24df548ae51de8c8e8cc68a581c56059f05f1eca12327fcd9b7b86ebfc6.webp",
+      "max_distance": 0.07
+    },
+    "g238_snatch_panel": {
+      "region": [
+        0.42239583333333336,
+        0.14351851851851852,
+        0.5760416666666667,
+        0.2111111111111111
+      ],
+      "template": "ui/49f38b5f7a0b64ada03a7f652ec5359d49d1335569c1992c24ac7d15e271386a.webp",
+      "max_distance": 0.075
+    },
+    "g238_snatch_panel_live0614e": {
+      "region": [
+        0.4161458333333333,
+        0.15648148148148147,
+        0.5979166666666667,
+        0.20925925925925926
+      ],
+      "template": "ui/c1380275ef5f382e80a57caf78db96c745b6a65b446421b54c4495d3d8b697c8.webp",
+      "max_distance": 0.084
+    },
+    "g238_snatch_up": {
+      "region": [
+        0.27239583333333334,
+        0.7527777777777778,
+        0.346875,
+        0.8148148148148148
+      ],
+      "template": "ui/e8efd3f589131cff2daa7acb0e340e5458a4e5cdf59d8e0413ff0fc6e15c01f2.webp",
+      "max_distance": 0.095
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g238_native_snatch_panel": {
+      "countdown_layout": "card_picker"
+    },
+    "g238_native_weapon_in_panel": {
+      "region": [
+        0.14583333333333334,
+        0.5166666666666667,
+        0.16770833333333332,
+        0.7092592592592593
+      ],
+      "min_brightness": 0.55
+    },
+    "g238_native_target_hand_empty": {
+      "region": [
+        0.13645833333333332,
+        0.2712962962962963,
+        0.21458333333333332,
+        0.4601851851851852
+      ],
+      "max_brightness": 0.38
+    },
+    "g238_native_card_1_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g238_native_card_1_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g238_native_card_5_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g238_native_card_5_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g238_native_longhun_picker": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "g238_native_picker_wide_horse": {
+      "region": [
+        0.34322916666666664,
+        0.49722222222222223,
+        0.36354166666666665,
+        0.5148148148148148
+      ],
+      "min_brightness": 0.54
+    },
+    "g238_native_picker_wide_weapon": {
+      "region": [
+        0.1390625,
+        0.49722222222222223,
+        0.159375,
+        0.5148148148148148
+      ],
+      "min_brightness": 0.54
+    },
+    "g238_native_picker_wide_first_empty": {
+      "region": [
+        0.1390625,
+        0.25,
+        0.159375,
+        0.2675925925925926
+      ],
+      "max_brightness": 0.39
+    }
+  },
+  "actions": [
+    {
+      "label": "马云禄出方片7杀时点龙魂",
+      "timeout": 20,
+      "settle": 0.45,
+      "tap": "g238_longhun_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g238_incoming_d7",
+        "g238_longhun_button"
+      ],
+      "skip_if": [
+        "g238_jink_prompt",
+        "g238_longhun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "龙魂先选梅花3杀",
+      "timeout": 20,
+      "settle": 0.45,
+      "tap": "g238_club3",
+      "expect": [
+        "battle_disabled_confirm",
+        "g238_longhun_selected",
+        "g238_jink_prompt",
+        "g238_club3"
+      ]
+    },
+    {
+      "label": "龙魂再选梅花2杀",
+      "timeout": 20,
+      "settle": 0.45,
+      "tap": "g238_club2",
+      "expect": [
+        "battle_active_confirm",
+        "g238_jink_prompt",
+        "g238_club3_up",
+        "g238_club2"
+      ]
+    },
+    {
+      "label": "确认双梅花龙魂闪",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g238_jink_prompt",
+        "g238_club3_up",
+        "g238_club2_up"
+      ]
+    },
+    {
+      "label": "龙魂附加窗口弃方片K骅骝",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "g238_native_longhun_picker",
+        "g238_native_picker_wide_horse",
+        "g238_native_picker_wide_weapon",
+        "g238_native_picker_wide_first_empty"
+      ],
+      "tap": [
+        0.353125,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "plus_one",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择方片3顺手牵羊并锁定马云禄",
+      "timeout": 20,
+      "settle": 0,
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g238_native_card_1_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g238_native_card_1_selected"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    {
+      "label": "确认顺手牵羊指定马云禄",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g238_native_card_1_selected"
+      ]
+    },
+    {
+      "label": "顺手的无懈询问时放弃",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g238_snatch_nullify"
+      ],
+      "skip_if": [
+        [
+          "g238_snatch_panel",
+          "g238_blade_in_panel"
+        ],
+        [
+          "g238_snatch_panel_live0614e",
+          "g238_blade_in_panel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "从马云禄装备区取古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "expect": [
+        "g238_native_snatch_panel",
+        "g238_native_weapon_in_panel",
+        "g238_native_target_hand_empty"
+      ],
+      "expect_any": [
+        [
+          "g238_snatch_panel_live0614e",
+          "g238_blade_in_panel"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g238_blade"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.14895833333333333,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "weapon",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g238_native_card_5_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g238_native_card_5_selected"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    {
+      "label": "装备黑桃A古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g238_native_card_5_selected"
+      ]
+    },
+    {
+      "label": "确认装备就绪后点击龙魂",
+      "timeout": 20,
+      "settle": 0.45,
+      "tap": "g238_longhun_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g238_red_slash",
+        "g238_longhun_button",
+        "g238_blade_table"
+      ],
+      "skip_if": [
+        "g238_fire_prompt",
+        "g238_longhun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "先选方片K紫骍作龙魂火杀",
+      "timeout": 20,
+      "settle": 0.45,
+      "tap": "g238_red_horse",
+      "expect": [
+        "battle_disabled_confirm",
+        "g238_fire_prompt",
+        "g238_red_horse"
+      ]
+    },
+    {
+      "label": "再选方片6杀，保持马云禄锁定",
+      "timeout": 20,
+      "settle": 0.45,
+      "tap": "g238_red_slash",
+      "expect": [
+        "battle_active_confirm",
+        "g238_fire_prompt",
+        "g238_red_horse_up",
+        "g238_red_slash"
+      ]
+    },
+    {
+      "label": "向空手马云禄提交双红牌龙魂火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g238_fire_prompt",
+        "g238_red_horse_up",
+        "g238_red_slash_up",
+        "g238_mayunlu_fire_selected"
+      ]
+    },
+    {
+      "label": "放弃马云禄濒死求桃",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g238_fire_on_mayunlu",
+        "g238_mayunlu_dying"
+      ],
+      "skip_if": [
+        "g238_mayunlu_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

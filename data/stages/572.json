@@ -1,0 +1,1656 @@
+{
+  "stage": 572,
+  "title": "莫奈何",
+  "source": "ext_v270",
+  "status": "replay_ready",
+  "skills": [
+    "让节",
+    "义争",
+    "昭汉"
+  ],
+  "requires_manual": false,
+  "max_attempts": 1,
+  "locators": {
+    "ext572_rj_choice_get": {
+      "region": [
+        0.41625,
+        0.62,
+        0.58375,
+        0.7
+      ],
+      "template": "ui/ext572/rj_choice_get.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_choice_move": {
+      "region": [
+        0.215,
+        0.62,
+        0.3825,
+        0.7
+      ],
+      "template": "ui/ext572/rj_choice_move.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_type_basic": {
+      "region": [
+        0.34625,
+        0.313333,
+        0.43875,
+        0.542222
+      ],
+      "template": "ui/ext572/rj_type_basic.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_type_trick": {
+      "region": [
+        0.45375,
+        0.313333,
+        0.54625,
+        0.542222
+      ],
+      "template": "ui/ext572/rj_type_trick.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_type_confirm": {
+      "region": [
+        0.45375,
+        0.588889,
+        0.54625,
+        0.653333
+      ],
+      "template": "ui/ext572/rj_type_confirm_green.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_chitu_top": {
+      "region": [
+        0.3,
+        0.182222,
+        0.3925,
+        0.431111
+      ],
+      "template": "ui/ext572/rj_move_chitu_top.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_chitu_bot": {
+      "region": [
+        0.29875,
+        0.427778,
+        0.3925,
+        0.674444
+      ],
+      "template": "ui/ext572/rj_move_chitu_bot.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_xbow_top": {
+      "region": [
+        0.08,
+        0.182222,
+        0.1725,
+        0.431111
+      ],
+      "template": "ui/ext572/rj_move_xbow_top.png",
+      "max_distance": 0.14
+    },
+    "ext572_rj_xbow_bot": {
+      "region": [
+        0.0775,
+        0.427778,
+        0.173125,
+        0.674444
+      ],
+      "template": "ui/ext572/rj_move_xbow_bot.png",
+      "max_distance": 0.14
+    },
+    "ext572_zhuandui_hint": {
+      "region": [
+        0.2625,
+        0.677778,
+        0.7375,
+        0.711111
+      ],
+      "template": "ui/ext572/zhuandui_hint.png",
+      "max_distance": 0.14
+    },
+    "ext572_yizheng_hint": {
+      "region": [
+        0.2625,
+        0.677778,
+        0.7375,
+        0.711111
+      ],
+      "template": "ui/ext572/yizheng_hint.png",
+      "max_distance": 0.14
+    },
+    "ext572_pindian_confirm": {
+      "region": [
+        0.44375,
+        0.553333,
+        0.55625,
+        0.624444
+      ],
+      "template": "ui/ext572/pindian_confirm_green.png",
+      "max_distance": 0.14
+    },
+    "ext572_yizheng_btn": {
+      "region": [
+        0.77,
+        0.833333,
+        0.8425,
+        0.893333
+      ],
+      "template": "ui/ext572/yizheng_btn.png",
+      "max_distance": 0.14
+    },
+    "ext572_tengjia_ready": {
+      "hand_template": "ui/ext572/card_c2_tengjia.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.065
+    },
+    "ext572_h10_fire_ready": {
+      "hand_template": "ui/ext572/card_h10_fireslash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.065
+    },
+    "ext572_cK_ready": {
+      "hand_template": "ui/ext572/card_cK_jiedao.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.065
+    },
+    "ext572_cQ_ready": {
+      "hand_template": "ui/ext572/card_cQ_jiedao.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.065
+    },
+    "ext572_sJ_ready": {
+      "hand_template": "ui/ext572/card_sJ_chain.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.065
+    },
+    "ext572_sQ_ready": {
+      "hand_template": "ui/ext572/card_sQ_chain.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.065
+    },
+    "ext572_any_chain_ready": {
+      "hand_template": "ui/ext572/card_sJ_chain.png",
+      "hand_state": "ready",
+      "face_only": true,
+      "face_distance": 0.065
+    },
+    "ext572_any_jiedao_ready": {
+      "hand_template": "ui/ext572/card_cK_jiedao.png",
+      "hand_state": "ready",
+      "face_only": true,
+      "face_distance": 0.065
+    },
+    "ext572_any_thunder_ready": {
+      "hand_template": "ui/ext572/card_s7_thunder.png",
+      "hand_state": "ready",
+      "face_only": true,
+      "face_distance": 0.065
+    }
+  },
+  "actions": [
+    {
+      "label": "选择梅花2藤甲",
+      "expect": [
+        "battle_idle",
+        "ext572_tengjia_ready"
+      ],
+      "tap": "ext572_tengjia_ready",
+      "settle": 0.45,
+      "timeout": 18.0
+    },
+    {
+      "label": "确认装备藤甲",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "第1次选择铁索连环",
+      "expect": [
+        "battle_idle",
+        "ext572_sJ_ready"
+      ],
+      "tap": "ext572_sJ_ready",
+      "settle": 0.45,
+      "timeout": 14.0
+    },
+    {
+      "label": "第1次铁索选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "第1次铁索选目标自己杨彪",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认第1次铁索连环",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "选择梅花Q借刀杀人",
+      "expect": [
+        "battle_idle",
+        "ext572_cQ_ready"
+      ],
+      "tap": "ext572_cQ_ready",
+      "settle": 0.45,
+      "timeout": 14.0
+    },
+    {
+      "label": "第1次借刀先选刘协",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "第1次借刀再选自己杨彪",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认第1次借刀自残",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "第1次受杀不出闪点取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_get"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.7,
+      "timeout": 16.0
+    },
+    {
+      "label": "让节#1选择获得牌",
+      "expect": [
+        "ext572_rj_choice_get"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_get",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#1选择锦囊牌",
+      "expect": [
+        "ext572_rj_type_trick"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_trick",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#1确认获得锦囊牌",
+      "expect": [
+        "ext572_rj_type_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "让节#2选择获得牌",
+      "expect": [
+        "ext572_rj_choice_get"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_get",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#2选择锦囊牌",
+      "expect": [
+        "ext572_rj_type_trick"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_trick",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#2确认获得锦囊牌",
+      "expect": [
+        "ext572_rj_type_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "第2次选择铁索连环",
+      "expect": [
+        "battle_idle",
+        "ext572_sJ_ready"
+      ],
+      "tap": "ext572_sJ_ready",
+      "settle": 0.45,
+      "timeout": 16.0
+    },
+    {
+      "label": "第2次铁索选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "第2次铁索选目标自己杨彪",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认第2次铁索连环",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "选择梅花K借刀杀人",
+      "expect": [
+        "battle_idle",
+        "ext572_cK_ready"
+      ],
+      "tap": "ext572_cK_ready",
+      "settle": 0.45,
+      "timeout": 14.0
+    },
+    {
+      "label": "第2次借刀先选刘协",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.086875,
+        0.357778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "第2次借刀再选董卓触发方天三目标",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认第2次借刀方天画戟",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "第2次受杀不出闪点取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.7,
+      "timeout": 16.0
+    },
+    {
+      "label": "让节#3选择移动牌",
+      "expect": [
+        "ext572_rj_choice_move"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_move",
+      "settle": 0.5,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#3移动牌选董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#3移动牌选自己杨彪",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#3确认移动牌角色对",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.8,
+      "timeout": 14
+    },
+    {
+      "label": "让节#3上行点选红桃5赤兔",
+      "expect": [
+        "ext572_rj_chitu_top"
+      ],
+      "unless": [
+        "ext572_rj_chitu_bot",
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_chitu_top",
+      "settle": 0.5,
+      "timeout": 14.0
+    },
+    {
+      "label": "让节#3确认移入红桃5赤兔",
+      "expect": [
+        "ext572_rj_chitu_bot"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.51375,
+        0.758889
+      ],
+      "settle": 1.0,
+      "timeout": 14
+    },
+    {
+      "label": "让节#4选择移动牌",
+      "expect": [
+        "ext572_rj_choice_move"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_move",
+      "settle": 0.5,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#4移动牌选董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#4移动牌选自己杨彪",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#4确认移动牌角色对",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_move"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.8,
+      "timeout": 14
+    },
+    {
+      "label": "让节#4上行点选方块A诸葛连弩",
+      "expect": [
+        "ext572_rj_xbow_top"
+      ],
+      "unless": [
+        "ext572_rj_xbow_bot",
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_xbow_top",
+      "settle": 0.5,
+      "timeout": 14.0
+    },
+    {
+      "label": "让节#4确认移入方块A诸葛连弩",
+      "expect": [
+        "ext572_rj_xbow_bot"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.51375,
+        0.758889
+      ],
+      "settle": 1.0,
+      "timeout": 14
+    },
+    {
+      "label": "第3次选择铁索连环",
+      "expect": [
+        "battle_idle",
+        "ext572_any_chain_ready"
+      ],
+      "tap": "ext572_any_chain_ready",
+      "settle": 0.45,
+      "timeout": 18.0
+    },
+    {
+      "label": "第3次铁索选目标秦宓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.62375,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "第3次铁索选目标自己杨彪",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认第3次铁索连环",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "选择红桃10火杀",
+      "expect": [
+        "battle_idle",
+        "ext572_h10_fire_ready"
+      ],
+      "tap": "ext572_h10_fire_ready",
+      "settle": 0.45,
+      "timeout": 14.0
+    },
+    {
+      "label": "火杀选择目标秦宓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.62375,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认火杀秦宓",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5,
+      "timeout": 14
+    },
+    {
+      "label": "专对拼点选择第1格红桃K闪",
+      "expect": [
+        "ext572_zhuandui_hint"
+      ],
+      "unless": [
+        "ext572_pindian_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext572_pindian_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.111458,
+        0.874444
+      ],
+      "settle": 0.45,
+      "timeout": 16.0
+    },
+    {
+      "label": "专对拼点确认打出红桃K闪",
+      "expect": [
+        "ext572_pindian_confirm"
+      ],
+      "tap": "ext572_pindian_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "秦宓濒死求桃点取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 1.0,
+      "timeout": 20.0
+    },
+    {
+      "label": "我方濒死第1次自动吃桃自救",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_get"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 1.2,
+      "timeout": 22.0
+    },
+    {
+      "label": "我方濒死第2次自动吃桃自救",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_get"
+      ],
+      "skip_if": [
+        [
+          "ext572_rj_choice_get"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_active_confirm",
+      "settle": 1.2,
+      "timeout": 16.0
+    },
+    {
+      "label": "让节#5选择获得牌",
+      "expect": [
+        "ext572_rj_choice_get"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_get",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#5选择锦囊牌",
+      "expect": [
+        "ext572_rj_type_trick"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_trick",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#5确认获得锦囊牌",
+      "expect": [
+        "ext572_rj_type_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "让节#6选择获得牌",
+      "expect": [
+        "ext572_rj_choice_get"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_get",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#6选择基本牌",
+      "expect": [
+        "ext572_rj_type_basic"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_basic",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#6确认获得基本牌",
+      "expect": [
+        "ext572_rj_type_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "让节#7选择获得牌",
+      "expect": [
+        "ext572_rj_choice_get"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_get",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#7选择锦囊牌",
+      "expect": [
+        "ext572_rj_type_trick"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_trick",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#7确认获得锦囊牌",
+      "expect": [
+        "ext572_rj_type_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "第4次选择回收铁索连环(双借刀触发重开)",
+      "expect": [
+        "battle_idle",
+        "ext572_any_chain_ready"
+      ],
+      "tap": "ext572_any_chain_ready",
+      "settle": 0.45,
+      "timeout": 18.0
+    },
+    {
+      "label": "第4次铁索选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "第4次铁索选目标自己杨彪",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.92,
+        0.827778
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认第4次铁索连环",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "选择第1张雷杀联动自残",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 14.0
+    },
+    {
+      "label": "雷杀选择目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认雷杀董卓触发连环",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "董卓酒池前濒死求桃点取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.9,
+      "timeout": 18.0
+    },
+    {
+      "label": "我方最后1桃自动自救",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle",
+        "ext572_rj_choice_get"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 1.2,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#8选择获得牌",
+      "expect": [
+        "ext572_rj_choice_get"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_choice_get",
+      "settle": 0.6,
+      "timeout": 18.0
+    },
+    {
+      "label": "让节#8选择基本牌",
+      "expect": [
+        "ext572_rj_type_basic"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_basic",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "让节#8确认获得基本牌",
+      "expect": [
+        "ext572_rj_type_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "ext572_rj_type_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "点击右下角义争技能",
+      "expect": [
+        "battle_idle",
+        "ext572_yizheng_btn"
+      ],
+      "tap": "ext572_yizheng_btn",
+      "settle": 0.45,
+      "timeout": 18.0
+    },
+    {
+      "label": "义争选择目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认对董卓发动义争",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "义争拼点优先选择借刀杀人",
+      "expect": [
+        "ext572_yizheng_hint",
+        "ext572_any_jiedao_ready"
+      ],
+      "unless": [
+        "ext572_pindian_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext572_pindian_confirm"
+        ],
+        [
+          "ext572_yizheng_hint",
+          "ext572_any_chain_ready"
+        ]
+      ],
+      "prefer_skip": false,
+      "tap": "ext572_any_jiedao_ready",
+      "settle": 0.45,
+      "timeout": 14.0
+    },
+    {
+      "label": "义争拼点双铁索分支选择铁索连环",
+      "expect": [
+        "ext572_yizheng_hint",
+        "ext572_any_chain_ready"
+      ],
+      "unless": [
+        "ext572_pindian_confirm"
+      ],
+      "skip_if": [
+        [
+          "ext572_pindian_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "ext572_any_chain_ready",
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "义争拼点确认打出锦囊赢拼点",
+      "expect": [
+        "ext572_pindian_confirm"
+      ],
+      "tap": "ext572_pindian_confirm",
+      "settle": 0.9,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第1杀选择雷杀",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "连弩第1杀选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认打出连弩第1杀",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第1杀后董卓濒死取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 18.0
+    },
+    {
+      "label": "连弩第2杀选择雷杀",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "连弩第2杀选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认打出连弩第2杀",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第2杀后董卓濒死取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 18.0
+    },
+    {
+      "label": "连弩第3杀选择雷杀",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "连弩第3杀选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认打出连弩第3杀",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第3杀后董卓濒死取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 18.0
+    },
+    {
+      "label": "连弩第4杀选择雷杀",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "连弩第4杀选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认打出连弩第4杀",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第4杀后董卓濒死取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 18.0
+    },
+    {
+      "label": "连弩第5杀选择雷杀",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "连弩第5杀选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认打出连弩第5杀",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第5杀后董卓濒死取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 18.0
+    },
+    {
+      "label": "连弩第6杀选择雷杀",
+      "expect": [
+        "battle_idle",
+        "ext572_any_thunder_ready"
+      ],
+      "tap": "ext572_any_thunder_ready",
+      "settle": 0.45,
+      "timeout": 20.0
+    },
+    {
+      "label": "连弩第6杀选目标董卓",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.49,
+        0.173333
+      ],
+      "settle": 0.45,
+      "timeout": 14
+    },
+    {
+      "label": "确认打出连弩第6杀",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6,
+      "timeout": 14
+    },
+    {
+      "label": "连弩第6杀后董卓濒死取消",
+      "expect": [
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": "battle_cancel_button",
+      "settle": 0.8,
+      "timeout": 18.0
+    }
+  ]
+}

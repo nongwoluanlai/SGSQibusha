@@ -1,0 +1,801 @@
+{
+  "stage": 220,
+  "title": "烈帝炽血",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=10",
+  "locators": {
+    "g220_crossbow_da_drawn": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/19b96d46237f1fc0e014c9ae86a2a1f50dc9be0a9e6e2f6a9ea227a1e0e240dd.webp",
+      "max_distance": 0.07
+    },
+    "g220_crossbow_da_raised": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/091ed8cbd09037b0a0dc819d946d4b24723cc7138cc5288829c283bb095e4c2e.webp",
+      "max_distance": 0.07
+    },
+    "g220_crossbow_da_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/2abcc94b0c8eb00c1773f8f1254ab894d674d7d109d89044d9db8f1cdf6aebf4.webp",
+      "max_distance": 0.07
+    },
+    "g220_crossbow_prompt": {
+      "region": [
+        0.37395833333333334,
+        0.7083333333333334,
+        0.6536458333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/9e189a68a17c61ae524576e9e700c524c3807bff40c27e2d70dcf2484376dc0a.webp",
+      "max_distance": 0.073
+    },
+    "g220_dismantle_hq_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7555555555555555,
+        0.15052083333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/c5178bd5418ca24f8a3422f9570f0c1eb93f15ec47fdcbc94b344163761b8ffc.webp",
+      "max_distance": 0.07
+    },
+    "g220_dismantle_hq_raised_step2_0231": {
+      "region": [
+        0.071875,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8240740740740741
+      ],
+      "template": "ui/69e0b6903c6c4b8a8fcb2d120a887eeeef0caa663cd07bfb80e4f059bd054f8a.webp",
+      "max_distance": 0.084
+    },
+    "g220_dismantle_hq_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/0e4516e1e9136b4900b8c179d8490415d7722d2e384ea846cb5717574c31d79e.webp",
+      "max_distance": 0.07
+    },
+    "g220_dismantle_panel": {
+      "region": [
+        0.4239583333333333,
+        0.14351851851851852,
+        0.5848958333333333,
+        0.20833333333333334
+      ],
+      "template": "ui/76ee1dc5eb24c2188de481005bb6d87cc9163cf7e57874fb7545745b04d42cae.webp",
+      "max_distance": 0.085
+    },
+    "g220_guding_blade_raised": {
+      "region": [
+        0.2677083333333333,
+        0.7407407407407407,
+        0.3651041666666667,
+        0.8185185185185185
+      ],
+      "template": "ui/29b9a4ec8359559a43951a6d862c904b0bd66a74f06799e722a2ccf80ffb685c.webp",
+      "max_distance": 0.084
+    },
+    "g220_guding_blade_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/790e6425aa8c6a4e9f313216c39fe1f615acb1af1272ec1de3fb2949b85f4a15.webp",
+      "max_distance": 0.07
+    },
+    "g220_guding_equip_prompt": {
+      "region": [
+        0.3182291666666667,
+        0.7157407407407408,
+        0.5890625,
+        0.7435185185185185
+      ],
+      "template": "ui/d46d1fb2fd6575738605a37a63380ea7974cf40254fce1e234b1d4aad6cb30c0.webp",
+      "max_distance": 0.084
+    },
+    "g220_guding_equipped": {
+      "region": [
+        0.8958333333333334,
+        0.8935185185185185,
+        0.971875,
+        0.9268518518518518
+      ],
+      "template": "ui/c0989a7cfbfd6829527e6e390182fec6a1be637a917c3429efd513263623d3ad.webp",
+      "max_distance": 0.095
+    },
+    "g220_guding_equipped_step2_0231": {
+      "region": [
+        0.8947916666666667,
+        0.8907407407407407,
+        0.9859375,
+        0.9231481481481482
+      ],
+      "template": "ui/8ac210bea28ea8fe8db1539a2714d368a308a93d8b9ed4fe089935222579b433.webp",
+      "max_distance": 0.084
+    },
+    "g220_liu_dismantle_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/6c43fef9340653de326101bad8a408249b2a6985ab837dea43ef2ce2e8e066b4.webp",
+      "max_distance": 0.069
+    },
+    "g220_liu_dismantle_selected_step2_0231": {
+      "region": [
+        0.4296875,
+        0.30092592592592593,
+        0.5692708333333333,
+        0.35648148148148145
+      ],
+      "template": "ui/653dc9dbe5912bbef1c0c5be05eaa2e4b2a8e83957781edd0a6781a43272c039.webp",
+      "max_distance": 0.084
+    },
+    "g220_liu_first_duel_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/5e56e29d36c6a8761e12fac2342913add07045a678b08bfed64ffb317932c7e7.webp",
+      "max_distance": 0.069
+    },
+    "g220_liu_second_duel_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/c4c6166e6f5bfea4920ed01962b489df992ecd920e1bea83a9486fcc997aab48.webp",
+      "max_distance": 0.069,
+      "alternates": [
+        {
+          "template": "ui/g220_liu_sel_new.png",
+          "max_distance": 0.18
+        }
+      ]
+    },
+    "g220_liu_slash_d8_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/d49b468acc6061e8dd4bffa2e95d2c88dcb05d94fbc060f1ad6f84ec8057686e.webp",
+      "max_distance": 0.069
+    },
+    "g220_liu_slash_d9_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/f13ccf4438ab1b2e171c04f34a40dd0b795a8133e9349b51a888c62694b162d3.webp",
+      "max_distance": 0.069,
+      "alternates": [
+        {
+          "template": "ui/g220_liu_d9_sel_new.png",
+          "max_distance": 0.18
+        }
+      ]
+    },
+    "g220_liubei_club5_horse": {
+      "region": [
+        0.3390625,
+        0.5074074074074074,
+        0.43020833333333336,
+        0.7361111111111112
+      ],
+      "template": "ui/68eb714c2a1d90464e4d54bd722af1523cc6af381816e909eace52dedc4fef91.webp",
+      "max_distance": 0.084
+    },
+    "g220_liubei_duel_reply_slash": {
+      "region": [
+        0.5104166666666666,
+        0.40370370370370373,
+        0.56875,
+        0.5157407407407407
+      ],
+      "template": "ui/0d244b5b84dd8190945b67b8c2b7b3452703811860256f0dee49ea4c3aadb50b.webp",
+      "max_distance": 0.106
+    },
+    "g220_liubei_dying": {
+      "region": [
+        0.36822916666666666,
+        0.7083333333333334,
+        0.6359375,
+        0.7296296296296296
+      ],
+      "template": "ui/b32568b6ee17b789991b5c1e13e3af333c126cff63bf126f8a54a7e5909bad10.webp",
+      "max_distance": 0.073
+    },
+    "g220_slash_d6_for_zhanjue": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/d01da17f2cf3898f2a98f01869b40e20c3c75bb51145767bcfa5ae2f921116c0.webp",
+      "max_distance": 0.07
+    },
+    "g220_slash_d8_after_duel": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/00d5d4801c6bf279c7a57fc0b9eb010aac5da0d27f7873df36f69be1a878b991.webp",
+      "max_distance": 0.07
+    },
+    "g220_slash_d8_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/e0367647a31aacc7b188a9d7fd5eeda583e4537c35ffa1311aa39be8ed9f4f05.webp",
+      "max_distance": 0.07
+    },
+    "g220_slash_d8_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/01017e3035009d52b26fbd4977c4301a6d7824abb5ee66d4f068b978c600d98a.webp",
+      "max_distance": 0.07
+    },
+    "g220_slash_d9_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/d949942310963eea4c5de0ab794bf191b2f3b30609faf868b852f8b7869224af.webp",
+      "max_distance": 0.07
+    },
+    "g220_slash_d9_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/a206116b855ecd7a163efa9ed200bc32a76b7491eae3955c41bf55130b4d3f21.webp",
+      "max_distance": 0.07
+    },
+    "g220_spear_sq": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/9722871368da8c5fda090b2db08fc5d16b9c4d35bf32293382cc82824e09a2c8.webp",
+      "max_distance": 0.07
+    },
+    "g220_wuzhong_h7_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7527777777777778,
+        0.24895833333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/19683ae145c321076a9a18114c062904f40b58b1150c0623c28a5b7244fae55b.webp",
+      "max_distance": 0.07
+    },
+    "g220_wuzhong_h7_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/3f54608d7b663ed8d3ce0f2b79f779a12a585fc605a5b72fb67186c8fb9a3e63.webp",
+      "max_distance": 0.07
+    },
+    "g220_zhanjue_convert_prompt": {
+      "region": [
+        0.23489583333333333,
+        0.7083333333333334,
+        0.7578125,
+        0.7296296296296296
+      ],
+      "template": "ui/f86d7d1f5e838fec6081e415d6fec0389cfc704f3e5489bfeb8c2186e85762ad.webp",
+      "max_distance": 0.073,
+      "alternates": [
+        {
+          "template": "ui/g220_zj_prompt_new.png",
+          "max_distance": 0.14
+        }
+      ]
+    },
+    "g220_zhanjue_d6_duel": {
+      "region": [
+        0.17291666666666666,
+        0.7472222222222222,
+        0.24895833333333334,
+        0.8277777777777777
+      ],
+      "template": "ui/0ff588dc12b005d735ad9d2f4b5331f319b9f7c388ae819b355b1e924879f2eb.webp",
+      "max_distance": 0.07
+    },
+    "g220_zhanjue_duel_response": {
+      "region": [
+        0.3609375,
+        0.7083333333333334,
+        0.6375,
+        0.7296296296296296
+      ],
+      "template": "ui/f75225df70e3c4f02ac0b23c80135117f511be84c8206f6c7182920883f48f61.webp",
+      "max_distance": 0.073
+    },
+    "g220_zhanjue_first": {
+      "region": [
+        0.7625,
+        0.8675925925925926,
+        0.8432291666666667,
+        0.9296296296296296
+      ],
+      "template": "ui/ce587651442175c6e3dca4d756f47fa366d8fb57f8063b9163a511693869214d.webp",
+      "max_distance": 0.08
+    },
+    "g220_zhanjue_second": {
+      "region": [
+        0.7625,
+        0.8675925925925926,
+        0.8432291666666667,
+        0.9296296296296296
+      ],
+      "template": "ui/96dec4adef416b2d9d73e0e7003be1ba6f30a339f460554c9ae3ab2aad46e42e.webp",
+      "max_distance": 0.08
+    },
+    "g220_zhanjue_spear_duel": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/707acf9cb97df375c0a925d8a47ed999922175f93485aae0266ec21750bcc52f.webp",
+      "max_distance": 0.07
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g220_native_dismantle_picker": {
+      "countdown_layout": "card_picker"
+    },
+    "g220_native_plus_one_occupied": {
+      "region": [
+        0.3484375,
+        0.5092592592592593,
+        0.36770833333333336,
+        0.5259259259259259
+      ],
+      "min_brightness": 0.55
+    },
+    "g220_native_armor_empty": {
+      "region": [
+        0.24583333333333332,
+        0.5111111111111111,
+        0.265625,
+        0.5259259259259259
+      ],
+      "max_brightness": 0.42
+    },
+    "g220_native_opponent_hand_empty": {
+      "region": [
+        0.13645833333333332,
+        0.2712962962962963,
+        0.21458333333333332,
+        0.4601851851851852
+      ],
+      "max_brightness": 0.38
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第三槽黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_guding_blade_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_guding_blade_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择第三槽黑桃A古锭刀",
+        "count": 3,
+        "slot": 3,
+        "card": "♠A古锭刀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_guding_blade_raised",
+        "g220_guding_equip_prompt",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "装备古锭刀后，选择第一槽红桃Q过河拆桥",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_dismantle_hq_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_dismantle_hq_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g220_dismantle_hq_raised",
+        "g220_liu_dismantle_selected"
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "装备古锭刀后，选择第一槽红桃Q过河拆桥",
+        "count": 2,
+        "slot": 1,
+        "card": "♥Q过河拆桥",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "核对刘备已自动选中及古锭刀装备，确认过河拆桥",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_dismantle_hq_raised",
+        "g220_liu_dismantle_selected",
+        "g220_guding_equipped",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g220_dismantle_hq_raised_step2_0231",
+          "g220_liu_dismantle_selected_step2_0231",
+          "g220_guding_equipped_step2_0231",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "过河拆桥面板选择刘备装备区的梅花5的卢",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g220_native_dismantle_picker",
+        "g220_native_plus_one_occupied",
+        "g220_native_opponent_hand_empty",
+        "g220_native_armor_empty"
+      ],
+      "auxiliary": [
+        "g220_dismantle_panel",
+        "g220_liubei_club5_horse"
+      ],
+      "tap": [
+        0.353125,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "plus_one",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "场上已拆去的卢且手里仅有黑桃Q丈八蛇矛，发动战绝",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_zhanjue_first",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_spear_sq",
+        "g220_zhanjue_first"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g220_zhanjue_spear_duel",
+        "g220_liu_first_duel_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "战绝已把丈八蛇矛转为决斗并选中刘备，确认",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_zhanjue_spear_duel",
+        "g220_liu_first_duel_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "摸到方块6杀后再次发动战绝",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_zhanjue_second",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_slash_d6_for_zhanjue",
+        "g220_zhanjue_second"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g220_zhanjue_d6_duel",
+        "g220_liu_second_duel_selected",
+        "g220_zhanjue_convert_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "战绝已把方块6杀转为决斗并选中刘备，确认",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_zhanjue_d6_duel",
+        "g220_liu_second_duel_selected",
+        "g220_zhanjue_convert_prompt",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "刘备响应第二次决斗的杀后取消出杀，承受伤害",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g220_zhanjue_duel_response",
+        "battle_disabled_confirm",
+        "g220_liubei_duel_reply_slash",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_slash_d8_after_duel",
+        "g220_wuzhong_h7_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "受伤摸牌后选择第二槽红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_wuzhong_h7_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_slash_d8_after_duel",
+        "g220_wuzhong_h7_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "受伤摸牌后选择第二槽红桃7无中生有",
+        "count": 2,
+        "slot": 2,
+        "card": "♥7无中生有",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认使用红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_wuzhong_h7_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "摸到连弩和方块9杀后，先选择方块8杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_slash_d8_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_crossbow_da_drawn",
+        "g220_slash_d8_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g220_slash_d8_raised",
+        "g220_liu_slash_d8_selected"
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 13,
+        "label": "摸到连弩和方块9杀后，先选择方块8杀",
+        "count": 3,
+        "slot": 1,
+        "card": "♦8杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "刘备已自动选中，确认方块8杀触发古锭刀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_slash_d8_raised",
+        "g220_liu_slash_d8_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "古锭刀伤害处理后选择第一槽方块A诸葛连弩",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_crossbow_da_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_crossbow_da_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 15,
+        "label": "古锭刀伤害处理后选择第一槽方块A诸葛连弩",
+        "count": 2,
+        "slot": 1,
+        "card": "♦A诸葛连弩",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认装备已抬起的方块A诸葛连弩",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_crossbow_da_raised",
+        "g220_crossbow_prompt",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "连弩上场后选择第一槽方块9杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g220_slash_d9_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g220_slash_d9_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g220_slash_d9_raised",
+        "g220_liu_slash_d9_selected"
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 17,
+        "label": "连弩上场后选择第一槽方块9杀",
+        "count": 1,
+        "slot": 1,
+        "card": "♦9杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "目标刘备已自动选中，确认方块9杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g220_slash_d9_raised",
+        "g220_liu_slash_d9_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "刘备濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g220_liubei_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

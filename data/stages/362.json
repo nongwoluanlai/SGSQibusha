@@ -1,0 +1,1341 @@
+{
+  "stage": 362,
+  "title": "伤镬治装",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=162",
+  "locators": {
+    "g362_chain_dong_zhuo_first": {
+      "region": [
+        0.285,
+        0.324,
+        0.375,
+        0.347
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_chain_request": {
+      "region": [
+        0.23802083333333332,
+        0.7083333333333334,
+        0.7739583333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/8fb88a7f294ec1e7a02c95adfa84e7d9f904edc7a3896fd60c0cce7b2a5b0cf2.webp",
+      "max_distance": 0.083
+    },
+    "g362_choose_spade_j_chain_card": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/2932de86ca90788df2af8fc45492ba19242ebba2630d4863140ff5287a263baf.webp",
+      "max_distance": 0.085
+    },
+    "g362_club7_second_nanman_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/3a028a5b31e01193c9fd344e3dc07e0fe5a25ef47cbe43c15f5075f8caaaf88b.webp",
+      "max_distance": 0.085
+    },
+    "g362_confirm_auto_selected_dong_zhuo": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/9cf2c75fefd6d79accf368631d00eb7795ce4ffab88e8364265d11bf4e278770.webp",
+      "max_distance": 0.09
+    },
+    "g362_deck_close": {
+      "region": [
+        0.43697916666666664,
+        0.6037037037037037,
+        0.56875,
+        0.6981481481481482
+      ],
+      "template": "ui/6b6798f8e4e7d61dca348ab4d29fe53debfe166b6e08e8221594c6809727bdf5.webp",
+      "max_distance": 0.09
+    },
+    "g362_deck_title": {
+      "region": [
+        0.41770833333333335,
+        0.17685185185185184,
+        0.5890625,
+        0.27037037037037037
+      ],
+      "template": "ui/6985dd55a9874569ff1230923c1ac497ee0b2213dc946301f8ba62b5869f42ba.webp",
+      "max_distance": 0.09
+    },
+    "g362_decline_east_rebel_peach": {
+      "region": [
+        0.61875,
+        0.625,
+        0.7328125,
+        0.6953703703703704
+      ],
+      "template": "ui/348c6c7595e30b1fbf6c36bdd17d544dbd0a9f020a43a36bf942f4fb0a316887.webp",
+      "max_distance": 0.09
+    },
+    "g362_decline_inner_spy_peach": {
+      "region": [
+        0.61875,
+        0.625,
+        0.7328125,
+        0.6953703703703704
+      ],
+      "template": "ui/238148ecce8ef5b241a6fdd675de5cdfea3d4d7f5a8a3f7d291cec2692012c68.webp",
+      "max_distance": 0.09
+    },
+    "g362_decline_wu_peach": {
+      "region": [
+        0.61875,
+        0.625,
+        0.7328125,
+        0.6953703703703704
+      ],
+      "template": "ui/e643b3f1ddebbce0604499701dce12c9bcb513f48e8be2cf4842d58f34c3c2c9.webp",
+      "max_distance": 0.09
+    },
+    "g362_diamond_a_crossbow_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/d8a2eb632e57ddb2369dfe1de3587b94863df684853d79ef639c147e823cd0c8.webp",
+      "max_distance": 0.085
+    },
+    "g362_dismantle_dong_zhuo_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/1cb0906be649b29bf77a53924d8bb77f59e31fdfe701b5ade4653da9ab82b4ac.webp",
+      "max_distance": 0.09
+    },
+    "g362_dismantle_dong_zhuo_selected": {
+      "region": [
+        0.285,
+        0.324,
+        0.375,
+        0.347
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_dismantle_panel_heading": {
+      "region": [
+        0.41041666666666665,
+        0.17962962962962964,
+        0.6114583333333333,
+        0.26296296296296295
+      ],
+      "template": "ui/474969c3b5f085ef55e1ec296acd7f658ce17e658f1191691a70efcf4da46ce5.webp",
+      "max_distance": 0.09
+    },
+    "g362_dong_zhuo_chain_target": {
+      "region": [
+        0.285,
+        0.324,
+        0.375,
+        0.347
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_dong_zhuo_only_eligible": {
+      "region": [
+        0.285,
+        0.324,
+        0.375,
+        0.347
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_dong_zhuo_vine_armor": {
+      "region": [
+        0.22291666666666668,
+        0.4685185185185185,
+        0.32864583333333336,
+        0.687037037037037
+      ],
+      "template": "ui/2bf8b4e9491547125a5ad4ea955f1b08fbb51907743dd2050e65d1a98dd699b1.webp",
+      "max_distance": 0.09
+    },
+    "g362_dong_zhuo_xionghuo_button": {
+      "region": [
+        0.7651041666666667,
+        0.8333333333333334,
+        0.8473958333333333,
+        0.9009259259259259
+      ],
+      "template": "ui/84f80675f47052865b7d199d2d0a4dc2c2638a4f6e2ddf18b086502d8a44f40d.webp",
+      "max_distance": 0.084
+    },
+    "g362_drag_duel_to_wu_furen_card": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/7d2348a4a298cb3c1060c205f4e35946613b17281f414d66194b29bb43930751.webp",
+      "max_distance": 0.085
+    },
+    "g362_east_defeated": {
+      "region": [
+        0.8598958333333333,
+        0.20833333333333334,
+        0.9916666666666667,
+        0.49722222222222223
+      ],
+      "template": "ui/2a8dc75d3b2393e707048e1f386d711227df9b13c76562d4f4e5cc3d7f154098.webp",
+      "max_distance": 0.13
+    },
+    "g362_east_rebel_chain_target": {
+      "region": [
+        0.858,
+        0.3,
+        0.875,
+        0.5
+      ],
+      "selected_glow": 0.04
+    },
+    "g362_east_rebel_needs_three_peaches": {
+      "region": [
+        0.31666666666666665,
+        0.7083333333333334,
+        0.6916666666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/0efc82c490299e8a6a9a120bb95cd06bde6f94eda8bf0b0ebf546866870d4a70.webp",
+      "max_distance": 0.083
+    },
+    "g362_equip_crossbow": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/bcc47289700983623a4f328bfcc1f8444a98553c03f63050056e4390774eeb57.webp",
+      "max_distance": 0.09
+    },
+    "g362_final_nanman_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/c5a30c2eeee55aaf75d4794b4419861a3b8fc7f95364df40491e398bfa500812.webp",
+      "max_distance": 0.09
+    },
+    "g362_first_fire_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/8682a9d04bdbeb7c604fa63557dded4ddf15a8eca5d594b736825eeeae8e8540.webp",
+      "max_distance": 0.09
+    },
+    "g362_first_fire_slash_dong_zhuo": {
+      "region": [
+        0.285,
+        0.324,
+        0.375,
+        0.347
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_first_nanman_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/f97e90113597d84f4f07a41bab0b4c6a42bb7db487e6854bdf0ab62a5d06e845.webp",
+      "max_distance": 0.09
+    },
+    "g362_heart4_first_slash_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/dbb42f249b9b1907c01cc0f36ed33af93c30c01c8b3b31ef9195cac58d6342bf.webp",
+      "max_distance": 0.085
+    },
+    "g362_heart4_second_slash_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/29f21e14088b13d5fb9a53aa74ccd441a4d2b8d6d3b0090976650f24178b31b6.webp",
+      "max_distance": 0.085
+    },
+    "g362_inner_spy_dying": {
+      "region": [
+        0.3302083333333333,
+        0.7083333333333334,
+        0.6817708333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/632f8eefea914042b2fd7e7a24edc7874002eb7ca60b4906b139cbfd26b9601f.webp",
+      "max_distance": 0.083
+    },
+    "g362_last_nanman_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/3e57dec91f63a56e5c0a04b6f62b54a5054eb86dd5e0d8d9ccadd88c10d3927a.webp",
+      "max_distance": 0.085
+    },
+    "g362_link_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/44ecb8b90ce0164a1276e2de75a22da939e6d3e192a669e050a7104697abaff4.webp",
+      "max_distance": 0.09
+    },
+    "g362_mark_right_rebel_aim_prompt": {
+      "region": [
+        0.18958333333333333,
+        0.7083333333333334,
+        0.8265625,
+        0.7444444444444445
+      ],
+      "template": "ui/be0274d5ec6723512bd4588221005eb99dee45960ce76d2efb84f7fae15dda81.webp",
+      "max_distance": 0.083
+    },
+    "g362_mark_right_rebel_confirm_button": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/2737cefd67e16c1a02148afb87d6996929bda7f91e07c1577348e5ffaed07937.webp",
+      "max_distance": 0.09
+    },
+    "g362_mark_right_rebel_selected": {
+      "region": [
+        0.858,
+        0.3,
+        0.875,
+        0.5
+      ],
+      "selected_glow": 0.04
+    },
+    "g362_mark_right_rebel_skill": {
+      "region": [
+        0.7651041666666667,
+        0.8333333333333334,
+        0.8473958333333333,
+        0.9009259259259259
+      ],
+      "template": "ui/84f80675f47052865b7d199d2d0a4dc2c2638a4f6e2ddf18b086502d8a44f40d.webp",
+      "max_distance": 0.084
+    },
+    "g362_mark_top_right_spy_aim_prompt": {
+      "region": [
+        0.18958333333333333,
+        0.7083333333333334,
+        0.8265625,
+        0.7444444444444445
+      ],
+      "template": "ui/70a4c0463e55f6c23f7564c68c99e84e24627573dc4ab15827a95faffbabf2e6.webp",
+      "max_distance": 0.083
+    },
+    "g362_mark_top_right_spy_confirm_button": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/64fbf83be94b12c39ccb6550864988924161d1d45a6771cce53ac57cc4c3638f.webp",
+      "max_distance": 0.09
+    },
+    "g362_mark_top_right_spy_selected": {
+      "region": [
+        0.63,
+        0.327,
+        0.72,
+        0.343
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_mark_top_right_spy_skill": {
+      "region": [
+        0.7651041666666667,
+        0.8333333333333334,
+        0.8473958333333333,
+        0.9009259259259259
+      ],
+      "template": "ui/84f80675f47052865b7d199d2d0a4dc2c2638a4f6e2ddf18b086502d8a44f40d.webp",
+      "max_distance": 0.084
+    },
+    "g362_mark_wu_furen_aim_prompt": {
+      "region": [
+        0.18958333333333333,
+        0.7083333333333334,
+        0.8265625,
+        0.7444444444444445
+      ],
+      "template": "ui/53ffa521567c7779f64e58f5b26730878de03c6a36707e635a2c73d79fba0d53.webp",
+      "max_distance": 0.083
+    },
+    "g362_mark_wu_furen_confirm_button": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/8062030e3a1b7aba306c41b3fa7d73acc7494867f7e32b0fbee552e1778b40ee.webp",
+      "max_distance": 0.09
+    },
+    "g362_mark_wu_furen_selected": {
+      "region": [
+        0.09895833333333333,
+        0.5222222222222223,
+        0.1578125,
+        0.537962962962963
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_mark_wu_furen_skill": {
+      "region": [
+        0.7651041666666667,
+        0.8333333333333334,
+        0.8473958333333333,
+        0.9009259259259259
+      ],
+      "template": "ui/84f80675f47052865b7d199d2d0a4dc2c2638a4f6e2ddf18b086502d8a44f40d.webp",
+      "max_distance": 0.084
+    },
+    "g362_returned_heart4_fire": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/9b07a56e1b12d555d355fae67c642088b902f8d697794552a562dae59de4071a.webp",
+      "max_distance": 0.085
+    },
+    "g362_second_fire_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/2a8732600c076623faaf551d927462c93b653713f632d1a189bbb18858959453.webp",
+      "max_distance": 0.09
+    },
+    "g362_second_fire_slash_dong_zhuo": {
+      "region": [
+        0.285,
+        0.324,
+        0.375,
+        0.347
+      ],
+      "selected_glow": 0.1
+    },
+    "g362_second_nanman_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6277777777777778,
+        0.55,
+        0.6981481481481482
+      ],
+      "template": "ui/37c07b437fd79e2e7ef1f1310be8e87efb4abb72080b1839692aa4b19c784626.webp",
+      "max_distance": 0.09
+    },
+    "g362_select_crossbow_card": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/b1b70f871f46b8d7038b0075912ea27c53b4961ec6f52439c741bb5dc6649697.webp",
+      "max_distance": 0.085
+    },
+    "g362_select_first_nanman_card": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/bf9cbed124ef5fcc4f82ceefb32b2778dc51a8148805917c80cbf178245a2d8e.webp",
+      "max_distance": 0.085
+    },
+    "g362_select_heart4_first_fire_card": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/89ae7f8ed7b76cab11660d2d376c93d96f2c83b1fcb7146295d9bc2e9719fc75.webp",
+      "max_distance": 0.085
+    },
+    "g362_select_last_nanman_card": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/df078c247794d671c0f5a53bc4a3fd9506a27a931e79c55d264c1dd04eb51b20.webp",
+      "max_distance": 0.085
+    },
+    "g362_select_returned_heart4_fire_card": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/9b07a56e1b12d555d355fae67c642088b902f8d697794552a562dae59de4071a.webp",
+      "max_distance": 0.085
+    },
+    "g362_select_second_nanman_card": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/303886249b98173c5af92e474b6025d56818dd3de6193ecd58b405ac3de483e7.webp",
+      "max_distance": 0.085
+    },
+    "g362_select_spade3_dismantle_card": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/5ca3e741ac43ecee680bb811a43197d5be89043fef5f592f175b7de2756d8291.webp",
+      "max_distance": 0.085
+    },
+    "g362_spade3_dismantle_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/ca8a3f401e4c50d05cc6cacc052dee9cb9a6031a1341175eb7ffc2446ed6f0f5.webp",
+      "max_distance": 0.085
+    },
+    "g362_spade7_first_nanman_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/f79f27f5c536075b8a7760dc61d1fb49a9ae794c794875463f4ff527985584c9.webp",
+      "max_distance": 0.085
+    },
+    "g362_spade_j_chain_both_targets": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/c93e992c700db9c6f7fde1671bc6bc476f6bfed0e7a2452255851f686a26373e.webp",
+      "max_distance": 0.085
+    },
+    "g362_spade_j_chain_first_target": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/a77910f2535fe0739e76c5a1f3a33de8b9b23720f9f6d8a91e1c218c03435d8d.webp",
+      "max_distance": 0.085
+    },
+    "g362_spade_j_chain_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/2b0cfabf062edecf1de1bba6cccd3a41ffd4edb2844d264ca4720d59e39f3092.webp",
+      "max_distance": 0.085
+    },
+    "g362_spy_defeated": {
+      "region": [
+        0.6067708333333334,
+        0.041666666666666664,
+        0.7328125,
+        0.32314814814814813
+      ],
+      "template": "ui/9bea2d08d25935f74aef2d8ccaadc6fc7cd3243fc9abab9f63fbdfb5de51d199.webp",
+      "max_distance": 0.13
+    },
+    "g362_thunder_slash_wu_furen_card": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/95e726f0b5e8ee5d39faa5555ee2d4b97001b01b4bbb81fe71a5770487c84929.webp",
+      "max_distance": 0.085
+    },
+    "g362_wu_furen_defeated": {
+      "region": [
+        0.013541666666666667,
+        0.1925925925925926,
+        0.10885416666666667,
+        0.47962962962962963
+      ],
+      "template": "ui/68706aaed49f7a9be4a51f51b98a664c0cbee62a6e36208ad230723b2ccaff32.webp",
+      "max_distance": 0.13
+    },
+    "g362_wu_furen_dying": {
+      "region": [
+        0.3255208333333333,
+        0.7083333333333334,
+        0.6859375,
+        0.7444444444444445
+      ],
+      "template": "ui/2d9e2857b06887f466bba3f9a4be28e9cd86cad34c28d9e3b3e84cc3afa949b2.webp",
+      "max_distance": 0.083
+    },
+    "g362_xionghuo_with_auto_target": {
+      "region": [
+        0.18958333333333333,
+        0.7083333333333334,
+        0.8265625,
+        0.7444444444444445
+      ],
+      "template": "ui/be6d7f9d35c11b091426a5b251b2bf73e09d2d2da7f197f7439174a515eb36c9.webp",
+      "max_distance": 0.083
+    }
+  },
+  "actions": [
+    {
+      "label": "点右下凶镬",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g362_mark_right_rebel_skill",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_mark_right_rebel_skill"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g362_mark_right_rebel_skill"
+        ]
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "凶镬选择右侧反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.9171875,
+        0.3333333333333333
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g362_mark_right_rebel_aim_prompt"
+      ]
+    },
+    {
+      "label": "核对右侧反贼后确认凶镬",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_mark_right_rebel_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g362_mark_right_rebel_aim_prompt"
+      ]
+    },
+    {
+      "label": "点右下凶镬",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g362_mark_top_right_spy_skill",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_mark_top_right_spy_skill"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "凶镬选择上偏右内奸",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g362_mark_top_right_spy_aim_prompt"
+      ]
+    },
+    {
+      "label": "核对上偏右内奸后确认凶镬",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_mark_top_right_spy_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g362_mark_top_right_spy_aim_prompt"
+      ]
+    },
+    {
+      "label": "点右下凶镬",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g362_mark_wu_furen_skill",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_mark_wu_furen_skill"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "凶镬选择最左吴夫人",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.07552083333333333,
+        0.3277777777777778
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g362_mark_wu_furen_aim_prompt"
+      ]
+    },
+    {
+      "label": "核对吴夫人后确认凶镬",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_mark_wu_furen_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g362_mark_wu_furen_aim_prompt"
+      ]
+    },
+    {
+      "label": "将第一槽方块A决斗拖至吴夫人",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.11979166666666667,
+          0.8777777777777778
+        ],
+        "end": [
+          0.07552083333333333,
+          0.3277777777777778
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g362_drag_duel_to_wu_furen_card",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "将第一槽方块A决斗拖至吴夫人",
+        "count": 5,
+        "slot": 1,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": []
+    },
+    {
+      "label": "点第一槽黑桃7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g362_select_first_nanman_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_first_nanman_card"
+      ],
+      "skip_if": [
+        [
+          "g362_spade7_first_nanman_raised",
+          "g362_first_nanman_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "点第一槽黑桃7南蛮入侵",
+        "count": 3,
+        "slot": 1,
+        "card": "黑桃7南蛮入侵",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": []
+    },
+    {
+      "label": "确认第一张南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_spade7_first_nanman_raised",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "上偏右内奸濒死，取消求桃",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g362_inner_spy_dying"
+      ]
+    },
+    {
+      "label": "第二槽黑桃4雷杀拖至左侧吴夫人",
+      "timeout": 22,
+      "settle": 0.35,
+      "swipe": {
+        "start": [
+          0.22395833333333334,
+          0.8777777777777778
+        ],
+        "end": [
+          0.07552083333333333,
+          0.3277777777777778
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g362_thunder_slash_wu_furen_card",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 14,
+        "label": "第二槽黑桃4雷杀拖至左侧吴夫人",
+        "count": 3,
+        "slot": 2,
+        "card": "黑桃4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g362_spy_defeated"
+      ]
+    },
+    {
+      "label": "点右下凶镬，等待唯一合法目标自动选中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g362_dong_zhuo_xionghuo_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_dong_zhuo_xionghuo_button"
+      ],
+      "skip_if": [
+        [
+          "g362_confirm_auto_selected_dong_zhuo",
+          "g362_xionghuo_with_auto_target",
+          "g362_dong_zhuo_only_eligible"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": []
+    },
+    {
+      "label": "核对自动选中的上偏左董卓，再确定凶镬",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_dong_zhuo_only_eligible",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g362_xionghuo_with_auto_target"
+      ]
+    },
+    {
+      "label": "点第二槽梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g362_select_second_nanman_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_second_nanman_card"
+      ],
+      "skip_if": [
+        [
+          "g362_club7_second_nanman_raised",
+          "g362_second_nanman_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": []
+    },
+    {
+      "label": "确认第二张南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_club7_second_nanman_raised",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "吴夫人求桃时取消",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g362_wu_furen_dying"
+      ]
+    },
+    {
+      "label": "点第三槽方块A诸葛连弩",
+      "timeout": 22,
+      "settle": 0.35,
+      "tap": "g362_select_crossbow_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_crossbow_card"
+      ],
+      "skip_if": [
+        [
+          "g362_diamond_a_crossbow_raised",
+          "g362_equip_crossbow"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 20,
+        "label": "点第三槽方块A诸葛连弩",
+        "count": 6,
+        "slot": 3,
+        "card": "方块A诸葛连弩",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g362_wu_furen_defeated"
+      ]
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_diamond_a_crossbow_raised",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "点第一槽黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": "g362_choose_spade_j_chain_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_choose_spade_j_chain_card"
+      ],
+      "skip_if": [
+        [
+          "g362_spade_j_chain_raised",
+          "g362_chain_request"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "点第一槽黑桃J铁索连环",
+        "count": 5,
+        "slot": 1,
+        "card": "黑桃J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g362_wu_furen_defeated"
+      ]
+    },
+    {
+      "label": "先点上偏左董卓",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.31979166666666664,
+        0.1537037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_spade_j_chain_raised"
+      ],
+      "auxiliary": [
+        "g362_chain_request"
+      ]
+    },
+    {
+      "label": "再点右侧反贼",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.9171875,
+        0.3333333333333333
+      ],
+      "expect": [
+        "g362_spade_j_chain_first_target",
+        "g362_chain_dong_zhuo_first"
+      ],
+      "auxiliary": [
+        "g362_chain_request"
+      ]
+    },
+    {
+      "label": "确认铁索同时连董卓和右侧反贼",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_spade_j_chain_both_targets",
+        "g362_dong_zhuo_chain_target",
+        "g362_east_rebel_chain_target",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "点第二槽红桃4火杀",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": "g362_select_heart4_first_fire_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_heart4_first_fire_card"
+      ],
+      "skip_if": [
+        [
+          "g362_heart4_first_slash_raised",
+          "g362_first_fire_slash_dong_zhuo",
+          "g362_first_fire_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "点第二槽红桃4火杀",
+        "count": 3,
+        "slot": 2,
+        "card": "红桃4火杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g362_wu_furen_defeated"
+      ]
+    },
+    {
+      "label": "核对董卓已选中后确认火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_heart4_first_slash_raised",
+        "g362_first_fire_slash_dong_zhuo",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "连环打到右侧反贼濒死，取消求桃",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "auxiliary": [
+        "g362_east_rebel_needs_three_peaches"
+      ]
+    },
+    {
+      "label": "酒效果结算后点第三槽收回的红桃4火杀",
+      "timeout": 22,
+      "settle": 0.35,
+      "tap": "g362_select_returned_heart4_fire_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_returned_heart4_fire_card"
+      ],
+      "skip_if": [
+        [
+          "g362_heart4_second_slash_raised",
+          "g362_second_fire_slash_dong_zhuo",
+          "g362_second_fire_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g362_east_defeated"
+      ]
+    },
+    {
+      "label": "核对董卓后确认第二次火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_heart4_second_slash_raised",
+        "g362_second_fire_slash_dong_zhuo",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "点第四槽黑桃3过河拆桥",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": "g362_select_spade3_dismantle_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_spade3_dismantle_card"
+      ],
+      "skip_if": [
+        [
+          "g362_spade3_dismantle_raised",
+          "g362_dismantle_dong_zhuo_selected",
+          "g362_dismantle_dong_zhuo_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 31,
+        "label": "点第四槽黑桃3过河拆桥",
+        "count": 6,
+        "slot": 4,
+        "card": "黑桃3过河拆桥",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g362_east_defeated"
+      ]
+    },
+    {
+      "label": "确认过河拆桥打仅存的董卓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_spade3_dismantle_raised",
+        "g362_dismantle_dong_zhuo_selected",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "点装备区黑桃2藤甲",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "table_picker_timer",
+        "table_picker_armor_overlap_present"
+      ],
+      "auxiliary": [
+        "g362_dismantle_panel_heading",
+        "g362_dong_zhuo_vine_armor"
+      ],
+      "tap": [
+        0.25104166666666666,
+        0.6203703703703703
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "armor",
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "点第一槽余下南蛮入侵",
+      "timeout": 22,
+      "settle": 0.35,
+      "tap": "g362_select_last_nanman_card",
+      "expect": [
+        "battle_disabled_confirm",
+        "g362_select_last_nanman_card"
+      ],
+      "skip_if": [
+        [
+          "g362_last_nanman_raised",
+          "g362_final_nanman_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 34,
+        "label": "点第一槽余下南蛮入侵",
+        "count": 5,
+        "slot": 1,
+        "card": "南蛮入侵",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 3
+      },
+      "auxiliary": [
+        "g362_east_defeated"
+      ]
+    },
+    {
+      "label": "确认最后一张南蛮入侵，等待胜利",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g362_last_nanman_raised",
+        "battle_active_confirm"
+      ],
+      "auxiliary": []
+    },
+    {
+      "label": "董卓最后濒死时取消求桃",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        "victory"
+      ],
+      "prefer_skip": true,
+      "timeout": 16,
+      "settle": 0,
+      "tap": [
+        0.6760416666666667,
+        0.6601851851851852
+      ],
+      "auxiliary": []
+    }
+  ],
+  "kind": "rehearsed"
+}

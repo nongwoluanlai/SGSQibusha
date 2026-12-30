@@ -1,0 +1,713 @@
+{
+  "stage": 228,
+  "title": "安国良策",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=8",
+  "locators": {
+    "g228_anguo": {
+      "region": [
+        0.7645833333333333,
+        0.8601851851851852,
+        0.8489583333333334,
+        0.9231481481481482
+      ],
+      "template": "ui/ee24e5038485258f6d3dd953a81554178523144fdd1742ee77fb336446483b4c.webp",
+      "max_distance": 0.084
+    },
+    "g228_anguo_blade": {
+      "region": [
+        0.321875,
+        0.3472222222222222,
+        0.4114583333333333,
+        0.41203703703703703
+      ],
+      "template": "ui/6ed8125bf18f1c06fcfd114f02d758e08733ee06f9134e98a7f32300f9d2b2de.webp",
+      "max_distance": 0.113
+    },
+    "g228_anguo_prompt": {
+      "region": [
+        0.30572916666666666,
+        0.7111111111111111,
+        0.7333333333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/587a229d8f514ce0685f9f808cb815201d6b214511bc8b0050c03002298cafa7.webp",
+      "max_distance": 0.123
+    },
+    "g228_anguo_prompt_live0614e": {
+      "region": [
+        0.1328125,
+        0.7138888888888889,
+        0.8869791666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/b01f34dae1e66bde8d7f997fba0a94802bd319d5db08ddb69fd148b022580b11.webp",
+      "max_distance": 0.084
+    },
+    "g228_anguo_prompt_step2_0231": {
+      "region": [
+        0.12864583333333332,
+        0.7166666666666667,
+        0.5885416666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/926aacc18ef3a74aab914cbdeecc31d73bdaa78f7e09d11b490149e713d64e1d.webp",
+      "max_distance": 0.084
+    },
+    "g228_anguo_title": {
+      "region": [
+        0.45625,
+        0.25092592592592594,
+        0.5463541666666667,
+        0.30185185185185187
+      ],
+      "template": "ui/446a6ca11d8e65d6ee32742e16446fe00365da3b6ef1bb3cadb4ff3ee5841565.webp",
+      "max_distance": 0.115
+    },
+    "g228_blade": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "max_distance": 0.081
+    },
+    "g228_blade_table": {
+      "region": [
+        0.47760416666666666,
+        0.42777777777777776,
+        0.5567708333333333,
+        0.487962962962963
+      ],
+      "template": "ui/fb1506c1b50144c4640cef6c548fb552aae4946c6985f9d92c38c1798960c7fd.webp",
+      "max_distance": 0.093
+    },
+    "g228_blade_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "max_distance": 0.081
+    },
+    "g228_cao_chained": {
+      "region": [
+        0.4401041666666667,
+        0.13148148148148148,
+        0.5494791666666666,
+        0.20555555555555555
+      ],
+      "template": "ui/b09fe101df9dae1f4c891bf727935cbe467abb4b62f8085e2028af3220477197.webp",
+      "max_distance": 0.107
+    },
+    "g228_cao_dying": {
+      "region": [
+        0.4744791666666667,
+        0.10740740740740741,
+        0.5145833333333333,
+        0.21296296296296297
+      ],
+      "template": "ui/3fd8e571d5555c4d80f473c24a9b7dc8aaa0e507b2f0d981326a5edee9c187a2.webp",
+      "max_distance": 0.117
+    },
+    "g228_cao_rescue": {
+      "region": [
+        0.3380208333333333,
+        0.7101851851851851,
+        0.6296875,
+        0.737037037037037
+      ],
+      "template": "ui/44ce10a358651af25c6392ac93db874e81835f72d3d2151179cb7e1fcd9bebb5.webp",
+      "max_distance": 0.117
+    },
+    "g228_cao_selected": {
+      "region": [
+        0.4375,
+        0.32685185185185184,
+        0.5651041666666666,
+        0.3527777777777778
+      ],
+      "selected_glow": 0.09
+    },
+    "g228_chain": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/8f9d7c5c9295ebf41eafc79ee2a5f69723310d4982663d0fe81d69754e4cf015.webp",
+      "max_distance": 0.081
+    },
+    "g228_chain_third": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/d8cf2696823c5ffe721ba55eb42fcf2755771fc7285195f583c69b087421fbe9.webp",
+      "max_distance": 0.081
+    },
+    "g228_chain_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/6d6d3d015b3746cc5628ab496d50d90d4ef119b8286966ff56c0e33a932180b0.webp",
+      "max_distance": 0.081
+    },
+    "g228_fire": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/c71f3de87ce1bafeca5b2ebbd62a5abe4e1f5de92f051582f038028e4d366972.webp",
+      "max_distance": 0.081
+    },
+    "g228_fire_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/8663f9246882089be5340246b06437fea914b505b91a42c09c10050a57518234.webp",
+      "max_distance": 0.081
+    },
+    "g228_fire_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/0c449f56c1828b1a532e1daa4cc50fcff6f8c6d9024e2cf91884a83ebbe2a85c.webp",
+      "max_distance": 0.081
+    },
+    "g228_huang_chained": {
+      "region": [
+        0.8703125,
+        0.3574074074074074,
+        0.9859375,
+        0.40925925925925927
+      ],
+      "template": "ui/8bc7699d92376ec2082053e0ea482010d3a9ed662bebd4b26277ed55e4e2e4ca.webp",
+      "max_distance": 0.113
+    },
+    "g228_huang_rescue": {
+      "region": [
+        0.3380208333333333,
+        0.7101851851851851,
+        0.6296875,
+        0.737037037037037
+      ],
+      "template": "ui/f40192965992480289ae88c8db3ef900867cd789a5ed5c1e19a2ef0b44d5339b.webp",
+      "max_distance": 0.116
+    },
+    "g228_huang_role": {
+      "region": [
+        0.8651041666666667,
+        0.25925925925925924,
+        0.8984375,
+        0.39444444444444443
+      ],
+      "template": "ui/3ed79f8d0414a897fa2baaad0bc9412f4b3615c456700a845c782a058375b72a.webp",
+      "max_distance": 0.13
+    },
+    "g228_huang_selected": {
+      "region": [
+        0.8682291666666667,
+        0.5148148148148148,
+        0.9947916666666666,
+        0.5537037037037037
+      ],
+      "selected_glow": 0.044
+    },
+    "g228_jia_role": {
+      "region": [
+        0.051041666666666666,
+        0.24166666666666667,
+        0.0734375,
+        0.39444444444444443
+      ],
+      "template": "ui/5cfa272984dd8a468831a4b907694e7dc1413c2ab5dcd40def47693c9f22ae2a.webp",
+      "max_distance": 0.148
+    },
+    "g228_jia_selected": {
+      "region": [
+        0.04791666666666667,
+        0.5138888888888888,
+        0.178125,
+        0.5537037037037037
+      ],
+      "selected_glow": 0.043
+    },
+    "g228_snatch": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/3e504b3bc57b9d154c9149d43c5a35d1aca82c33cf98ff73e1a4106da61e5c74.webp",
+      "max_distance": 0.081
+    },
+    "g228_snatch_blade": {
+      "region": [
+        0.12083333333333333,
+        0.24814814814814815,
+        0.209375,
+        0.3148148148148148
+      ],
+      "template": "ui/e372af95e2def73aa3c310d75abb12f3b3c18832f5869ede66f652cf4fe88c68.webp",
+      "max_distance": 0.104
+    },
+    "g228_snatch_title": {
+      "region": [
+        0.4244791666666667,
+        0.16296296296296298,
+        0.6026041666666667,
+        0.20185185185185187
+      ],
+      "template": "ui/139ed70e04b157f2dc3f586f4fd92073da0b189a6c5f801a7c62e1fda7efc06c.webp",
+      "max_distance": 0.106
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g228_native_anguo_picker": {
+      "countdown_layout": "judgment"
+    },
+    "g228_anguo_wide_weapon": {
+      "region": [
+        0.228125,
+        0.3490740740740741,
+        0.2453125,
+        0.362962962962963
+      ],
+      "min_brightness": 0.52
+    },
+    "g228_anguo_wide_plus_one_empty": {
+      "region": [
+        0.4244791666666667,
+        0.3490740740740741,
+        0.44166666666666665,
+        0.362962962962963
+      ],
+      "max_brightness": 0.4
+    },
+    "g228_anguo_wide_minus_one": {
+      "region": [
+        0.5385416666666667,
+        0.3490740740740741,
+        0.5557291666666667,
+        0.362962962962963
+      ],
+      "max_brightness": 0.4
+    },
+    "g228_native_anguo_weapon": {
+      "region": [
+        0.32864583333333336,
+        0.35185185185185186,
+        0.40260416666666665,
+        0.4287037037037037
+      ],
+      "min_brightness": 0.52
+    },
+    "g228_native_anguo_plus_one_empty": {
+      "region": [
+        0.5317708333333333,
+        0.35555555555555557,
+        0.6088541666666667,
+        0.43148148148148147
+      ],
+      "max_brightness": 0.4
+    },
+    "g228_native_angua_draw_slot3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g228_native_picker": {
+      "countdown_layout": "card_picker"
+    },
+    "g228_native_first_hand_present": {
+      "region": [
+        0.1390625,
+        0.2564814814814815,
+        0.16614583333333333,
+        0.2712962962962963
+      ],
+      "min_brightness": 0.55
+    },
+    "g228_native_second_hand_empty": {
+      "region": [
+        0.23645833333333333,
+        0.2638888888888889,
+        0.31666666666666665,
+        0.3333333333333333
+      ],
+      "max_brightness": 0.38
+    }
+  },
+  "actions": [
+    {
+      "label": "发动安国",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g228_anguo",
+      "expect": [
+        "battle_idle",
+        "g228_anguo"
+      ]
+    },
+    {
+      "label": "选左侧贾诩收装备",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g228_anguo_prompt",
+        "g228_jia_role"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g228_anguo_prompt_step2_0231",
+          "g228_jia_role"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g228_anguo_prompt",
+          "g228_jia_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对贾诩发动安国",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g228_anguo_prompt",
+        "g228_jia_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g228_anguo_prompt_live0614e",
+          "g228_jia_selected"
+        ]
+      ]
+    },
+    {
+      "label": "点安国窗里的黑桃A古锭刀（宽版装备栏）",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "g228_native_anguo_picker",
+        "g228_anguo_wide_weapon",
+        "g228_anguo_wide_plus_one_empty",
+        "g228_anguo_wide_minus_one"
+      ],
+      "skip_if": [
+        [
+          "g228_native_anguo_picker",
+          "g228_native_anguo_weapon",
+          "g228_native_anguo_plus_one_empty"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g228_native_angua_draw_slot3"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.21145833333333333,
+        0.46296296296296297
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "weapon",
+        "layout": "wide_equipment_only"
+      }
+    },
+    {
+      "label": "点安国窗里的黑桃A古锭刀",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.36614583333333334,
+        0.4546296296296296
+      ],
+      "expect": [
+        "g228_native_anguo_picker",
+        "g228_native_anguo_weapon",
+        "g228_native_anguo_plus_one_empty"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g228_native_angua_draw_slot3"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将已核对的手牌拖到已知合法角色",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.11458333333333333,
+          0.875
+        ],
+        "end": [
+          0.109375,
+          0.3675925925925926
+        ],
+        "milliseconds": 380
+      },
+      "expect": [
+        "battle_idle",
+        "g228_snatch",
+        "g228_chain_third"
+      ]
+    },
+    {
+      "label": "顺手拿走贾诩上排唯一的古锭刀",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "g228_native_picker",
+        "g228_native_first_hand_present",
+        "g228_native_second_hand_empty"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "count": 1,
+        "slot": 1,
+        "layout": "wide_equipment"
+      }
+    },
+    {
+      "label": "选择手牌里的黑桃A古锭刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g228_blade",
+      "expect": [
+        "battle_idle",
+        "g228_blade"
+      ]
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g228_blade_up"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g228_chain",
+      "expect": [
+        "battle_idle",
+        "g228_chain"
+      ]
+    },
+    {
+      "label": "铁索先选右侧黄盖",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g228_chain_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g228_chain_up",
+          "g228_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选正上神曹操",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g228_chain_up",
+        "g228_huang_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g228_chain_up",
+          "g228_huang_selected",
+          "g228_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认串联黄盖与神曹操",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g228_chain_up",
+        "g228_huang_selected",
+        "g228_cao_selected"
+      ]
+    },
+    {
+      "label": "选择红桃4火杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g228_fire",
+      "expect": [
+        "battle_idle",
+        "g228_fire",
+        "g228_cao_chained",
+        "g228_huang_chained"
+      ]
+    },
+    {
+      "label": "火杀指定右侧黄盖",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g228_fire_up",
+        "g228_huang_role"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g228_fire_selected",
+          "g228_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对黄盖出红桃4火杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g228_fire_selected",
+        "g228_huang_selected"
+      ]
+    },
+    {
+      "label": "黄盖濒死时取消求桃",
+      "timeout": 23,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g228_huang_rescue"
+      ],
+      "skip_if": [
+        [
+          "guide_cancel",
+          "g228_cao_rescue",
+          "g228_cao_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "神曹操濒死时取消求桃",
+      "timeout": 27,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g228_cao_rescue",
+        "g228_cao_dying"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

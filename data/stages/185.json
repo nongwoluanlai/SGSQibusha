@@ -1,0 +1,1374 @@
+{
+  "stage": 185,
+  "title": "规劝直言",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=5",
+  "locators": {
+    "g185_bottom_card_empty": {
+      "region": [
+        0.4557291666666667,
+        0.46944444444444444,
+        0.5276041666666667,
+        0.5009259259259259
+      ],
+      "max_brightness": 0.42
+    },
+    "g185_bottom_card_present": {
+      "region": [
+        0.4557291666666667,
+        0.46944444444444444,
+        0.5276041666666667,
+        0.5009259259259259
+      ],
+      "min_brightness": 0.55
+    },
+    "g185_diamond_k_jink_after_first_slash": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/f6b8e29969d4db12538767d41ab491dab8869d01b1320a458b89c6e36b5f2060.webp",
+      "max_distance": 0.07
+    },
+    "g185_diamond_k_jink_still_in_hand_after_discard": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/d70842d21896373302f353904a21d8256c2333697ff33c42fe3309076d4bbdd8.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_18.png"
+      }
+    },
+    "g185_discard_1_green_confirm": {
+      "region": [
+        0.409375,
+        0.6277777777777778,
+        0.5338541666666666,
+        0.6925925925925925
+      ],
+      "template": "ui/1c6061a8feffaf0f57d23f778929ab7b928bb4e9d7cbd7f0ae919ebdc9d1e33d.webp",
+      "max_distance": 0.076,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_17.png"
+      }
+    },
+    "g185_discard_exactly_one": {
+      "region": [
+        0.31979166666666664,
+        0.7083333333333334,
+        0.7109375,
+        0.7296296296296296
+      ],
+      "template": "ui/a511f40b2cc28753bd435aca9c8f3cc324bfc9a6f4984f4ebccad1a4d432599e.webp",
+      "max_distance": 0.092
+    },
+    "g185_fire_h2_slot_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/3b73a20928df767b5552d8600944898b8bd19ef8ff769d5d4fa13b2f48fd5cbe.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "slot_hint": 139,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_04.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_heart2_jink_available_s185_05_known_slot": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/3b4e11bff3b8820af6f593acd2d754ac215364385b67d06311c7f4031e643f5c.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": false,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_05.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_heart2_jink_discarded_table": {
+      "region": [
+        0.5203125,
+        0.4009259259259259,
+        0.59375,
+        0.5472222222222223
+      ],
+      "template": "ui/23996fe8a6a93277a2ca6dd8d12f65f8995af53ee5a1f2183b182c0309819efb.webp",
+      "max_distance": 0.109
+    },
+    "g185_heart2_jink_drawn_back": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/c6081c37c01eba75c6819edeec334c789a14994e48cfc6162679a3274a4bc55c.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_11.png"
+      }
+    },
+    "g185_heart2_jink_retained_before_end": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/bf8ce60383882e812978e8456677eacfcd3ab42fe0f215a9337acdc2ed73f988.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_15.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_heart2_jink_selected_for_fire_s185_05_known_slot": {
+      "region": [
+        0.2635416666666667,
+        0.737037037037037,
+        0.2984375,
+        0.8333333333333334
+      ],
+      "template": "ui/73dbaf92b3aa204a4780df111d5fe30f5a66bf36bf63a244c94ab7a81bf12eac.webp",
+      "max_distance": 0.059,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g185_heart2_jink_still_in_hand_after_discard": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/e3595d8943296b7168c9eb5ac88249e4f3c42b0728af66c9ea4b4ffaea9cd97a.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_18.png"
+      }
+    },
+    "g185_jikang_dead": {
+      "region": [
+        0.6203125,
+        0.06481481481481481,
+        0.7078125,
+        0.2861111111111111
+      ],
+      "template": "ui/03c6543e4dd791abcfabc2f502cac378ed29490a3774d9917aa71b030b676eda.webp",
+      "max_distance": 0.094
+    },
+    "g185_jikang_dying": {
+      "region": [
+        0.3489583333333333,
+        0.7083333333333334,
+        0.4166666666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/4ce740f5a678208f3826075b30e7236f5b8e4cc789254b86154d202804a79eef.webp",
+      "max_distance": 0.049
+    },
+    "g185_naman_black7_ready": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4453125,
+        0.8490740740740741
+      ],
+      "template": "ui/7f5042341a138e72e83a279fda5a92e26f7a718f2e4509f709ebfe6e7ca12f78.webp",
+      "max_distance": 0.07
+    },
+    "g185_naman_black7_ready_s185_11_known_slot": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4453125,
+        0.8490740740740741
+      ],
+      "template": "ui/b4273e06f351e2e54a799bba466370aab23ebcb66fe6909f51b54bf5ed39f16a.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 5
+      },
+      "recorded_slot_selected": false,
+      "slot_hint": 705,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_11.png"
+      }
+    },
+    "g185_naman_black7_selected_s185_11_known_slot": {
+      "region": [
+        0.36875,
+        0.75,
+        0.4453125,
+        0.8305555555555556
+      ],
+      "template": "ui/2be56a3043fb5b58ef32146f4d5480d742b2f555e43a560695be0003b8c1ac56.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 5
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g185_naman_confirm_prompt": {
+      "region": [
+        0.2786458333333333,
+        0.7083333333333334,
+        0.7125,
+        0.7296296296296296
+      ],
+      "template": "ui/fafbdaa18a3300dec927ea0d53f2e45efdd0b3227f7f0ce8c4fd5173c9e163c8.webp",
+      "max_distance": 0.088
+    },
+    "g185_native_fire_cost_short_prompt": {
+      "region": [
+        0.5260416666666666,
+        0.7166666666666667,
+        0.6536458333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/3d363138c1f95d1ff02c96e80a76d2ee5c3b169543e392b98e413676fe3c73b8.webp",
+      "max_distance": 0.096,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_05.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_native_fire_cost_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g185_native_fire_cost_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g185_native_slash_target_short_prompt": {
+      "region": [
+        0.4140625,
+        0.7166666666666667,
+        0.578125,
+        0.7444444444444445
+      ],
+      "template": "ui/1ea1be57efb6ed26de7e63dea246adcb0e0daf1394b4d68e8af502c833c5ea0a.webp",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_02.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_native_zhugejin_selected": {
+      "region": [
+        0.0625,
+        0.5259259259259259,
+        0.13958333333333334,
+        0.5416666666666666
+      ],
+      "selected_glow": 0.16
+    },
+    "g185_native_zhugejin_swords_available": {
+      "region": [
+        0.07552083333333333,
+        0.31296296296296294,
+        0.128125,
+        0.4101851851851852
+      ],
+      "selected_glow": 0.024
+    },
+    "g185_native_zhugejin_unselected": {
+      "region": [
+        0.0625,
+        0.5259259259259259,
+        0.13958333333333334,
+        0.5416666666666666
+      ],
+      "unselected_glow": 0.16
+    },
+    "g185_native_zongxuan_red": {
+      "countdown_layout": "deck_reorder"
+    },
+    "g185_native_zongxuan_title": {
+      "text": [
+        "纵玄"
+      ],
+      "region": [
+        0.4270833333333333,
+        0.0824074074074074,
+        0.578125,
+        0.17314814814814813
+      ],
+      "scale": 2
+    },
+    "g185_peach_h3_auto_raised_for_sunquan": {
+      "region": [
+        0.06875,
+        0.7425925925925926,
+        0.10677083333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/a24540ac63b7d5b94777a1aa8e1b86242e342d8a3c8cb1b8da5c9b38f7c5a4de.webp",
+      "max_distance": 0.065,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_14.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_peach_h3_during_first_zongxuan": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/4293b27fec94f31550167068f643b99accf80a99ff4162f43a463431d18ad4cb.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_07.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_spade4_thunder_discard_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/4d986e77ffd0b7ef19f331250c2c000a394f79f02c11ee2c2fd2dac62f6eca44.webp",
+      "max_distance": 0.07
+    },
+    "g185_spade4_thunder_discard_ready_s185_16_known_slot": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/86e06f18553683c57372c3d38da4d1aa651a53fcce02d4e0f74a96577d5aec98.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": false,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_16.png"
+      }
+    },
+    "g185_spade4_thunder_discard_selected_s185_16_known_slot": {
+      "region": [
+        0.2635416666666667,
+        0.7444444444444445,
+        0.3,
+        0.8388888888888889
+      ],
+      "template": "ui/38aaa1daf1261dcb1f47cbe8941ab5863eca3ff4892febd06272fd9bb564c3c5.webp",
+      "max_distance": 0.063,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g185_spade4_thunder_play_idle": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/17b2ac6031763b1006a01e0bda70052e2cb2c04a8b684a53902cd59aea9dcfdd.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_15.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_spade4_thunder_reward": {
+      "region": [
+        0.4671875,
+        0.7685185185185185,
+        0.5432291666666667,
+        0.8490740740740741
+      ],
+      "template": "ui/b8749b8b98b7d24dbb3f12aa96722dc94ac32c82a3bef3e2c6af1ab3ae6e4009.webp",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_11.png"
+      }
+    },
+    "g185_sunquan_dying": {
+      "region": [
+        0.3416666666666667,
+        0.7083333333333334,
+        0.44114583333333335,
+        0.7296296296296296
+      ],
+      "template": "ui/b6b99c48284400f459df3ee3ca43e1cbd92c6581e22754b9cf99adf4c499bdbb.webp",
+      "max_distance": 0.057
+    },
+    "g185_thunder_black5_confirm_s185_01_known_slot": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/93f0188adc4ff6c6870d0a3385be394fe016e77e218512ad76afa1a1d8a28067.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_03.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_thunder_black5_ready_s185_01_known_slot": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/ba9a94803098bbb30358f92b7110a7f005f45421a22dbc7cb7980672187ad3d4.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_slot_selected": false,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_01.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_thunder_black5_selected_s185_01_known_slot": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/93f0188adc4ff6c6870d0a3385be394fe016e77e218512ad76afa1a1d8a28067.webp",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_02.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_top_card_empty": {
+      "region": [
+        0.4557291666666667,
+        0.2111111111111111,
+        0.5276041666666667,
+        0.24166666666666667
+      ],
+      "max_brightness": 0.42
+    },
+    "g185_top_card_present": {
+      "region": [
+        0.4557291666666667,
+        0.2111111111111111,
+        0.5276041666666667,
+        0.24166666666666667
+      ],
+      "min_brightness": 0.55
+    },
+    "g185_zhiyan_offer_to_select_recipient": {
+      "region": [
+        0.18229166666666666,
+        0.7083333333333334,
+        0.7916666666666666,
+        0.7296296296296296
+      ],
+      "template": "ui/a3b85bd837c57d7d2a747af742ddbec31ec6c8f5f37a08fa6833398518d8ace8.webp",
+      "max_distance": 0.094,
+      "alternates": [
+        {
+          "template": "ui/g185_zhiyan_offer_new.png",
+          "max_distance": 0.11
+        }
+      ]
+    },
+    "g185_zhugejin_died": {
+      "region": [
+        0.06145833333333333,
+        0.24722222222222223,
+        0.14322916666666666,
+        0.48703703703703705
+      ],
+      "template": "ui/ba17d1062761c9e5ce011d2f4d314811676b0a8d2461390a0001436985300ac3.webp",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_13.png"
+      }
+    },
+    "g185_zhugejin_discards_heart": {
+      "region": [
+        0.28489583333333335,
+        0.7083333333333334,
+        0.7359375,
+        0.7296296296296296
+      ],
+      "template": "ui/ec211bfc81689114a334ff7d087447011acbb81a9c903287471c94ea2d0ddf00.webp",
+      "max_distance": 0.096
+    },
+    "g185_zhugejin_discards_heart_live0614c": {
+      "region": [
+        0.24114583333333334,
+        0.7157407407407408,
+        0.7609375,
+        0.7462962962962963
+      ],
+      "template": "ui/daef4f701c2b2b4c026151f4b2bd5ccfeaca6728c77a822a623cb2d069bfe3ff.webp",
+      "max_distance": 0.084
+    },
+    "g185_zhugejin_discards_heart_step2_0231": {
+      "region": [
+        0.29010416666666666,
+        0.7166666666666667,
+        0.6135416666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/53927bc0979457168e485604a74e341c8b43b0a6b13d967b0f5749b52927f0a2.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "185_2_05.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g185_zhugejin_dying": {
+      "region": [
+        0.3416666666666667,
+        0.7083333333333334,
+        0.4354166666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/683225d1483bbd95045157bd232a20d799f204606dc1b1ddd2d3a074952f7569.webp",
+      "max_distance": 0.05
+    },
+    "g185_zhugejin_fire_target": {
+      "region": [
+        0.04739583333333333,
+        0.2361111111111111,
+        0.07708333333333334,
+        0.35833333333333334
+      ],
+      "template": "ui/9c79520dc48d87cd60b6b92440b6bda49ed442d5ac0de0f1e8cb7ce4af8e716a.webp",
+      "max_distance": 0.084
+    },
+    "g185_zhugejin_slash_available": {
+      "region": [
+        0.046875,
+        0.22685185185185186,
+        0.159375,
+        0.5
+      ],
+      "template": "ui/568e5e233ec99b97532ecb1ba0352896056b85ec3ba89e1246ce0601aba9d170.webp",
+      "max_distance": 0.142
+    },
+    "g185_zhugejin_slash_selected": {
+      "region": [
+        0.0640625,
+        0.4925925925925926,
+        0.140625,
+        0.5416666666666666
+      ],
+      "template": "ui/b1156cd27806b78cc4af153687bd65e04c193ffe44b80761b9d8acfadddb3fa9.webp",
+      "max_distance": 0.069
+    },
+    "g185_zhuran_dying": {
+      "region": [
+        0.3489583333333333,
+        0.7083333333333334,
+        0.4354166666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/1572072725d85e851dd8a4efcc38e20ae5544af9221cd0a914dfe739a9dccb75.webp",
+      "max_distance": 0.052
+    },
+    "g185_zhuran_dying_portrait": {
+      "region": [
+        0.8786458333333333,
+        0.28888888888888886,
+        0.9223958333333333,
+        0.4009259259259259
+      ],
+      "template": "ui/b82bd9b0fa91e8c9c36ecef2aee3c59efd3b26045be36f29a495a33e4cbccdbf.webp",
+      "max_distance": 0.136
+    },
+    "g185_zongxuan_offer": {
+      "region": [
+        0.32864583333333336,
+        0.7083333333333334,
+        0.7020833333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/106c15e603035d5e44a3b371857684d31e5bfd86cd0e9e1ca3489f3552628f48.webp",
+      "max_distance": 0.098
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_111555_4ecdf5",
+        "frame": "s185_10.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "正常摸牌后选择第三槽黑色5雷杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g185_thunder_black5_ready_s185_01_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g185_thunder_black5_selected_s185_01_known_slot",
+          "g185_zhugejin_slash_available"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "正常摸牌后选择第三槽黑色5雷杀",
+        "count": 5,
+        "slot": 3,
+        "card": "♠5雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "雷杀指定最左SP诸葛瑾",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.10208333333333333,
+        0.36666666666666664
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g185_native_slash_target_short_prompt",
+        "g185_native_zhugejin_unselected",
+        "g185_native_zhugejin_swords_available",
+        "g185_thunder_black5_selected_s185_01_known_slot"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g185_thunder_black5_selected_s185_01_known_slot",
+          "g185_zhugejin_slash_available",
+          "g185_native_zhugejin_swords_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g185_native_zhugejin_selected",
+          "g185_thunder_black5_confirm_s185_01_known_slot"
+        ],
+        [
+          "battle_active_confirm",
+          "g185_thunder_black5_confirm_s185_01_known_slot",
+          "g185_zhugejin_slash_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "SP诸葛瑾已选中，确认雷杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g185_native_zhugejin_selected",
+        "g185_thunder_black5_confirm_s185_01_known_slot"
+      ],
+      "expect_any": [
+        [
+          "g185_thunder_black5_confirm_s185_01_known_slot",
+          "g185_zhugejin_slash_selected",
+          "battle_active_confirm"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "雷杀已离开手牌，将第一槽红桃2火攻拖给最左SP诸葛瑾",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.103125,
+          0.362962962962963
+        ],
+        "milliseconds": 380,
+        "start": [
+          0.10885416666666667,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g185_fire_h2_slot_ready",
+        "g185_diamond_k_jink_after_first_slash",
+        "g185_zhugejin_fire_target"
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_hand_slot": {
+        "step": 4,
+        "label": "雷杀已离开手牌，将第一槽红桃2火攻拖给最左SP诸葛瑾",
+        "count": 4,
+        "slot": 1,
+        "card": "♥2火攻",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "SP诸葛瑾展示红桃麒麟弓，选第三槽红桃2闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g185_native_fire_cost_short_prompt",
+        "g185_native_fire_cost_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g185_zhugejin_discards_heart",
+          "g185_heart2_jink_available_s185_05_known_slot"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g185_zhugejin_discards_heart_step2_0231",
+          "g185_heart2_jink_available_s185_05_known_slot"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g185_native_fire_cost_short_prompt",
+          "g185_native_fire_cost_slot_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g185_zhugejin_discards_heart",
+          "g185_heart2_jink_selected_for_fire_s185_05_known_slot"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "SP诸葛瑾展示红桃麒麟弓，选第三槽红桃2闪",
+        "count": 3,
+        "slot": 3,
+        "card": "♥2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认弃红桃2闪以支付火攻",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g185_native_fire_cost_short_prompt",
+        "g185_native_fire_cost_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "g185_zhugejin_discards_heart",
+          "g185_heart2_jink_selected_for_fire_s185_05_known_slot",
+          "battle_active_confirm"
+        ],
+        [
+          "g185_zhugejin_discards_heart_live0614c",
+          "g185_heart2_jink_selected_for_fire_s185_05_known_slot",
+          "battle_active_confirm"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "火攻弃闪后接受第一次纵玄",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_zongxuan_offer",
+        "g185_peach_h3_during_first_zongxuan",
+        "g185_heart2_jink_discarded_table",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g185_native_zongxuan_red",
+          "g185_top_card_present",
+          "g185_bottom_card_empty"
+        ],
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_present",
+          "g185_bottom_card_empty"
+        ],
+        [
+          "g185_native_zongxuan_red",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ],
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "纵玄将上排的红桃2闪拖到下排牌堆顶",
+      "timeout": 15,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.49895833333333334,
+          0.2953703703703704
+        ],
+        "end": [
+          0.49895833333333334,
+          0.5509259259259259
+        ],
+        "milliseconds": 330
+      },
+      "expect": [
+        "g185_native_zongxuan_red",
+        "g185_top_card_present",
+        "g185_bottom_card_empty"
+      ],
+      "expect_any": [
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_present",
+          "g185_bottom_card_empty"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g185_native_zongxuan_red",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ],
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "纵玄确认红桃2闪已位于牌堆顶",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.7712962962962963
+      ],
+      "expect": [
+        "g185_native_zongxuan_red",
+        "g185_top_card_empty",
+        "g185_bottom_card_present"
+      ],
+      "expect_any": [
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ]
+      ]
+    },
+    {
+      "label": "SP诸葛瑾濒死时取消求桃，等阵亡和奖励",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_zhugejin_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g185_zhugejin_died",
+        "g185_naman_black7_ready",
+        "g185_heart2_jink_drawn_back",
+        "g185_spade4_thunder_reward"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "拿回红桃2闪且奖励到账后选第四槽黑色7南蛮",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g185_zhugejin_died",
+        "g185_heart2_jink_drawn_back",
+        "g185_spade4_thunder_reward",
+        "g185_naman_black7_ready_s185_11_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g185_naman_black7_selected_s185_11_known_slot",
+          "g185_naman_confirm_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 4,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "拿回红桃2闪且奖励到账后选第四槽黑色7南蛮",
+        "count": 5,
+        "slot": 4,
+        "card": "♠7南蛮入侵",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认南蛮入侵",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_naman_black7_selected_s185_11_known_slot",
+        "g185_naman_confirm_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "嵇康濒死时取消求桃并等待他的绝响",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_jikang_dying",
+        "battle_disabled_confirm",
+        "g185_zhugejin_died",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g185_sunquan_dying",
+        "g185_peach_h3_auto_raised_for_sunquan",
+        "g185_jikang_dead"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "嵇康阵亡触发绝响，确认用已抬起的红桃3桃救主公界孙权",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_sunquan_dying",
+        "g185_peach_h3_auto_raised_for_sunquan",
+        "g185_jikang_dead",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "救主和南蛮结算后点结束出牌",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "g185_jikang_dead",
+        "g185_spade4_thunder_play_idle",
+        "g185_heart2_jink_retained_before_end",
+        "battle_idle"
+      ],
+      "skip_if": [
+        "g185_discard_exactly_one",
+        "g185_spade4_thunder_discard_ready"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "fixed_control": "battle_idle"
+    },
+    {
+      "label": "弃一张提示中选择第三槽黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_discard_exactly_one",
+        "g185_spade4_thunder_discard_ready_s185_16_known_slot"
+      ],
+      "skip_if": [
+        [
+          "g185_discard_exactly_one",
+          "g185_discard_1_green_confirm",
+          "g185_spade4_thunder_discard_selected_s185_16_known_slot"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_hand_slot": {
+        "step": 16,
+        "label": "弃一张提示中选择第三槽黑桃4雷杀",
+        "count": 3,
+        "slot": 3,
+        "card": "♠4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "弃牌阶段确认只弃黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g185_discard_1_green_confirm",
+      "expect": [
+        "g185_discard_exactly_one",
+        "g185_spade4_thunder_discard_selected_s185_16_known_slot",
+        "g185_discard_1_green_confirm"
+      ]
+    },
+    {
+      "label": "只剩两张闪时确认第二次纵玄",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_zongxuan_offer",
+        "g185_diamond_k_jink_still_in_hand_after_discard",
+        "g185_heart2_jink_still_in_hand_after_discard",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g185_native_zongxuan_red",
+          "g185_top_card_present",
+          "g185_bottom_card_empty"
+        ],
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_present",
+          "g185_bottom_card_empty"
+        ],
+        [
+          "g185_native_zongxuan_red",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ],
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "纵玄将上排黑桃4雷杀拖到下方牌堆顶",
+      "timeout": 15,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.49895833333333334,
+          0.2953703703703704
+        ],
+        "end": [
+          0.49895833333333334,
+          0.5509259259259259
+        ],
+        "milliseconds": 330
+      },
+      "expect": [
+        "g185_native_zongxuan_red",
+        "g185_top_card_present",
+        "g185_bottom_card_empty"
+      ],
+      "expect_any": [
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_present",
+          "g185_bottom_card_empty"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g185_native_zongxuan_red",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ],
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃4雷杀放到牌堆顶供乐不思蜀判定",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.7712962962962963
+      ],
+      "expect": [
+        "g185_native_zongxuan_red",
+        "g185_top_card_empty",
+        "g185_bottom_card_present"
+      ],
+      "expect_any": [
+        [
+          "g185_native_zongxuan_title",
+          "g185_top_card_empty",
+          "g185_bottom_card_present"
+        ]
+      ]
+    },
+    {
+      "label": "结束阶段出现直言时取消，保留牌堆顶顺序",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_zhiyan_offer_to_select_recipient",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g185_zhuran_dying",
+        "g185_zhuran_dying_portrait"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "等胆守及两个判定结束，出现界朱然濒死才取消求桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "expect": [
+        "g185_zhuran_dying",
+        "battle_disabled_confirm",
+        "g185_zhuran_dying_portrait",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [],
+  "kind": "recipe"
+}

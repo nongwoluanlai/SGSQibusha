@@ -1,0 +1,375 @@
+{
+  "stage": 313,
+  "title": "沙羡之没",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=113",
+  "locators": {
+    "g313_diamond7_ready": {
+      "template": "ui/050d5ada7afb3d4a1a4721c2b9fb59b0c99fb81ba052b01ccf4d9feee96504a6.webp",
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.246875,
+        0.8351851851851851
+      ],
+      "max_distance": 0.09
+    },
+    "g313_diamond8_ready": {
+      "template": "ui/3c2acdee919954b32067c716fdbaee426214f890e5cb212e582a6edc642cff22.webp",
+      "region": [
+        0.271875,
+        0.7666666666666667,
+        0.3453125,
+        0.8351851851851851
+      ],
+      "max_distance": 0.095
+    },
+    "g313_native_huangzu_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.32916666666666666,
+          0.0962962962962963,
+          0.384375,
+          0.225
+        ]
+      }
+    },
+    "g313_huangzu_dying_marker": {
+      "template": "ui/d881391bddbafcebb8903d7a4eb2969fb469c8a076b2ed9e001d2831f92c4e52.webp",
+      "region": [
+        0.30104166666666665,
+        0.12962962962962962,
+        0.3578125,
+        0.2611111111111111
+      ],
+      "max_distance": 0.14
+    },
+    "g313_huangzu_dying_prompt": {
+      "template": "ui/94e8087ff9260562907d0bd2830ead26ddc2ab713d617fcb1ecce4c55f59fb59.webp",
+      "region": [
+        0.375,
+        0.7166666666666667,
+        0.578125,
+        0.7472222222222222
+      ],
+      "max_distance": 0.095
+    },
+    "g313_kurou_button": {
+      "template": "ui/70d65e1e96b1ed861259031a03383da09dd3fa5c717b9ba094e59ba26e0ea0ad.webp",
+      "region": [
+        0.7697916666666667,
+        0.8287037037037037,
+        0.8432291666666667,
+        0.8722222222222222
+      ],
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "313_2_01.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g313_kurou_discard_prompt": {
+      "template": "ui/e4d02951fc14954d10f1cbe2a2453cb34899413521e7202ffcc030cf72ef0fba.webp",
+      "region": [
+        0.19791666666666666,
+        0.7166666666666667,
+        0.7604166666666666,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g313_kurou_discard_prompt_step2_0231": {
+      "region": [
+        0.2140625,
+        0.7175925925925926,
+        0.6494791666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/9a25d135ae215fb731f056a303acf94bc2ef5b767d16fb07979b5ad4de5e7ee6.webp",
+      "max_distance": 0.084
+    },
+    "g313_only_last_slash": {
+      "template": "ui/7131b37d279e130e007e02d0d3da86cd72562b54f70e8a44f5df10406e04cecd.webp",
+      "region": [
+        0.1734375,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8425925925925926
+      ],
+      "max_distance": 0.09
+    },
+    "g313_peach_fourth_slot": {
+      "template": "ui/cd47ca25039aa1d5ea31ba294e0ea794c14f0e4dff6bebc9acb27ed1c47e6cd9.webp",
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.44375,
+        0.8351851851851851
+      ],
+      "max_distance": 0.095
+    },
+    "g313_peach_second_raised": {
+      "template": "ui/b1d4208b64eee10eda6daeab3af7bc82d788861ace95483fab805b53750ea428.webp",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.246875,
+        0.8148148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g313_peach_second_slot": {
+      "template": "ui/ee0bfd0d0fe971d799f7c129822e45e53a84d396795188004126477f2e3d0b2c.webp",
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.246875,
+        0.8351851851851851
+      ],
+      "max_distance": 0.09
+    },
+    "g313_peach_third_slot": {
+      "template": "ui/171388d688694cad63809aff08ef91ef3f5fecb372eb0e1e7b234455785397b8.webp",
+      "region": [
+        0.271875,
+        0.7666666666666667,
+        0.3453125,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g313_spade2_raised": {
+      "template": "ui/752deece9c841f94476be6609ec3cc97b3d53094f883d23b78b43f77d59695dc.webp",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1484375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g313_spade2_ready": {
+      "region": [
+        0.07291666666666667,
+        0.7648148148148148,
+        0.165625,
+        0.8314814814814815
+      ],
+      "template": "ui/a08b9f2b21131e38ec10aaf1f5967e62c02a040bbabbb8f0f1e884b2c1c25bc8.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "baseline",
+        "frame": "313_2_02.png",
+        "channel": "jiuyou"
+      }
+    },
+    "g313_sunce_1hp": {
+      "template": "ui/175e3dde5b812cfcd27337f951b9cf16a0d1d40e19d98576e528949283ef55ee.webp",
+      "region": [
+        0.6041666666666666,
+        0.14074074074074075,
+        0.6234375,
+        0.2796296296296296
+      ],
+      "max_distance": 0.125
+    },
+    "g313_sunce_portrait": {
+      "template": "ui/93c7ccd9d6e6a2ba12435fc8d6e6bdcfd07ba98d84a47bcbce19e48033c27e87.webp",
+      "region": [
+        0.6302083333333334,
+        0.041666666666666664,
+        0.7135416666666666,
+        0.15833333333333333
+      ],
+      "max_distance": 0.15
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "kurou_standard_1_2_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "kurou_standard_1_2_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "界黄盖本回合出牌阶段，点击苦肉技按钮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g313_kurou_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g313_kurou_button"
+      ]
+    },
+    {
+      "label": "苦肉选1/2黑桃2杀作弃牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "kurou_standard_1_2_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "kurou_standard_1_2_selected"
+      ],
+      "prefer_skip": true,
+      "timeout": 15,
+      "settle": 0,
+      "auxiliary": [
+        "g313_kurou_discard_prompt",
+        "g313_spade2_ready"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    {
+      "label": "确认苦肉弃置黑桃2杀",
+      "expect": [
+        "battle_active_confirm",
+        "kurou_standard_1_2_selected"
+      ],
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "诈降后从第三槽拖方块8杀至右上界孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.3072916666666667,
+          0.8685185185185185
+        ],
+        "end": [
+          0.6432291666666666,
+          0.15555555555555556
+        ],
+        "milliseconds": 480
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g313_diamond8_ready",
+        "g313_peach_fourth_slot",
+        "g313_sunce_portrait"
+      ]
+    },
+    {
+      "label": "第一张杀结算后，从第二槽拖方块7杀至右上界孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.20833333333333334,
+          0.8685185185185185
+        ],
+        "end": [
+          0.6432291666666666,
+          0.15555555555555556
+        ],
+        "milliseconds": 480
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g313_diamond7_ready",
+        "g313_peach_third_slot",
+        "g313_sunce_portrait"
+      ]
+    },
+    {
+      "label": "留下方块6杀，选择第二槽方块Q桃自救",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g313_peach_second_slot",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g313_peach_second_slot"
+      ]
+    },
+    {
+      "label": "确认抬起的方块Q桃，回复界黄盖",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g313_peach_second_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块Q桃已用且界孙策留1体力，结束出牌",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g313_only_last_slash",
+        "g313_sunce_1hp"
+      ]
+    },
+    {
+      "label": "界孙策攻击左上反贼并令其濒死，取消求桃",
+      "timeout": 45,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_cancel_button",
+        "g313_native_huangzu_dying"
+      ],
+      "auxiliary": [
+        "g313_huangzu_dying_prompt",
+        "g313_huangzu_dying_marker"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

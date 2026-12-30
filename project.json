@@ -1,0 +1,19 @@
+{
+  "name": "七步杀助手-乱来版",
+  "main": "main.js",
+  "versionName": "1.0.0",
+  "versionCode": 100,
+  "packageName": "com.nwll.qibusha.autojs6",
+  "libs": [
+    "OPENCV"
+  ],
+  "ignore": [
+    "logs",
+    "debug",
+    "tools",
+    ".git"
+  ],
+  "launchConfig": {
+    "hideLogs": false
+  }
+}

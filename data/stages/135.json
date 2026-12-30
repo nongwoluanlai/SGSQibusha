@@ -1,0 +1,1881 @@
+{
+  "stage": 135,
+  "title": "百兵陷阵",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1jeuu65EiF/?p=1&t=295",
+  "locators": {
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "g135_05_pick_ice_sword_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 7,
+        "layout": "standard"
+      }
+    },
+    "g135_11_pick_borrow_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g135_11_pick_borrow_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g135_15_pick_first_chain_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g135_15_pick_first_chain_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g135_19_pick_ancient_blade_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g135_19_pick_ancient_blade_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g135_23_pick_halberd_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g135_25_pick_diamond6_for_halberd_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g135_31_pick_club10_chain_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g135_35_pick_spade_q_chain_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g135_38_pick_final_thunder5_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g135_cao_cao_is_chained": {
+      "region": [
+        0.8604166666666667,
+        0.3138888888888889,
+        0.9916666666666667,
+        0.3592592592592593
+      ],
+      "template": "ui/0d639a08a64df348bd11c2d10a54fdd6aef6bc09d1f2050081533423ab45feb6.webp",
+      "max_distance": 0.108
+    },
+    "g135_cao_cao_selected": {
+      "region": [
+        0.8484375,
+        0.26851851851851855,
+        0.8635416666666667,
+        0.49722222222222223
+      ],
+      "selected_glow": 0.065
+    },
+    "g135_chain_club10_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/dc3b664247925869f38a8dd546c48bd765f3eadbb20e6213645114692613f2b0.webp",
+      "hand_state": "raised"
+    },
+    "g135_chain_club10_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/dc3b664247925869f38a8dd546c48bd765f3eadbb20e6213645114692613f2b0.webp",
+      "hand_state": "ready"
+    },
+    "g135_chain_spade_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/8e11e529ef050cd8aabd7a1ee55f76aa471e4068658dbeb9deb4dab32ee5daba.webp",
+      "hand_state": "raised"
+    },
+    "g135_chain_spade_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/8e11e529ef050cd8aabd7a1ee55f76aa471e4068658dbeb9deb4dab32ee5daba.webp",
+      "hand_state": "ready"
+    },
+    "g135_halberd_dq_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/cccd8f34a6b47b788c99f2cb58de4e50b68cca5edb86b199d19fc0ae6ec4756b.webp",
+      "hand_state": "raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.079
+    },
+    "g135_halberd_dq_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/cccd8f34a6b47b788c99f2cb58de4e50b68cca5edb86b199d19fc0ae6ec4756b.webp",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.079
+    },
+    "g135_hua_tuo_dead": {
+      "region": [
+        0.31979166666666664,
+        0.07407407407407407,
+        0.39739583333333334,
+        0.2935185185185185
+      ],
+      "template": "ui/6856595a7adc78e7c9f92fc81ee51f3f8539c4d41555b374a9a16a5982add878.webp",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "31_pick_club10_chain.png"
+      }
+    },
+    "g135_hua_tuo_dead_phase_prompt": {
+      "region": [
+        0.31979166666666664,
+        0.07407407407407407,
+        0.39739583333333334,
+        0.2935185185185185
+      ],
+      "template": "ui/6856595a7adc78e7c9f92fc81ee51f3f8539c4d41555b374a9a16a5982add878.webp",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "42_decline_last_sun_hao_rescue.png"
+      }
+    },
+    "g135_hua_tuo_is_chained": {
+      "region": [
+        0.2916666666666667,
+        0.12962962962962962,
+        0.41770833333333335,
+        0.1685185185185185
+      ],
+      "template": "ui/120b45d683a3840867c547da9e54b93afe8ef5072ed2f330aeaeb25c4cb31900.webp",
+      "max_distance": 0.103
+    },
+    "g135_hua_tuo_recovered_to_one": {
+      "region": [
+        0.2947916666666667,
+        0.26481481481481484,
+        0.31354166666666666,
+        0.2953703703703704
+      ],
+      "template": "ui/40fdf8eb0109821865b2bc93ef6c5ef50d3ef1fc240f03f8f8426b6478bb216f.webp",
+      "max_distance": 0.092
+    },
+    "g135_hua_tuo_rescue_after_sun_hao": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/cace9f11413a12098b7bb9ede9457e9c342f9b0d59378672cab90a8eb7c2a47b.webp",
+      "max_distance": 0.091
+    },
+    "g135_hua_tuo_rescue_after_sun_hao_phase_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/0a15822c94fac5169f989797ceb97308ff65e0f73783b89374ad2a5b05945bcd.webp",
+      "max_distance": 0.091,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "30_decline_second_hua_tuo_rescue.png"
+      }
+    },
+    "g135_hua_tuo_rescue_first_phase_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/0a15822c94fac5169f989797ceb97308ff65e0f73783b89374ad2a5b05945bcd.webp",
+      "max_distance": 0.091,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "22_decline_first_hua_tuo_rescue.png"
+      }
+    },
+    "g135_hua_tuo_selected": {
+      "region": [
+        0.284375,
+        0.10277777777777777,
+        0.2989583333333333,
+        0.30648148148148147
+      ],
+      "selected_glow": 0.065
+    },
+    "g135_ice_club2_fourth_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g135_ice_first_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 7,
+        "layout": "standard"
+      }
+    },
+    "g135_ice_hidden_left": {
+      "region": [
+        0.13020833333333334,
+        0.23703703703703705,
+        0.21927083333333333,
+        0.4305555555555556
+      ],
+      "template": "ui/083989180b141202b3fb85bc98f224f04bfd4a5de051a568b31c9ed125abf752.webp",
+      "max_distance": 0.091
+    },
+    "g135_ice_hidden_right": {
+      "region": [
+        0.23541666666666666,
+        0.23796296296296296,
+        0.321875,
+        0.43148148148148147
+      ],
+      "template": "ui/ede460e9c472155b8e8a7310e6635c07dea217da2337d0a4e300e3d834248f07.webp",
+      "max_distance": 0.091
+    },
+    "g135_ice_hidden_second_empty": {
+      "region": [
+        0.23541666666666666,
+        0.23796296296296296,
+        0.321875,
+        0.4305555555555556
+      ],
+      "template": "ui/0627e7cbe38d40f8b4621240afc783e2719c685633672c480b306aba91ccddc4.webp",
+      "max_distance": 0.086
+    },
+    "g135_ice_spade2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5f15bdd70fdab9ec9883d97d35e35bee23a090edc972e4fffc38f559b176a52f.webp",
+      "hand_state": "raised"
+    },
+    "g135_ice_spade2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5f15bdd70fdab9ec9883d97d35e35bee23a090edc972e4fffc38f559b176a52f.webp",
+      "hand_state": "ready"
+    },
+    "g135_ice_sword_offer": {
+      "region": [
+        0.23177083333333334,
+        0.7157407407407408,
+        0.7609375,
+        0.7444444444444445
+      ],
+      "template": "ui/ec20e66da112ce10a03d2632cadfd5137fba182b7d14bfd352d7ff315c412dbb.webp",
+      "max_distance": 0.112
+    },
+    "g135_ice_sword_title": {
+      "region": [
+        0.4359375,
+        0.12962962962962962,
+        0.5635416666666667,
+        0.1814814814814815
+      ],
+      "template": "ui/3ba8ff7d6071b0dd78c69d6adea7cf174ac3957befd8f8659fdc62d2cfc1172b.webp",
+      "max_distance": 0.097
+    },
+    "g135_ju_shou_dead": {
+      "region": [
+        0.06927083333333334,
+        0.2675925925925926,
+        0.15052083333333333,
+        0.4888888888888889
+      ],
+      "template": "ui/55cb50d5a93e416c9aacb1089ed52e1289e916f4d8d2335cb164447c9341937a.webp",
+      "max_distance": 0.104
+    },
+    "g135_ju_shou_is_chained": {
+      "region": [
+        0.04791666666666667,
+        0.3175925925925926,
+        0.17083333333333334,
+        0.36018518518518516
+      ],
+      "template": "ui/09617a5dca2a1534671b3461c8ee02137a8641768cab1a2a2e0fc80fbc9504ab.webp",
+      "max_distance": 0.106,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "38_pick_final_thunder5.png"
+      }
+    },
+    "g135_ju_shou_rescue": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/c07c706686511274698f1e011517c2afb795d1c7dc5ba450ae14b790b86c167a.webp",
+      "max_distance": 0.091
+    },
+    "g135_ju_shou_rescue_phase_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/10b236724724362f851dbb41434321d6cb614cef4780d48c13fbbe593810b63c.webp",
+      "max_distance": 0.091,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "43_decline_ju_shou_rescue.png"
+      }
+    },
+    "g135_ju_shou_selected": {
+      "region": [
+        0.03958333333333333,
+        0.2675925925925926,
+        0.052083333333333336,
+        0.4962962962962963
+      ],
+      "selected_glow": 0.065
+    },
+    "g135_native_active_xianzhen_prompt": {
+      "region": [
+        0.5979166666666667,
+        0.19166666666666668,
+        0.7010416666666667,
+        0.21944444444444444
+      ],
+      "template": "ui/9aa0b02522d3262d4f9443fd948d45517f3c2c903aeefbbfd5a252926cc984b0.webp",
+      "max_distance": 0.08
+    },
+    "g135_native_ancient_blade_equipped_prompt": {
+      "region": [
+        0.890625,
+        0.8851851851851852,
+        0.9822916666666667,
+        0.925
+      ],
+      "template": "ui/385dbf1927b15da1b1e653fc2cfc1e17fca8dca3758bd3e001dc3c3368d2db8c.webp",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "21_slash_sun_hao_with_thunder4.png"
+      }
+    },
+    "g135_native_sunhao_empty_prompt": {
+      "region": [
+        0.5765625,
+        0.30092592592592593,
+        0.6,
+        0.33796296296296297
+      ],
+      "template": "ui/219ace1b9d9e5bb97f66f0d530e16cbfc22077e30c78a14c31ad5d87d08fc04b.webp",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "21_slash_sun_hao_with_thunder4.png"
+      }
+    },
+    "g135_native_thunder_second_slot_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7601851851851852,
+        0.253125,
+        0.8277777777777777
+      ],
+      "template": "ui/5ddfabadfea7abc7b082830a742a328320422bed6a1e227275a2ed39feeacaf4.webp",
+      "max_distance": 0.08
+    },
+    "g135_own_halberd_during_rescue": {
+      "region": [
+        0.9166666666666666,
+        0.8888888888888888,
+        0.9885416666666667,
+        0.9194444444444444
+      ],
+      "template": "ui/ce067ba7b317f4b321e537f2436b0fec38c7afb54758c1ccc2ced60b5acb7217.webp",
+      "max_distance": 0.089
+    },
+    "g135_own_halberd_during_rescue_phase_prompt": {
+      "region": [
+        0.9166666666666666,
+        0.8888888888888888,
+        0.9885416666666667,
+        0.9194444444444444
+      ],
+      "template": "ui/ce067ba7b317f4b321e537f2436b0fec38c7afb54758c1ccc2ced60b5acb7217.webp",
+      "max_distance": 0.089
+    },
+    "g135_own_halberd_equipped": {
+      "region": [
+        0.8885416666666667,
+        0.8537037037037037,
+        0.9958333333333333,
+        0.8870370370370371
+      ],
+      "template": "ui/6284c360cfbba58f2b75ea8691ca7644a781209428ec44c3791b14c35a6a1bee.webp",
+      "max_distance": 0.11,
+      "alternate": {
+        "template": "ui/g135_halberd_live.png"
+      }
+    },
+    "g135_pindian_club3_shown": {
+      "region": [
+        0.39427083333333335,
+        0.33796296296296297,
+        0.47291666666666665,
+        0.4203703703703704
+      ],
+      "template": "ui/4a2ffda830e03b9d95629807fe8808f4fde15df6711ff8e458bcc616f6910fcd.webp",
+      "max_distance": 0.101
+    },
+    "g135_pindian_club3_sixth_ready": {
+      "hand_slot_ready": {
+        "slot": 6,
+        "count": 8,
+        "layout": "standard"
+      }
+    },
+    "g135_pindian_club3_sixth_selected": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 8,
+        "layout": "standard"
+      }
+    },
+    "g135_pindian_club3_slot2": {
+      "region": [
+        0.45625,
+        0.7638888888888888,
+        0.5291666666666667,
+        0.8361111111111111
+      ],
+      "template": "ui/4e5b0299b1449136f4dae45be25ce9c20d790540f7a254010eed8d056b2bca1a.webp",
+      "max_distance": 0.084
+    },
+    "g135_pindian_green_confirm": {
+      "region": [
+        0.4479166666666667,
+        0.5907407407407408,
+        0.5442708333333334,
+        0.637962962962963
+      ],
+      "template": "ui/f377277d17a40e9d6d22756ca5211ff29152cd2a57c2b533136f14b402ab789f.webp",
+      "max_distance": 0.094
+    },
+    "g135_pindian_title_waiting": {
+      "region": [
+        0.4583333333333333,
+        0.21481481481481482,
+        0.5567708333333333,
+        0.27685185185185185
+      ],
+      "template": "ui/4a6c095952e2a54a05ce974069461c82a790ecf08afcd6165afecdd38c935095.webp",
+      "max_distance": 0.102
+    },
+    "g135_slash_club2_slot2": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.459375,
+        0.8305555555555556
+      ],
+      "template": "ui/fb348872f399f8cc14f01877dd39fcab6ec9368b25bc4589f0cf56a3a3ffe1bd.webp",
+      "max_distance": 0.084
+    },
+    "g135_spade2_vine_in_ice_panel": {
+      "region": [
+        0.234375,
+        0.487962962962963,
+        0.3223958333333333,
+        0.6898148148148148
+      ],
+      "template": "ui/07c429549cdf9ffdd562aec5728ec7e463549dd6dff79f4e4cb471c63402268f.webp",
+      "max_distance": 0.104
+    },
+    "g135_sun_hao_dead": {
+      "region": [
+        0.5989583333333334,
+        0.07222222222222222,
+        0.68125,
+        0.29907407407407405
+      ],
+      "template": "ui/0dab5f6b9b68e38564b72f9f45ed821a17b946c774f8d38b5dde80140094e698.webp",
+      "max_distance": 0.106
+    },
+    "g135_sun_hao_dead_phase_prompt": {
+      "region": [
+        0.5989583333333334,
+        0.07222222222222222,
+        0.68125,
+        0.29907407407407405
+      ],
+      "template": "ui/6c31e53d05eac98421cb89ec7e5cc9c76af5f7587bd95525fd3658b4f17677f2.webp",
+      "max_distance": 0.106,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "43_decline_ju_shou_rescue.png"
+      }
+    },
+    "g135_sun_hao_empty": {
+      "region": [
+        0.5739583333333333,
+        0.2972222222222222,
+        0.5927083333333333,
+        0.33055555555555555
+      ],
+      "template": "ui/ed19c083e238d5a9b8ac6fcd3bf420e8ee7ebbcbf6ffb66ca4799803c6f6a14e.webp",
+      "max_distance": 0.097
+    },
+    "g135_sun_hao_empty_prompt": {
+      "region": [
+        0.5739583333333333,
+        0.2972222222222222,
+        0.5927083333333333,
+        0.33055555555555555
+      ],
+      "template": "ui/afc609af69ceafdf2b40b72d47b13086a2d29e2185df8e6b243b66f04a3f979c.webp",
+      "max_distance": 0.097,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "21_slash_sun_hao_with_thunder4.png"
+      }
+    },
+    "g135_sun_hao_is_chained": {
+      "region": [
+        0.5765625,
+        0.13333333333333333,
+        0.7015625,
+        0.1648148148148148
+      ],
+      "template": "ui/2f9de4fc2b03cfe4f1f39f60bd3723d6fcf21b8a088cf55a0ad13cb7e3364d7c.webp",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "35_pick_spade_q_chain.png"
+      }
+    },
+    "g135_sun_hao_rescue_before_hua_tuo_phase_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/d4778db314a798bdd451cb2ce08c79e7a73f78877a222cfa0e099afdeccbe246.webp",
+      "max_distance": 0.091,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "29_decline_first_sun_hao_rescue.png"
+      }
+    },
+    "g135_sun_hao_rescue_final_wave_phase_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4005208333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/3e102e84de970bedd6ef6bf5f1ca4f6363cf7989bac4f31ef676008cefaafeaf.webp",
+      "max_distance": 0.091,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "42_decline_last_sun_hao_rescue.png"
+      }
+    },
+    "g135_sun_hao_selected": {
+      "region": [
+        0.5677083333333334,
+        0.1,
+        0.5828125,
+        0.30833333333333335
+      ],
+      "selected_glow": 0.065
+    },
+    "g135_thunder_spade5_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/3f8db44bbb81255365ee6138720fc111246aec8909b42d474090098a0ec1ac9c.webp",
+      "hand_state": "raised"
+    },
+    "g135_thunder_spade5_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/3f8db44bbb81255365ee6138720fc111246aec8909b42d474090098a0ec1ac9c.webp",
+      "hand_state": "ready"
+    },
+    "g135_xianzhen_button": {
+      "region": [
+        0.7640625,
+        0.8361111111111111,
+        0.84375,
+        0.8972222222222223
+      ],
+      "template": "ui/01707b785011eadd6b358d3addb9953ef805f456b0f9b8edbd02de7933fa8f95.webp",
+      "max_distance": 0.105
+    },
+    "g135_xianzhen_choose_enemy_prompt": {
+      "region": [
+        0.23541666666666666,
+        0.7166666666666667,
+        0.7578125,
+        0.7435185185185185
+      ],
+      "template": "ui/830dfcd3aa7a2d1de27b36e84cc7df5552dcd7de979d8808be74400ca422cb99.webp",
+      "max_distance": 0.115
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_041812_5477b7",
+        "frame": "42_decline_last_sun_hao_rescue.png"
+      }
+    },
+    "g135_table_picker_wide_equipment_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g135_table_picker_482_388_30_present": {
+      "region": [
+        0.23541666666666666,
+        0.26481481481481484,
+        0.26666666666666666,
+        0.3277777777777778
+      ],
+      "min_brightness": 0.52
+    },
+    "wide_card_picker_skill_progress": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "g135_table_picker_286_388_30_present": {
+      "region": [
+        0.13333333333333333,
+        0.26481481481481484,
+        0.16458333333333333,
+        0.3277777777777778
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "actions": [
+    {
+      "label": "开局发动高顺的陷阵",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": "g135_xianzhen_button",
+      "expect": [
+        "battle_idle",
+        "g135_xianzhen_button",
+        "g135_ice_spade2_ready"
+      ]
+    },
+    {
+      "label": "选右上孙皓为陷阵拼点目标",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.6432291666666666,
+        0.1675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g135_xianzhen_choose_enemy_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g135_xianzhen_choose_enemy_prompt",
+        "g135_sun_hao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对孙皓后确认陷阵",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_active_confirm",
+        "g135_xianzhen_choose_enemy_prompt",
+        "g135_sun_hao_selected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "拼点选梅花3杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "g135_pindian_title_waiting",
+        "g135_pindian_club3_sixth_ready"
+      ],
+      "skip_if": [
+        "g135_pindian_green_confirm",
+        "g135_pindian_club3_sixth_selected"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g135_pindian_club3_slot2"
+      ],
+      "tap": [
+        0.4921875,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 6,
+        "count": 8,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 4,
+        "label": "拼点选梅花3杀",
+        "count": 8,
+        "slot": 2,
+        "card": "♣3杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "在陷阵中央窄按钮确认梅花3杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": "g135_pindian_green_confirm",
+      "expect": [
+        "g135_pindian_green_confirm",
+        "g135_pindian_club3_sixth_selected"
+      ],
+      "auxiliary": [
+        "g135_pindian_club3_shown"
+      ]
+    },
+    {
+      "label": "陷阵胜出后选黑桃2寒冰剑",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g135_native_active_xianzhen_prompt",
+        "g135_ice_first_slot_ready"
+      ],
+      "auxiliary": [
+        "g135_ice_spade2_ready"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 7,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "陷阵胜出后选黑桃2寒冰剑",
+        "count": 7,
+        "slot": 7,
+        "card": "♠2寒冰剑",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "装备寒冰剑",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_05_pick_ice_sword_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g135_ice_spade2_raised"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "把第4槽梅花2杀拖到有陷阵标记的孙皓",
+      "timeout": 14,
+      "settle": 0.1,
+      "swipe": {
+        "end": [
+          0.6432291666666666,
+          0.1675925925925926
+        ],
+        "milliseconds": 720,
+        "start": [
+          0.4036458333333333,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g135_ice_club2_fourth_ready",
+        "g135_native_active_xianzhen_prompt"
+      ],
+      "auxiliary": [
+        "g135_slash_club2_slot2"
+      ],
+      "fixed_hand_slot": {
+        "slot": 4,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    {
+      "label": "确认发动寒冰剑",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_active_confirm",
+        "g135_ice_sword_offer"
+      ],
+      "skip_if": [
+        "table_picker_timer",
+        "table_picker_first_hand_overlap_present",
+        "table_picker_second_hand_overlap_present",
+        "table_picker_third_hand_overlap_empty",
+        "table_picker_armor_overlap_present"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g135_ice_sword_title",
+        "g135_ice_hidden_left",
+        "g135_ice_hidden_right",
+        "g135_spade2_vine_in_ice_panel"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "寒冰剑先弃手牌区右侧背面牌，录像为黑桃A闪电",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g135_table_picker_wide_equipment_progress",
+        "g135_table_picker_482_388_30_present",
+        "table_picker_first_hand_overlap_present",
+        "table_picker_second_hand_overlap_present",
+        "table_picker_third_hand_overlap_empty",
+        "table_picker_armor_overlap_present"
+      ],
+      "expect_any": [
+        [
+          "wide_card_picker_skill_progress",
+          "g135_table_picker_482_388_30_present",
+          "table_picker_first_hand_overlap_present",
+          "table_picker_second_hand_overlap_present",
+          "table_picker_third_hand_overlap_empty",
+          "table_picker_armor_overlap_present"
+        ]
+      ],
+      "auxiliary": [
+        "g135_ice_sword_title",
+        "g135_ice_hidden_left",
+        "g135_ice_hidden_right",
+        "g135_spade2_vine_in_ice_panel"
+      ],
+      "tap": [
+        0.25104166666666666,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 2,
+        "layout": "wide_equipment",
+        "count": 2
+      }
+    },
+    {
+      "label": "寒冰剑弃最后一张左背面牌，录像为方块A决斗",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g135_table_picker_wide_equipment_progress",
+        "g135_table_picker_286_388_30_present",
+        "table_picker_first_hand_overlap_present",
+        "table_picker_second_hand_overlap_empty",
+        "table_picker_armor_overlap_present"
+      ],
+      "expect_any": [
+        [
+          "wide_card_picker_skill_progress",
+          "g135_table_picker_286_388_30_present",
+          "table_picker_first_hand_overlap_present",
+          "table_picker_second_hand_overlap_empty",
+          "table_picker_armor_overlap_present"
+        ]
+      ],
+      "auxiliary": [
+        "g135_ice_sword_title",
+        "g135_ice_hidden_left",
+        "g135_ice_hidden_second_empty",
+        "g135_spade2_vine_in_ice_panel"
+      ],
+      "tap": [
+        0.14895833333333333,
+        0.3592592592592593
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "layout": "wide_equipment",
+        "count": 1
+      }
+    },
+    {
+      "label": "按2/5选梅花Q借刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g135_11_pick_borrow_slot_ready"
+      ],
+      "auxiliary": [
+        "g135_sun_hao_empty",
+        "card_borrow_club_q_ready"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    {
+      "label": "先选左上持方天画戟的华佗",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.3578125,
+        0.16296296296296298
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g135_11_pick_borrow_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g135_11_pick_borrow_selected",
+          "g135_hua_tuo_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g135_11_pick_borrow_selected",
+          "g135_hua_tuo_selected",
+          "g135_ju_shou_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选最左沮授为借刀受杀者",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.109375,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g135_11_pick_borrow_selected",
+        "g135_hua_tuo_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g135_11_pick_borrow_selected",
+          "g135_hua_tuo_selected",
+          "g135_ju_shou_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认借刀，华佗未出杀后拿到方天画戟",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_11_pick_borrow_selected",
+        "g135_hua_tuo_selected",
+        "g135_ju_shou_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_borrow_club_q_raised",
+          "g135_hua_tuo_selected",
+          "g135_ju_shou_selected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "按3/5选黑桃J铁索",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g135_15_pick_first_chain_slot_ready"
+      ],
+      "auxiliary": [
+        "card_chain_spade_j_ready",
+        "g135_halberd_dq_ready"
+      ],
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    {
+      "label": "先选仍穿藤甲的孙皓为铁索对象",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.6432291666666666,
+        0.1675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g135_15_pick_first_chain_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g135_15_pick_first_chain_selected",
+          "g135_sun_hao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选华佗，与孙皓同一次横置",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.3578125,
+        0.16296296296296298
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_15_pick_first_chain_selected",
+        "g135_sun_hao_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g135_15_pick_first_chain_selected",
+          "g135_sun_hao_selected",
+          "g135_hua_tuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对第一轮铁索为孙皓和华佗",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_15_pick_first_chain_selected",
+        "g135_sun_hao_selected",
+        "g135_hua_tuo_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g135_sun_hao_selected",
+          "g135_hua_tuo_selected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "按1/4选黑桃A古锭刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g135_19_pick_ancient_blade_slot_ready"
+      ],
+      "auxiliary": [
+        "g135_hua_tuo_is_chained",
+        "g135_sun_hao_is_chained",
+        "card_ancient_blade_spade_a_ready"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_19_pick_ancient_blade_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_ancient_blade_spade_a_raised"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "把第二槽黑桃4雷杀拖到空手孙皓",
+      "timeout": 14,
+      "settle": 0.1,
+      "swipe": {
+        "end": [
+          0.6432291666666666,
+          0.1675925925925926
+        ],
+        "milliseconds": 720,
+        "start": [
+          0.20729166666666668,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g135_native_ancient_blade_equipped_prompt",
+        "g135_native_sunhao_empty_prompt",
+        "g135_native_thunder_second_slot_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g135_native_ancient_blade_equipped_prompt",
+          "g135_sun_hao_empty_prompt",
+          "card_slash_thunder_spade_4_ready_prompt"
+        ]
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "把第二槽黑桃4雷杀拖到空手孙皓",
+        "count": 3,
+        "slot": 2,
+        "card": "♠4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "第一次华佗求桃取消，等待其用方块Q桃自救",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g135_hua_tuo_rescue_first_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g135_halberd_dq_ready",
+        "card_slash_diamond_6_ready",
+        "g135_hua_tuo_recovered_to_one"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "华佗自救后选择方块Q方天画戟代替古锭刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_idle",
+        "g135_halberd_dq_ready",
+        "card_slash_diamond_6_ready",
+        "g135_hua_tuo_recovered_to_one"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "华佗自救后选择方块Q方天画戟代替古锭刀",
+        "count": 2,
+        "slot": 2,
+        "card": "♦Q方天画戟",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "装备方天画戟",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_23_pick_halberd_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g135_halberd_dq_raised"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择第一槽最后一张方块6杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_idle",
+        "g135_own_halberd_equipped",
+        "card_slash_diamond_6_ready"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "选择第一槽最后一张方块6杀",
+        "count": 1,
+        "slot": 1,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "已选孙皓，再点左上华佗作为第二目标",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.3578125,
+        0.16296296296296298
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g135_sun_hao_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g135_sun_hao_selected",
+        "g135_hua_tuo_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再点最左沮授，形成方块6杀三目标",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.109375,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g135_sun_hao_selected",
+        "g135_hua_tuo_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g135_sun_hao_selected",
+        "g135_hua_tuo_selected",
+        "g135_ju_shou_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对三目标后确认方天画戟的方块6杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_25_pick_diamond6_for_halberd_selected",
+        "g135_sun_hao_selected",
+        "g135_hua_tuo_selected",
+        "g135_ju_shou_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_slash_diamond_6_raised",
+          "g135_sun_hao_selected",
+          "g135_hua_tuo_selected",
+          "g135_ju_shou_selected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "取消第一次孙皓求桃，等华佗救他",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g135_sun_hao_rescue_before_hua_tuo_phase_prompt",
+        "g135_own_halberd_during_rescue_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g135_hua_tuo_rescue_after_sun_hao",
+          "g135_own_halberd_during_rescue"
+        ],
+        [
+          "battle_idle",
+          "g135_hua_tuo_dead",
+          "g135_chain_club10_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "取消第二次华佗求桃，等待华佗阵亡奖励三张牌",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g135_hua_tuo_rescue_after_sun_hao_phase_prompt",
+        "g135_own_halberd_during_rescue_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g135_hua_tuo_dead",
+        "g135_chain_club10_ready",
+        "g135_chain_spade_q_ready",
+        "g135_thunder_spade5_ready"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "选华佗阵亡后新拿的梅花10铁索",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_idle",
+        "g135_hua_tuo_dead",
+        "g135_chain_club10_ready",
+        "g135_chain_spade_q_ready",
+        "g135_thunder_spade5_ready"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 32,
+        "label": "选华佗阵亡后新拿的梅花10铁索",
+        "count": 3,
+        "slot": 2,
+        "card": "♣10铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "再次横置右上孙皓",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.6432291666666666,
+        0.1675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g135_chain_club10_raised"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g135_chain_club10_raised",
+        "g135_sun_hao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再点最左沮授一起横置",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.109375,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g135_chain_club10_raised",
+        "g135_sun_hao_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g135_chain_club10_raised",
+        "g135_sun_hao_selected",
+        "g135_ju_shou_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对梅花10铁索的孙皓、沮授并确认",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_31_pick_club10_chain_selected",
+        "g135_sun_hao_selected",
+        "g135_ju_shou_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g135_chain_club10_raised",
+          "g135_sun_hao_selected",
+          "g135_ju_shou_selected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择黑桃Q铁索连环",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_idle",
+        "g135_chain_spade_q_ready",
+        "g135_sun_hao_is_chained",
+        "g135_ju_shou_is_chained"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 36,
+        "label": "选择黑桃Q铁索连环",
+        "count": 2,
+        "slot": 1,
+        "card": "♠Q铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "黑桃Q铁索只选最右神曹操",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.9229166666666667,
+        0.3638888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g135_chain_spade_q_raised"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g135_chain_spade_q_raised",
+        "g135_cao_cao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认仅横置神曹操，保留另外两人的铁链",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_35_pick_spade_q_chain_selected",
+        "g135_cao_cao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g135_chain_spade_q_raised",
+          "g135_cao_cao_selected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选最后一张黑桃5雷杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_idle",
+        "g135_thunder_spade5_ready",
+        "g135_sun_hao_is_chained",
+        "g135_ju_shou_is_chained",
+        "g135_cao_cao_is_chained"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "recorded_hand_slot": {
+        "step": 39,
+        "label": "选最后一张黑桃5雷杀",
+        "count": 1,
+        "slot": 1,
+        "card": "♠5雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 5
+      }
+    },
+    {
+      "label": "孙皓已选后，添加最左沮授为第二目标",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.109375,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g135_thunder_spade5_raised",
+        "g135_sun_hao_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g135_thunder_spade5_raised",
+        "g135_sun_hao_selected",
+        "g135_ju_shou_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "添加最右神曹操作为第三目标",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": [
+        0.9229166666666667,
+        0.3638888888888889
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g135_thunder_spade5_raised",
+        "g135_sun_hao_selected",
+        "g135_ju_shou_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g135_thunder_spade5_raised",
+        "g135_sun_hao_selected",
+        "g135_ju_shou_selected",
+        "g135_cao_cao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认三目标雷杀，等曹操归心拿走藤甲和狮子",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g135_38_pick_final_thunder5_selected",
+        "g135_sun_hao_selected",
+        "g135_ju_shou_selected",
+        "g135_cao_cao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g135_thunder_spade5_raised",
+          "g135_sun_hao_selected",
+          "g135_ju_shou_selected",
+          "g135_cao_cao_selected"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "取消最后一轮孙皓求桃，等沮授濒死",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g135_sun_hao_rescue_final_wave_phase_prompt",
+        "g135_hua_tuo_dead_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g135_ju_shou_rescue",
+          "g135_sun_hao_dead"
+        ],
+        [
+          "g135_ju_shou_dead",
+          "g135_sun_hao_dead"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "取消沮授求桃后等待胜利",
+      "timeout": 14,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g135_ju_shou_rescue_phase_prompt",
+        "g135_sun_hao_dead_phase_prompt"
+      ],
+      "skip_if": [
+        "g135_ju_shou_dead",
+        "g135_sun_hao_dead",
+        "g135_hua_tuo_dead"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_thunder_spade_4_ready_prompt",
+    "g135_chain_club10_raised",
+    "g135_chain_club10_ready",
+    "g135_chain_spade_q_raised",
+    "g135_chain_spade_q_ready",
+    "g135_halberd_dq_raised",
+    "g135_halberd_dq_ready",
+    "g135_ice_spade2_raised",
+    "g135_ice_spade2_ready",
+    "g135_thunder_spade5_raised",
+    "g135_thunder_spade5_ready"
+  ],
+  "kind": "recipe"
+}

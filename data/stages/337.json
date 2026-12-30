@@ -1,0 +1,951 @@
+{
+  "stage": 337,
+  "title": "良言规劝",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=137",
+  "requires_manual": false,
+  "locators": {
+    "card_slash_club_2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_club_2_disabled": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "disabled"
+    },
+    "card_slash_club_3_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_3_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_archers_heart_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "ready"
+    },
+    "card_archers_heart_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "raised"
+    },
+    "card_wine_diamond_9_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "ready"
+    },
+    "card_wine_diamond_9_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_diamond_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_diamond_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_club_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_club_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "raised"
+    },
+    "g337_armor_equipped_sun": {
+      "region": [
+        0.46041666666666664,
+        0.2657407407407407,
+        0.5348958333333333,
+        0.29907407407407405
+      ],
+      "template": "ui/1f977c934af1a7055821c9e718236351d4fc890f4183ab9f311d989bdb71c579.webp",
+      "max_distance": 0.09
+    },
+    "g337_borrow_prompt": {
+      "region": [
+        0.20416666666666666,
+        0.7138888888888889,
+        0.7286458333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/663c2e2cbbda9df4c04e31235d3251c40a15fc0995a05f9e39b1fdd57b609aea.webp",
+      "max_distance": 0.085
+    },
+    "g337_borrowed_sword_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/b0afacb15ae0323c62ff27c0c5cb895a402895d76ab21bc451ad3a5bc460af13.webp",
+      "max_distance": 0.106
+    },
+    "g337_borrowed_sword_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/dca2745224b2bee1d08194badee0e2d4bb520366bab1abebd7b7d3a1095ac5cb.webp",
+      "max_distance": 0.106
+    },
+    "g337_club4_dismantle": {
+      "region": [
+        0.2734375,
+        0.7675925925925926,
+        0.3515625,
+        0.8268518518518518
+      ],
+      "template": "ui/9f1bdbd2f09d489617e0208f1da3d79443c7b5eea062d4bdccf55491c98a5b2b.webp",
+      "max_distance": 0.106
+    },
+    "g337_club4_dismantle_raised": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3515625,
+        0.8083333333333333
+      ],
+      "template": "ui/200064646c7f381f28c6929a7d7ffd7cab887ea0907517b80fd980b88cd574fd.webp",
+      "max_distance": 0.106
+    },
+    "g337_diamond6_slash_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/95702fbbae3ae0f60b488da64724ebdcac4c3b4991612439749b0d79f1da3dae.webp",
+      "max_distance": 0.106
+    },
+    "g337_diamond6_slash_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/b590db8dc5ce7d1e1caf498c0cafb2ca8de309ee04ea26365ac3901309edae58.webp",
+      "max_distance": 0.106
+    },
+    "g337_dismantle_panel_title": {
+      "region": [
+        0.4239583333333333,
+        0.1537037037037037,
+        0.5921875,
+        0.2212962962962963
+      ],
+      "template": "ui/fae71be7e189f6a9bf74fa62f29d796806ed55deffa2832dd0228d5439a49d9c.webp",
+      "max_distance": 0.11
+    },
+    "g337_donate_sword_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/931b6fc1e9fd62d68d752ca688103ed3db8e4ab3b7771fa7039cc8c2e67ed5b7.webp",
+      "max_distance": 0.106
+    },
+    "g337_donate_sword_ready": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/5c4fa3f2fd2e37a5a325a613f68a6cf5dfcc3d6b1c0cd2f5dabc71d2690b901b.webp",
+      "max_distance": 0.106
+    },
+    "g337_fan_convert_prompt": {
+      "region": [
+        0.2760416666666667,
+        0.7138888888888889,
+        0.7182291666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/72803c4fd3117a6912f6e730fc26cf8ae93175cd63577fa85b8dd8bdffb1f05f.webp",
+      "max_distance": 0.085
+    },
+    "g337_fan_equipped_self": {
+      "region": [
+        0.8963541666666667,
+        0.887962962962963,
+        0.9916666666666667,
+        0.9222222222222223
+      ],
+      "template": "ui/891cdc16d1cc37d8ed71654dcaadcbf567f710850514fa1f666c040661062c16.webp",
+      "max_distance": 0.14
+    },
+    "g337_fan_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/5b7c1e83a94818193f8f4e507c5b807c00fdfc568a6ade3159832ccc4944e19a.webp",
+      "max_distance": 0.106
+    },
+    "g337_fan_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/95cd3342987c5acbe1c578f2b83e4992db61e96f498294bb80ee60133d39f59d.webp",
+      "max_distance": 0.106
+    },
+    "g337_first_panel_diamond2_dodge_slot1": {
+      "region": [
+        0.11770833333333333,
+        0.25555555555555554,
+        0.21145833333333333,
+        0.47129629629629627
+      ],
+      "template": "ui/af0976beb4e88eb3bd0c107887528643fd50666d773ef56a6052a194d5edfa18.webp",
+      "max_distance": 0.09
+    },
+    "g337_first_panel_third_dodge": {
+      "region": [
+        0.32864583333333336,
+        0.2574074074074074,
+        0.4046875,
+        0.35648148148148145
+      ],
+      "template": "ui/dd7ffc75d23bc25417a6b354fbbf76af92a7d410fc229d1453e1d4d81a822a35.webp",
+      "max_distance": 0.09
+    },
+    "g337_heartq_dismantle": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/498a14e7fe76dd9d911aa28e4cebee377be99ed80956c133a554eadbc3e166f1.webp",
+      "max_distance": 0.106
+    },
+    "g337_heartq_dismantle_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/a36ba7cbccb22001f1a9028803459533708e0be3067867f66ce44ffa45dd249f.webp",
+      "max_distance": 0.106
+    },
+    "g337_panel_sun_owner": {
+      "region": [
+        0.45625,
+        0.06296296296296296,
+        0.55,
+        0.14351851851851852
+      ],
+      "template": "ui/bd04b52f56dbf99f29e156f168e2991677e20e84a80e685600c993d72880b2ce.webp",
+      "max_distance": 0.12
+    },
+    "g337_returned_sword_raised": {
+      "region": [
+        0.371875,
+        0.7490740740740741,
+        0.45,
+        0.8083333333333333
+      ],
+      "template": "ui/9ed2ac3be645d2f31d8d4ff5f1ae9f97c22327443b7993b29fdd2edfa0c20e28.webp",
+      "max_distance": 0.106
+    },
+    "g337_returned_sword_ready": {
+      "region": [
+        0.371875,
+        0.7675925925925926,
+        0.45,
+        0.8268518518518518
+      ],
+      "template": "ui/85a48b4d17fbd3e138767d54d1abbfb7d8e02bfbd065f831018f334ad4ae3303.webp",
+      "max_distance": 0.106
+    },
+    "g337_second_panel_diamondj_dodge_slot1": {
+      "region": [
+        0.11770833333333333,
+        0.25555555555555554,
+        0.21145833333333333,
+        0.47129629629629627
+      ],
+      "template": "ui/ce48a710d03640767d8074a1194bbc074a90bc61c81e5c60724d1c3f8b5b7fbe.webp",
+      "max_distance": 0.09
+    },
+    "g337_second_panel_second_dodge": {
+      "region": [
+        0.221875,
+        0.2601851851851852,
+        0.3020833333333333,
+        0.3435185185185185
+      ],
+      "template": "ui/9dd7bdcbb33c3da4faa33211931dfeea19a17d20a3ed2c2387d9ddd547a0386f.webp",
+      "max_distance": 0.09
+    },
+    "g337_self_selected": {
+      "region": [
+        0.8583333333333333,
+        0.7157407407407408,
+        0.8802083333333334,
+        0.8148148148148148
+      ],
+      "selected_glow": 0.015
+    },
+    "g337_spade3_dismantle": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/00a6c28771535761cc98f1580cb69dadc42f099c79fad2fa61c480eb4e9b33c6.webp",
+      "max_distance": 0.106
+    },
+    "g337_spade3_dismantle_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/46e752192282d8304814615d950db2b4815294386100d886c9e90f58cd56741e.webp",
+      "max_distance": 0.106
+    },
+    "g337_sun_dying": {
+      "region": [
+        0.36354166666666665,
+        0.7138888888888889,
+        0.6317708333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/b759d141ea324622b557712a82c864a59a23c99bae959cb0ea4a5b100ba70333.webp",
+      "max_distance": 0.085
+    },
+    "g337_sun_keeps_vine_armor": {
+      "region": [
+        0.46041666666666664,
+        0.26851851851851855,
+        0.5322916666666667,
+        0.29907407407407405
+      ],
+      "template": "ui/3d3b45eb4a190d4208446f05a04af84acddcff00f7d10b8dce643b7895605beb.webp",
+      "max_distance": 0.09
+    },
+    "g337_sun_selected": {
+      "region": [
+        0.4265625,
+        0.09074074074074075,
+        0.44583333333333336,
+        0.3333333333333333
+      ],
+      "selected_glow": 0.045
+    },
+    "g337_sword_equipped_sun": {
+      "region": [
+        0.4588541666666667,
+        0.23981481481481481,
+        0.5348958333333333,
+        0.29444444444444445
+      ],
+      "template": "ui/172b293518f1043b4183d02eb767dff55c28704e6e526cb9ecc7dfae536b6800.webp",
+      "max_distance": 0.09
+    },
+    "g337_sword_returned_to_sun": {
+      "region": [
+        0.4588541666666667,
+        0.23981481481481481,
+        0.5348958333333333,
+        0.29444444444444445
+      ],
+      "template": "ui/1cd8dd2ab387ade571a2b149a1cf6223f8fd372563de83c7db2d3caf860bc638.webp",
+      "max_distance": 0.09
+    },
+    "g337_third_panel_diamond2_dodge_slot1": {
+      "region": [
+        0.11770833333333333,
+        0.25555555555555554,
+        0.21145833333333333,
+        0.47129629629629627
+      ],
+      "template": "ui/3495b872c6acfd4329385fa9f518d5fbfce050a69d1313781f616571121f50e8.webp",
+      "max_distance": 0.09
+    },
+    "g337_third_panel_empty_second_slot": {
+      "region": [
+        0.221875,
+        0.2601851851851852,
+        0.3020833333333333,
+        0.3435185185185185
+      ],
+      "template": "ui/f72823d58024e43660cadcbb596a8b287cab757498b3f8199a57e3b5e9a03bde.webp",
+      "max_distance": 0.09
+    },
+    "g337_victory_mvp": {
+      "region": [
+        0.5291666666666667,
+        0.20092592592592592,
+        0.8953125,
+        0.37222222222222223
+      ],
+      "template": "ui/607eaef1df33a9ad37a1dad8099c09f68abbd7007b54e18a93e27a8e85709370.webp",
+      "max_distance": 0.09
+    },
+    "g337_vine_armor_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/ac93fd39a28304b1be2d62c06a722e066052e2de6377d899dcc73f56800ab14f.webp",
+      "max_distance": 0.106
+    },
+    "g337_vine_armor_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/0ebf6a118b619f78de8e46e9cbef3fc0852606427145a9d817f6ba7b97b72130.webp",
+      "max_distance": 0.106
+    },
+    "g337_vine_armor_ready_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.165625,
+        0.8287037037037037
+      ],
+      "template": "ui/b1c2eef1af85145949c179ab948b7f99a254d6fc5323d40aeb5f4c716921ae1d.webp",
+      "max_distance": 0.084
+    },
+    "g337_zhijian_button": {
+      "region": [
+        0.7734375,
+        0.8333333333333334,
+        0.8526041666666667,
+        0.8935185185185185
+      ],
+      "template": "ui/b95a58e83710a6765136ee50484e9295051a31ddb640edc5d540dd4057a5eaf2.webp",
+      "max_distance": 0.12
+    },
+    "g337_zhijian_prompt": {
+      "region": [
+        0.24791666666666667,
+        0.7138888888888889,
+        0.7505208333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/6dd4781f4cdaa3ddf6f0e509d30c73287d00f29b1def84b678dcf0c148d45c23.webp",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "第一槽有黑桃2藤甲，点击第一次直谏",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_zhijian_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_vine_armor_ready",
+        "g337_zhijian_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g337_vine_armor_ready_step2_0231",
+          "g337_zhijian_button"
+        ]
+      ]
+    },
+    {
+      "label": "选中直谏后孙权已自动亮框，选择黑桃2藤甲",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_vine_armor_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g337_zhijian_prompt",
+        "g337_sun_selected",
+        "g337_vine_armor_ready"
+      ]
+    },
+    {
+      "label": "藤甲抬起且孙权已选中，确认转交藤甲",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_vine_armor_raised",
+        "g337_zhijian_prompt",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权已装备藤甲，点击第二次直谏",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_zhijian_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_armor_equipped_sun",
+        "g337_donate_sword_ready",
+        "g337_zhijian_button"
+      ]
+    },
+    {
+      "label": "直谏待选牌，选择第二槽黑桃6青釭剑",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_donate_sword_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g337_zhijian_prompt",
+        "g337_sun_selected",
+        "g337_donate_sword_ready"
+      ]
+    },
+    {
+      "label": "已抬起青釭剑并自动选中孙权，确认转交",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_donate_sword_raised",
+        "g337_zhijian_prompt",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权同时装备青釭剑和藤甲，选择黑桃Q借刀杀人",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_borrowed_sword_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_borrowed_sword_ready"
+      ],
+      "auxiliary": [
+        "g337_sword_equipped_sun"
+      ]
+    },
+    {
+      "label": "借刀杀人的唯一有序组合已自动选中，确认孙权先向自己出杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_borrowed_sword_raised",
+        "g337_borrow_prompt",
+        "g337_sun_selected",
+        "g337_self_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "借刀使青釭剑返回第四槽，点击第三次直谏",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_zhijian_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_returned_sword_ready",
+        "g337_zhijian_button"
+      ]
+    },
+    {
+      "label": "直谏指定孙权，重新选择第四槽黑桃6青釭剑",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_returned_sword_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g337_zhijian_prompt",
+        "g337_sun_selected",
+        "g337_returned_sword_ready"
+      ]
+    },
+    {
+      "label": "确认将青釭剑再次转交孙权",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_returned_sword_raised",
+        "g337_zhijian_prompt",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "青釭剑已交回孙权，选择第一槽方块A朱雀羽扇",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_fan_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_fan_ready"
+      ],
+      "auxiliary": [
+        "g337_sword_returned_to_sun"
+      ]
+    },
+    {
+      "label": "确认装备自己的方块A朱雀羽扇",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_fan_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "朱雀羽扇已经装备，选择第三槽梅花4过河拆桥",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_club4_dismantle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_club4_dismantle"
+      ],
+      "auxiliary": [
+        "g337_fan_equipped_self"
+      ]
+    },
+    {
+      "label": "孙权自动选中，确认梅花4过河拆桥",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_club4_dismantle_raised",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权手牌区仍有三张方块闪，拆第一槽方块2闪",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_first_panel_diamond2_dodge_slot1",
+      "expect": [
+        "g337_dismantle_panel_title",
+        "g337_first_panel_third_dodge",
+        "g337_first_panel_diamond2_dodge_slot1"
+      ],
+      "auxiliary": [
+        "g337_panel_sun_owner"
+      ]
+    },
+    {
+      "label": "首张方块2闪已弃，选择第二槽黑桃3过河拆桥",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_spade3_dismantle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_spade3_dismantle"
+      ]
+    },
+    {
+      "label": "孙权自动选中，确认黑桃3过河拆桥",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_spade3_dismantle_raised",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权手牌区仅有两张闪，拆第一槽方块J闪",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_second_panel_diamondj_dodge_slot1",
+      "expect": [
+        "g337_dismantle_panel_title",
+        "g337_second_panel_second_dodge",
+        "g337_second_panel_diamondj_dodge_slot1"
+      ],
+      "auxiliary": [
+        "g337_panel_sun_owner"
+      ]
+    },
+    {
+      "label": "方块J闪已弃，选择第一槽红桃Q过河拆桥",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_heartq_dismantle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_heartq_dismantle"
+      ]
+    },
+    {
+      "label": "孙权自动选中，确认红桃Q过河拆桥",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_heartq_dismantle_raised",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权仅剩一张方块2闪，点手牌区第一槽，保留装备",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_third_panel_diamond2_dodge_slot1",
+      "expect": [
+        "g337_dismantle_panel_title",
+        "g337_third_panel_diamond2_dodge_slot1"
+      ],
+      "auxiliary": [
+        "g337_third_panel_empty_second_slot",
+        "g337_panel_sun_owner"
+      ]
+    },
+    {
+      "label": "孙权手牌已空且仍穿藤甲，选择最后一张方块6杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g337_diamond6_slash_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g337_diamond6_slash_ready"
+      ],
+      "auxiliary": [
+        "g337_sun_keeps_vine_armor"
+      ]
+    },
+    {
+      "label": "自动选中孙权后确认方块6杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_diamond6_slash_raised",
+        "g337_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "朱雀羽扇询问将方块6普通杀转火杀，确认",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g337_fan_convert_prompt",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权濒死求桃，取消救援",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g337_sun_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g337_victory_mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "recipe"
+}

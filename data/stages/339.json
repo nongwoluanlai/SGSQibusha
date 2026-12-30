@@ -1,0 +1,689 @@
+{
+  "stage": 339,
+  "title": "祖宗之法",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=139",
+  "locators": {
+    "g339_chain_j_zhiheng": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/c478f87ef3d07768f0c0a751b7329dc71307f607206edae6f580bb8df1c16cd7.webp",
+      "max_distance": 0.106
+    },
+    "g339_chain_j_zhiheng_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/a30bbcadfe2c9321a9188720f7ba96a1709fb7e5a5519284e3f3a2c4016bfa92.webp",
+      "max_distance": 0.106
+    },
+    "g339_chain_q_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/0c0b6dbd6dd349061b50429950c65bdb4543ccf4719668eb15bc8acd015d0381.webp",
+      "max_distance": 0.106
+    },
+    "g339_chain_q_ready": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/0417e9faea6dd4ffa47e43463c669dde36bf783a0d42f35d48502f318ad28d19.webp",
+      "max_distance": 0.106
+    },
+    "g339_duel_discard_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/c7f179e49f2e0f0878bb2c7408bd026846598035ac12ca2754ba9587092558fa.webp",
+      "max_distance": 0.106
+    },
+    "g339_duel_discard_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/ab1a5c12aa7bc51c514b278cc1c1276eaff064c56d4711983710c2e0c25d1be5.webp",
+      "max_distance": 0.106
+    },
+    "g339_duel_discarded_by_fire": {
+      "region": [
+        0.546875,
+        0.39814814814814814,
+        0.6244791666666667,
+        0.4685185185185185
+      ],
+      "template": "ui/5eeb22d146ebfac9febd56282be682b670faadb6ed4ce769b3dd449d24469e86.webp",
+      "max_distance": 0.09
+    },
+    "g339_duel_show_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/f8bdb7afd1e38c76b6641c9dddac5dad3177cf10deec2ffcdc39705258ccf0a3.webp",
+      "max_distance": 0.106
+    },
+    "g339_duel_show_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/d4c92a9229ca028c9e017f9aafccd00f1b0f2e5ec317465937d273e6b0254210.webp",
+      "max_distance": 0.106
+    },
+    "g339_fire_attack_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/341bb2ec84f31e2daef052be040712c35e0cfa5004a41c97f2628bb495db0cfc.webp",
+      "max_distance": 0.106
+    },
+    "g339_fire_attack_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/0e5e685130606a34667e2de734205541fbdefd5598484a301bde42793343ffc0.webp",
+      "max_distance": 0.106
+    },
+    "g339_fire_discard_prompt": {
+      "region": [
+        0.334375,
+        0.7138888888888889,
+        0.6640625,
+        0.7342592592592593
+      ],
+      "template": "ui/9ef1444c0e2c00e8f08937645aef7f5263da58bff0866b082de39db7fc11421a.webp",
+      "max_distance": 0.085
+    },
+    "g339_fire_show_prompt": {
+      "region": [
+        0.3067708333333333,
+        0.7138888888888889,
+        0.640625,
+        0.7342592592592593
+      ],
+      "template": "ui/1130d7a0003c2899d0fba8e53e7b2c8d372d4a4b52fb30eb6a3ab92b7f5e9d59.webp",
+      "max_distance": 0.085
+    },
+    "g339_fire_slash_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/0d2ec46c2b165dcfb96276a6a8095d9028c2052658688d5a118f429d0a6bcdc0.webp",
+      "max_distance": 0.106
+    },
+    "g339_fire_slash_ready": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/3097d860b9d780ecdd1de035488b298d99e6c628c0951ed87890f7081e2783b9.webp",
+      "max_distance": 0.106
+    },
+    "g339_lion_in_zhiheng": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/dad0b4c7cc00d41532d52f973b5d3053a378a22fb06176d1eb5f43ca214dcc33.webp",
+      "max_distance": 0.106
+    },
+    "g339_lion_in_zhiheng_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/5bfc5bde4a244a5198358b3140da77f8f40d45a523cef0df904a74daa51c7c58.webp",
+      "max_distance": 0.106
+    },
+    "g339_lion_raised": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3515625,
+        0.8083333333333333
+      ],
+      "template": "ui/c181231a222ecb6e1100b9e14a254ee82c198da8051d43365b52c8acebd119e3.webp",
+      "max_distance": 0.106
+    },
+    "g339_lion_ready": {
+      "region": [
+        0.2703125,
+        0.7638888888888888,
+        0.36354166666666665,
+        0.8324074074074074
+      ],
+      "template": "ui/9e13f2bc58e779c184fd1ebc5ac51d06e53995ab9b279835927ac7d96492c585.webp",
+      "max_distance": 0.084
+    },
+    "g339_self_selected": {
+      "region": [
+        0.8567708333333334,
+        0.7157407407407408,
+        0.8802083333333334,
+        0.8148148148148148
+      ],
+      "selected_glow": 0.01
+    },
+    "g339_self_target": {
+      "region": [
+        0.8958333333333334,
+        0.6898148148148148,
+        0.96875,
+        0.775
+      ],
+      "template": "ui/0f5a4b7f15064239198f5441abc329c3979eb890dbf3f4750c6872eb9675e9d9.webp",
+      "max_distance": 0.14
+    },
+    "g339_victory_mvp": {
+      "region": [
+        0.5276041666666667,
+        0.20092592592592592,
+        0.8765625,
+        0.3648148148148148
+      ],
+      "template": "ui/14bbd246a54876374d4cb518ad2a9fc49aec3987cef4028df1f9806a31f0051b.webp",
+      "max_distance": 0.09
+    },
+    "g339_wang_chained": {
+      "region": [
+        0.453125,
+        0.125,
+        0.5583333333333333,
+        0.15648148148148147
+      ],
+      "template": "ui/4254e9ec8510c65c7497f9b3e8f4262f6ce6d1d1b13c468b1aff2f481bb063a8.webp",
+      "max_distance": 0.09
+    },
+    "g339_wang_counter_attack": {
+      "region": [
+        0.28020833333333334,
+        0.7138888888888889,
+        0.5890625,
+        0.7342592592592593
+      ],
+      "template": "ui/3d13924765f2c9166e1c2d6882ff372dd7f83ca9ae86f3a02c63a2254017ec0a.webp",
+      "max_distance": 0.085
+    },
+    "g339_wang_dying_prompt": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/6525b208f5a2e07d357a551ee9dc29a5cae98d556d3176830e7478eeeb3f7367.webp",
+      "max_distance": 0.085
+    },
+    "g339_wang_selected": {
+      "region": [
+        0.4265625,
+        0.15648148148148147,
+        0.44583333333333336,
+        0.33611111111111114
+      ],
+      "selected_glow": 0.034
+    },
+    "g339_wang_target": {
+      "region": [
+        0.4546875,
+        0.041666666666666664,
+        0.5484375,
+        0.24722222222222223
+      ],
+      "template": "ui/745a8bbd291b61390809e351849db6f26df80e11c9928bc21d32415436b26026.webp",
+      "max_distance": 0.09
+    },
+    "g339_zhiheng_button": {
+      "region": [
+        0.771875,
+        0.8388888888888889,
+        0.8536458333333333,
+        0.8962962962962963
+      ],
+      "template": "ui/b53a2c83458e9304ebf90505b1ca81261e175d9bbdc8eff12aba6bafac66da8a.webp",
+      "max_distance": 0.09
+    },
+    "g339_zhiheng_instructions": {
+      "region": [
+        0.18489583333333334,
+        0.7138888888888889,
+        0.5557291666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/73e7cf6a28bf342db47e95efac861efa150f5fb1ba934b18efd4da91e9fc43da.webp",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "self_fire_standard_1_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "出牌阶段选择第三槽黑桃A白银狮子",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_lion_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g339_lion_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g339_lion_ready"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "出牌阶段选择第三槽黑桃A白银狮子",
+        "count": 3,
+        "slot": 3,
+        "card": "梅花A白银狮子",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认装备已抬起的白银狮子",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g339_lion_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "白银狮子已结算，选择第二槽红桃4火杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_fire_slash_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g339_fire_slash_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "白银狮子已结算，选择第二槽红桃4火杀",
+        "count": 2,
+        "slot": 2,
+        "card": "红桃4火杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "王双是自动选中的唯一目标，确认红桃4火杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g339_fire_slash_raised",
+        "g339_wang_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "王双反击要求大于7点的闪，取消响应",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g339_wang_counter_attack",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "白银狮子结算完毕，点击制衡",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_zhiheng_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g339_zhiheng_button"
+      ]
+    },
+    {
+      "label": "制衡出现已装备白银狮子，先选白银狮子",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_lion_in_zhiheng",
+      "expect": [
+        "battle_disabled_confirm",
+        "g339_zhiheng_instructions",
+        "g339_lion_in_zhiheng"
+      ]
+    },
+    {
+      "label": "白银狮子已抬起，再选黑桃J铁索连环",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_chain_j_zhiheng",
+      "expect": [
+        "battle_active_confirm",
+        "g339_zhiheng_instructions",
+        "g339_lion_in_zhiheng_raised",
+        "g339_chain_j_zhiheng"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "白银狮子已抬起，再选黑桃J铁索连环",
+        "count": 1,
+        "slot": 1,
+        "card": "黑桃J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认把白银狮子和黑桃J铁索一起弃置",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g339_zhiheng_instructions",
+        "g339_lion_in_zhiheng_raised",
+        "g339_chain_j_zhiheng_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "制衡获得新三张牌，选择第二槽黑桃Q铁索连环",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_chain_q_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g339_chain_q_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 10,
+        "label": "制衡获得新三张牌，选择第二槽黑桃Q铁索连环",
+        "count": 3,
+        "slot": 2,
+        "card": "黑桃Q铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "黑桃Q铁索连环已抬起，第一目标指定正上王双",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_wang_target",
+      "expect": [
+        "battle_disabled_confirm",
+        "g339_chain_q_raised",
+        "g339_wang_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g339_chain_q_raised",
+        "g339_wang_selected",
+        "g339_self_target"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "王双已有描边，第二目标指定右下界孙权",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g339_chain_q_raised",
+        "g339_wang_selected"
+      ],
+      "skip_if": [
+        "g339_chain_q_raised",
+        "g339_wang_selected",
+        "g339_self_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g339_self_target"
+      ]
+    },
+    {
+      "label": "王双与界孙权都有选中描边，确认铁索",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g339_chain_q_raised",
+        "g339_wang_selected",
+        "g339_self_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "王双已经横置，选择第一槽红桃2火攻",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_fire_attack_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g339_wang_chained",
+        "g339_fire_attack_ready"
+      ],
+      "recorded_hand_slot": {
+        "step": 14,
+        "label": "王双已经横置，选择第一槽红桃2火攻",
+        "count": 2,
+        "slot": 1,
+        "card": "红桃2火攻",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      }
+    },
+    {
+      "label": "点自己为火攻目标",
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button",
+        "self_fire_standard_1_2_raised"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "self_fire_standard_1_2_raised",
+        "g339_self_selected"
+      ],
+      "prefer_skip": true,
+      "timeout": 14,
+      "settle": 0
+    },
+    {
+      "label": "确认火攻自己的选中目标",
+      "expect": [
+        "battle_active_confirm",
+        "self_fire_standard_1_2_raised",
+        "g339_self_selected"
+      ],
+      "timeout": 14,
+      "settle": 0,
+      "auxiliary": [
+        "g339_fire_attack_raised",
+        "g339_self_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "火攻询问展示手牌，选择剩下的方块A决斗",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g339_duel_show_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g339_fire_show_prompt",
+        "g339_duel_show_ready"
+      ],
+      "skip_if": [
+        "g339_fire_show_prompt",
+        "g339_duel_show_raised",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示抬起的方块A决斗",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g339_fire_show_prompt",
+        "g339_duel_show_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "火攻询问弃相同花色，选择同一张方块A决斗",
+      "timeout": 24,
+      "settle": 0.3,
+      "tap": [
+        0.11,
+        0.86
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g339_fire_discard_prompt"
+      ],
+      "skip_if": [
+        "g339_fire_discard_prompt",
+        "g339_duel_discard_raised",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g339_duel_discard_ready"
+      ]
+    },
+    {
+      "label": "确认弃置同花色的方块A决斗",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g339_fire_discard_prompt",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g339_duel_discard_raised"
+      ]
+    },
+    {
+      "label": "王双进入濒死求桃，取消救援",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g339_wang_dying_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g339_victory_mvp"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g339_duel_discarded_by_fire"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

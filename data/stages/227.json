@@ -1,0 +1,479 @@
+{
+  "stage": 227,
+  "title": "规训幼主",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=7",
+  "locators": {
+    "g227_anguo_button": {
+      "region": [
+        0.7619791666666667,
+        0.8537037037037037,
+        0.8520833333333333,
+        0.9305555555555556
+      ],
+      "template": "ui/7849ab905e96c780aedd68efb227050cbf0d02611d41129d71a6727c374c522e.webp",
+      "max_distance": 0.084
+    },
+    "g227_anguo_panel": {
+      "region": [
+        0.45989583333333334,
+        0.262037037037037,
+        0.5447916666666667,
+        0.3055555555555556
+      ],
+      "template": "ui/fb9686859db21c87b2ae0311e17d7d24eb5fa16ac7e3c7925b9a4cb9e02d8dfb.webp",
+      "max_distance": 0.118
+    },
+    "g227_anguo_prompt": {
+      "region": [
+        0.31302083333333336,
+        0.7111111111111111,
+        0.6880208333333333,
+        0.737037037037037
+      ],
+      "template": "ui/a53cd06f3728d52b67de5440d939cb56bcf1270f1cee91a95ad22de84d213a80.webp",
+      "max_distance": 0.111,
+      "alternates": [
+        {
+          "template": "ui/g227_anguo_prompt_new.png",
+          "max_distance": 0.16
+        }
+      ]
+    },
+    "g227_diamond_a_only_live0614e": {
+      "region": [
+        0.07291666666666667,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/1d704e4eb6227f4fbdb5a58049cffe8245a3ea85c37286ff9703effcb10372e3.webp",
+      "max_distance": 0.084
+    },
+    "g227_duel": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "max_distance": 0.081
+    },
+    "g227_duel_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "max_distance": 0.081
+    },
+    "g227_horse": {
+      "region": [
+        0.071875,
+        0.7648148148148148,
+        0.16302083333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/db632686e953c2634cebcb7110ef9c903c6e0f525e949be0c7a19aa49fb1b315.webp",
+      "max_distance": 0.084
+    },
+    "g227_horse_equipped": {
+      "region": [
+        0.875,
+        0.9388888888888889,
+        0.9270833333333334,
+        0.9925925925925926
+      ],
+      "template": "ui/493f6fc39d7f3b06f489518c621c003e7473e1f69d7fab1acee80d8d88a2d75f.webp",
+      "max_distance": 0.11
+    },
+    "g227_horse_equipped_live0614e": {
+      "region": [
+        0.8869791666666667,
+        0.9435185185185185,
+        0.9375,
+        0.9787037037037037
+      ],
+      "template": "ui/4536fbcc77a32eeacdb76c543f655a1cea1dc15ebeff2f63be6f5b9027739119.webp",
+      "max_distance": 0.084
+    },
+    "g227_horse_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/1a57e41edff717e40d4540f86be90cc587c8a3db1b113214caeba36106157284.webp",
+      "max_distance": 0.081
+    },
+    "g227_horse_up_step2_0231": {
+      "region": [
+        0.0734375,
+        0.7435185185185185,
+        0.16510416666666666,
+        0.825
+      ],
+      "template": "ui/132b0d87ab1e7ec86be81825a44e9d888925d0de5955df12171a2f1e9babf8d2.webp",
+      "max_distance": 0.084
+    },
+    "g227_panel_horse": {
+      "region": [
+        0.6322916666666667,
+        0.36018518518518516,
+        0.7161458333333334,
+        0.41944444444444445
+      ],
+      "template": "ui/74d08e0d2da7150d19f51c991bfafd0181b734ec4354deff6dfd27d5a14277fe.webp",
+      "max_distance": 0.093
+    },
+    "g227_panel_lian": {
+      "region": [
+        0.32083333333333336,
+        0.3611111111111111,
+        0.4036458333333333,
+        0.4222222222222222
+      ],
+      "template": "ui/cb4058ea03694023dea2a9dbd1c5ecc5495ac981ebbf7d1875c26a25efa97108.webp",
+      "max_distance": 0.096
+    },
+    "g227_slash": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "max_distance": 0.081
+    },
+    "g227_slash_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "max_distance": 0.081
+    },
+    "g227_slot_two_clear": {
+      "region": [
+        0.1875,
+        0.7944444444444444,
+        0.24270833333333333,
+        0.8935185185185185
+      ],
+      "template": "ui/f76b6225f80de87c0c7dec651d081f3436f5fe3c98c723a152e821224cde2ccd.webp",
+      "max_distance": 0.11
+    },
+    "g227_sun_dying": {
+      "region": [
+        0.47708333333333336,
+        0.11388888888888889,
+        0.5161458333333333,
+        0.22685185185185186
+      ],
+      "template": "ui/8c771770691207a41558f458ee4d7e64ca8d9b5c57f8bdb83246d04047878537.webp",
+      "max_distance": 0.127
+    },
+    "g227_sun_rescue": {
+      "region": [
+        0.34322916666666664,
+        0.7111111111111111,
+        0.5963541666666666,
+        0.737037037037037
+      ],
+      "template": "ui/d807b0c7b46d358091f88b5651380e54fa9b6c3e4b4387949bc9fe88f3538536.webp",
+      "max_distance": 0.123
+    },
+    "g227_sun_selected": {
+      "region": [
+        0.446875,
+        0.33055555555555555,
+        0.55625,
+        0.35
+      ],
+      "selected_glow": 0.12
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g227_native_anguo_picker": {
+      "countdown_layout": "judgment"
+    },
+    "g227_anguo_wide_weapon": {
+      "region": [
+        0.228125,
+        0.3490740740740741,
+        0.2453125,
+        0.362962962962963
+      ],
+      "min_brightness": 0.52
+    },
+    "g227_anguo_wide_plus_one_empty": {
+      "region": [
+        0.4244791666666667,
+        0.3490740740740741,
+        0.44166666666666665,
+        0.362962962962963
+      ],
+      "max_brightness": 0.4
+    },
+    "g227_anguo_wide_minus_one": {
+      "region": [
+        0.5385416666666667,
+        0.3490740740740741,
+        0.5557291666666667,
+        0.362962962962963
+      ],
+      "min_brightness": 0.52
+    },
+    "g227_native_anguo_weapon": {
+      "region": [
+        0.32864583333333336,
+        0.35185185185185186,
+        0.40260416666666665,
+        0.4287037037037037
+      ],
+      "min_brightness": 0.52
+    },
+    "g227_native_anguo_minus_one": {
+      "region": [
+        0.6390625,
+        0.35555555555555557,
+        0.7161458333333334,
+        0.43148148148148147
+      ],
+      "min_brightness": 0.52
+    },
+    "g227_native_anguo_plus_one_empty": {
+      "region": [
+        0.5317708333333333,
+        0.35555555555555557,
+        0.6088541666666667,
+        0.43148148148148147
+      ],
+      "max_brightness": 0.4
+    },
+    "g227_native_second_card_after_anguo": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃K爪黄飞电",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g227_horse",
+      "expect": [
+        "battle_idle",
+        "g227_horse"
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择红桃K爪黄飞电",
+        "count": 2,
+        "slot": 1,
+        "card": "桃",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "layout": "standard",
+        "players": 2
+      }
+    },
+    {
+      "label": "确认装备爪黄飞电",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g227_horse_up"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g227_horse_up_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "发动安国",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g227_anguo_button",
+      "expect": [
+        "battle_idle",
+        "g227_anguo_button",
+        "g227_horse_equipped"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g227_anguo_button",
+          "g227_horse_equipped_live0614e",
+          "g227_diamond_a_only_live0614e"
+        ]
+      ]
+    },
+    {
+      "label": "确认对孙权发动安国",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g227_anguo_prompt",
+        "g227_sun_selected"
+      ]
+    },
+    {
+      "label": "选择右侧红桃5赤兔（宽版装备栏）",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "g227_native_anguo_picker",
+        "g227_anguo_wide_weapon",
+        "g227_anguo_wide_plus_one_empty",
+        "g227_anguo_wide_minus_one"
+      ],
+      "skip_if": [
+        [
+          "g227_native_anguo_picker",
+          "g227_native_anguo_weapon",
+          "g227_native_anguo_minus_one",
+          "g227_native_anguo_plus_one_empty"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g227_native_second_card_after_anguo"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5223958333333333,
+        0.46296296296296297
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "minus_one",
+        "layout": "wide_equipment_only"
+      }
+    },
+    {
+      "label": "选择右侧红桃5赤兔",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.6770833333333334,
+        0.4546296296296296
+      ],
+      "expect": [
+        "g227_native_anguo_picker",
+        "g227_native_anguo_weapon",
+        "g227_native_anguo_minus_one",
+        "g227_native_anguo_plus_one_empty"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g227_native_second_card_after_anguo"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择新摸到的方片6杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g227_slash",
+      "expect": [
+        "battle_idle",
+        "g227_slash"
+      ]
+    },
+    {
+      "label": "确认对孙权用方片6杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g227_sun_selected",
+        "g227_slash_up"
+      ]
+    },
+    {
+      "label": "选择方片A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g227_duel",
+      "expect": [
+        "battle_idle",
+        "g227_duel",
+        "g227_slot_two_clear"
+      ]
+    },
+    {
+      "label": "确认对孙权用方片A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g227_sun_selected",
+        "g227_duel_up"
+      ]
+    },
+    {
+      "label": "孙权濒死时取消求桃",
+      "timeout": 23,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g227_sun_rescue",
+        "g227_sun_dying"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

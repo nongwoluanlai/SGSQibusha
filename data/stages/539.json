@@ -1,0 +1,1177 @@
+{
+  "stage": 539,
+  "title": "瞒天过海",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=139",
+  "requires_manual": false,
+  "locators": {
+    "card_slash_club_2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_club_2_disabled": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "disabled"
+    },
+    "card_slash_club_3_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_3_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_archers_heart_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "ready"
+    },
+    "card_archers_heart_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "raised"
+    },
+    "card_wine_diamond_9_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "ready"
+    },
+    "card_wine_diamond_9_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_diamond_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_diamond_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_club_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_club_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "raised"
+    },
+    "g539_diamond2_jink_raised_for_lijue": {
+      "region": [
+        0.5942708333333333,
+        0.7342592592592593,
+        0.6864583333333333,
+        0.812962962962963
+      ],
+      "template": "ui/22ceefb05cb439cef27ec2629ba06affcf386fab56072149de36adeec8e00df9.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond2_jink_to_lijue": {
+      "region": [
+        0.5942708333333333,
+        0.7527777777777778,
+        0.6864583333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/502b7d453deec388530b04175b534da7c5fd075efb54bc064e8e120c8a430d20.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond5_raised_slot3": {
+      "region": [
+        0.28229166666666666,
+        0.7342592592592593,
+        0.37447916666666664,
+        0.812962962962963
+      ],
+      "template": "ui/5b0552ef785ea138b0bb7a0c20558664db009ffb65c94a9f4d7caafe41250cfb.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond5_ready_slot3": {
+      "region": [
+        0.26979166666666665,
+        0.7638888888888888,
+        0.36354166666666665,
+        0.8324074074074074
+      ],
+      "template": "ui/b5f833552daa75b0e31c9e22153fe4fbee3fda88addd2e2672daf3d077cbe78e.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond6_slash_raised_for_weiyan": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2708333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/2d3fee658fb50950660e49491fb9ee8a7626282845a229230807a289e3fd01a5.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond6_slash_to_weiyan": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/6beb00fde681e987dcbd3f4c4ee5d4588d23e71fa7bda3c98df681f32ffd461f.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond7_slash_raised_for_weiyan": {
+      "region": [
+        0.38645833333333335,
+        0.7342592592592593,
+        0.4786458333333333,
+        0.812962962962963
+      ],
+      "template": "ui/b0297394607d75b48d987e6d06de33d062465e06e024ed6d622d356a2b377823.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond7_slash_to_weiyan": {
+      "region": [
+        0.38645833333333335,
+        0.7527777777777778,
+        0.4786458333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/8d1e3d522686a7bac17cd5aa4f787120a54b75f15ca78c7a69f2a46aeba6d175.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamond9_wine_retained": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.16666666666666666,
+        0.8305555555555556
+      ],
+      "template": "ui/0663f6d00176c1dd989857d64c6d8dc8593756b02943da8f89d76b2062feaefb.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamondq_peach_in_hand_1": {
+      "region": [
+        0.490625,
+        0.7527777777777778,
+        0.5828125,
+        0.8305555555555556
+      ],
+      "template": "ui/19ddb7c57b9285d1021560dc1691be9203c0ec943804d49ac61cac12172cf99c.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamondq_peach_yingjia_cost": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/7dd6d16d365392951d6b6eef6d3b0f8f414f1b22c4a597bdf64b814c65e14a94.webp",
+      "max_distance": 0.14
+    },
+    "g539_diamondq_peach_yingjia_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2708333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/e2847d158877cccd44023195e432e8a71cce651a57d4528b8b97852d0e7a93d1.webp",
+      "max_distance": 0.14
+    },
+    "g539_first_hand_back": {
+      "region": [
+        0.1203125,
+        0.2601851851851852,
+        0.21302083333333333,
+        0.46111111111111114
+      ],
+      "template": "ui/2e309c301600557b7637ec824c115c6e25240212477835b4ae5e1b3637c49ad9.webp",
+      "max_distance": 0.14
+    },
+    "g539_heart5_raised_slot2": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2708333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/7a6ad61c4327b822874c8b4f9e95398db835829dbfbc5e279da673bc48c6dc43.webp",
+      "max_distance": 0.14
+    },
+    "g539_heart5_ready_slot2": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/1245aa75dace5c609032b27894788c62237357c9673f53d1ec832ace8cbf4d39.webp",
+      "max_distance": 0.14
+    },
+    "g539_heart6_indulgence_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7527777777777778,
+        0.37447916666666664,
+        0.8305555555555556
+      ],
+      "template": "ui/70ceb00b92f52cf90a5125219f448a7548c96ab50343c1d7411b5cfba633c74c.webp",
+      "max_distance": 0.14
+    },
+    "g539_hide_give_lijue_text": {
+      "region": [
+        0.3489583333333333,
+        0.7111111111111111,
+        0.6447916666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/84e113ab165bbf8a555c34404bcd6b8b7eed57e2cbb0dc1b13278579f95ff725.webp",
+      "max_distance": 0.105
+    },
+    "g539_hide_give_weiyan_text": {
+      "region": [
+        0.3489583333333333,
+        0.7111111111111111,
+        0.6447916666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/ea768b3a70c6024b361a05c83924a20e452026674fe346454375f68217b9b64f.webp",
+      "max_distance": 0.105
+    },
+    "g539_hide_panel_title": {
+      "region": [
+        0.42552083333333335,
+        0.15925925925925927,
+        0.5890625,
+        0.20833333333333334
+      ],
+      "template": "ui/57d3e37b890959450fa68613bbef3d2e58ca6908eb72f6489d7c6d526547efc0.webp",
+      "max_distance": 0.095
+    },
+    "g539_hide_select_multiple_target_prompt": {
+      "region": [
+        0.21145833333333333,
+        0.7111111111111111,
+        0.7854166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/b85d6969bef91589835a030c8127dbc2f707ab31667f16d60ac185c72cf39cdd.webp",
+      "max_distance": 0.105
+    },
+    "g539_lijue_defeated": {
+      "region": [
+        0.6348958333333333,
+        0.06759259259259259,
+        0.7166666666666667,
+        0.27870370370370373
+      ],
+      "template": "ui/cfa82c1f903fa4f26989feb4d9236bdd4268cfb90dfc3617a17c7a31ff785fcc.webp",
+      "max_distance": 0.11
+    },
+    "g539_lijue_dying_after_weiyan_slash": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.54375,
+        0.5027777777777778
+      ],
+      "template": "ui/77725057b9acdb0a72c4ea80d61702ee599c07ae94954ec331a8d5afd311b111.webp",
+      "max_distance": 0.092
+    },
+    "g539_lijue_final_rescue_mark": {
+      "region": [
+        0.6510416666666666,
+        0.1037037037037037,
+        0.690625,
+        0.2111111111111111
+      ],
+      "template": "ui/4cfe2b7ba32bc2deac7173523c7dc1b80e0472fbfdf790d4e6f8b9b94280dd3b.webp",
+      "max_distance": 0.12
+    },
+    "g539_lijue_final_rescue_text": {
+      "region": [
+        0.32864583333333336,
+        0.7111111111111111,
+        0.6802083333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/c6740885d0ba08d53f2675699e83553b99fc2a7f0f1181ec7c36b2031d347813.webp",
+      "max_distance": 0.105
+    },
+    "g539_lijue_has_spade2_vine": {
+      "region": [
+        0.22604166666666667,
+        0.5157407407407407,
+        0.3140625,
+        0.7055555555555556
+      ],
+      "template": "ui/713e95654719858bbdb0c373f113e7cd64b0d9aa5969c0c129b82d171c638879.webp",
+      "max_distance": 0.14
+    },
+    "g539_lijue_selected_first": {
+      "region": [
+        0.7197916666666667,
+        0.26296296296296295,
+        0.7473958333333334,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.05
+    },
+    "g539_lijue_selected_second": {
+      "region": [
+        0.7197916666666667,
+        0.26296296296296295,
+        0.7473958333333334,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.05
+    },
+    "g539_lijue_target_identity": {
+      "region": [
+        0.6052083333333333,
+        0.06759259259259259,
+        0.6348958333333333,
+        0.16666666666666666
+      ],
+      "template": "ui/f6b92787a6dadc2b94d3e9cc60656a82afdd56f57d5fc31aaee9331a6fb06055.webp",
+      "max_distance": 0.102
+    },
+    "g539_lijue_with_indulgence_icon": {
+      "region": [
+        0.7166666666666667,
+        0.3490740740740741,
+        0.7473958333333334,
+        0.39351851851851855
+      ],
+      "template": "ui/3e27ce3018dd201627e1f2fcfb72e891b725a47c8e6918e887f48ff6160d89b3.webp",
+      "max_distance": 0.115
+    },
+    "g539_mantian_guohai_victory": {
+      "region": [
+        0.3885416666666667,
+        0.20277777777777778,
+        0.5864583333333333,
+        0.4166666666666667
+      ],
+      "template": "ui/a2e0ad5d137f43ad073b3a1b3babd765d97b5897256ddaf8341c40a4e461ca11.webp",
+      "max_distance": 0.116
+    },
+    "g539_played_diamond5_hide": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.54375,
+        0.5027777777777778
+      ],
+      "template": "ui/e759b970ce832c91151fc1399d76c1e4a4ca9354fcdc1553b0e46fc22ff779ea.webp",
+      "max_distance": 0.092
+    },
+    "g539_played_heart5_hide": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.54375,
+        0.5027777777777778
+      ],
+      "template": "ui/5efe59660fa5c17b74a0f8139c10067f7cd564feb06cabe97e4a29a48e51a274.webp",
+      "max_distance": 0.092
+    },
+    "g539_vine_armor_raised_for_lijue": {
+      "region": [
+        0.38645833333333335,
+        0.7342592592592593,
+        0.4786458333333333,
+        0.812962962962963
+      ],
+      "template": "ui/4b131848c44b8304c1015e68e121eb70b6191a74404053fa16f49b101cbed35f.webp",
+      "max_distance": 0.14
+    },
+    "g539_vine_armor_to_lijue": {
+      "region": [
+        0.38645833333333335,
+        0.7527777777777778,
+        0.4786458333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/9783a8c9882928bf7ad95593f6d9ec020ee3d725fbb8d7d8dffd19d0446eacf4.webp",
+      "max_distance": 0.14
+    },
+    "g539_weiyan_back_stays_in_second_panel": {
+      "region": [
+        0.121875,
+        0.26296296296296295,
+        0.21145833333333333,
+        0.46111111111111114
+      ],
+      "template": "ui/ab8ac67bde090947a5da1585d378bfca6e3f29a81408a7d4df31c54a96316c35.webp",
+      "max_distance": 0.14
+    },
+    "g539_weiyan_chosen_extra_turn": {
+      "region": [
+        0.38125,
+        0.26296296296296295,
+        0.409375,
+        0.3490740740740741
+      ],
+      "template": "ui/5b01ccfa7cbafb90918f145e429a265349302ff415764f0e6c1e1c13ebf6c6f0.webp",
+      "max_distance": 0.102
+    },
+    "g539_weiyan_heart6_indulgence_in_judgment": {
+      "region": [
+        0.6520833333333333,
+        0.5083333333333333,
+        0.7427083333333333,
+        0.5953703703703703
+      ],
+      "template": "ui/61b778de45711e88e1c86ca4b7a839a6743ec2ca47062147bb53262e878b39df.webp",
+      "max_distance": 0.14
+    },
+    "g539_weiyan_selected_first": {
+      "region": [
+        0.38125,
+        0.26296296296296295,
+        0.409375,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.05
+    },
+    "g539_weiyan_selected_second": {
+      "region": [
+        0.38125,
+        0.26296296296296295,
+        0.409375,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.05
+    },
+    "g539_weiyan_target_identity": {
+      "region": [
+        0.2640625,
+        0.06296296296296296,
+        0.29322916666666665,
+        0.12222222222222222
+      ],
+      "template": "ui/b7504fc9e24c98d1330f6150ed7954bd78bd658423a1eb3e8a69454398ad10ea.webp",
+      "max_distance": 0.105
+    },
+    "g539_yingjia_discard_and_extra_turn": {
+      "region": [
+        0.1953125,
+        0.7111111111111111,
+        0.80625,
+        0.7472222222222222
+      ],
+      "template": "ui/2a05a08cb342f60e7d1361bee6903f3e3c22bba7a78762064c36b4f0a93dfbde.webp",
+      "max_distance": 0.105
+    },
+    "g539_yingjia_orange_confirm": {
+      "region": [
+        0.39166666666666666,
+        0.6277777777777778,
+        0.54375,
+        0.6953703703703704
+      ],
+      "template": "ui/50f7745284a1c548b66cf027a7474b58ddd12d88bda7dbe07ef9054d0ca5e718.webp",
+      "max_distance": 0.092
+    },
+    "g539_native_weiyan_selected": {
+      "region": [
+        0.2833333333333333,
+        0.3194444444444444,
+        0.425,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.08
+    },
+    "g539_native_weiyan_clear": {
+      "region": [
+        0.2833333333333333,
+        0.3194444444444444,
+        0.425,
+        0.3509259259259259
+      ],
+      "unselected_glow": 0.08
+    },
+    "g539_native_yingjia_cost_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择方块5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_diamond5_ready_slot3",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g539_diamond5_ready_slot3"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择方块5瞒天过海",
+        "count": 5,
+        "slot": 2,
+        "card": "方块5瞒天过海",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_diamond5_ready_slot3"
+      ]
+    },
+    {
+      "label": "方块5瞒天过海先点左上势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g539_hide_select_multiple_target_prompt",
+          "g539_diamond5_raised_slot3",
+          "g539_weiyan_selected_first"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g539_weiyan_target_identity",
+        "g539_hide_select_multiple_target_prompt",
+        "g539_diamond5_raised_slot3"
+      ]
+    },
+    {
+      "label": "方块5瞒天过海再点右上李傕",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6697916666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g539_hide_select_multiple_target_prompt",
+          "g539_diamond5_raised_slot3",
+          "g539_weiyan_selected_first",
+          "g539_lijue_selected_first"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g539_hide_select_multiple_target_prompt",
+        "g539_diamond5_raised_slot3",
+        "g539_weiyan_selected_first",
+        "g539_lijue_target_identity"
+      ]
+    },
+    {
+      "label": "核对两人同时亮框，确定方块5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g539_lijue_selected_first",
+        "g539_hide_select_multiple_target_prompt",
+        "g539_diamond5_raised_slot3",
+        "g539_weiyan_selected_first"
+      ]
+    },
+    {
+      "label": "李傕面板取唯一背面手牌，保留黑桃2藤甲",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_first_hand_back",
+      "expect": [
+        "g539_hide_panel_title",
+        "g539_lijue_has_spade2_vine",
+        "g539_first_hand_back"
+      ]
+    },
+    {
+      "label": "势魏延面板取唯一背面手牌，保留乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_first_hand_back",
+      "expect": [
+        "g539_hide_panel_title",
+        "g539_diamondq_peach_in_hand_1",
+        "g539_first_hand_back"
+      ],
+      "auxiliary": [
+        "g539_weiyan_heart6_indulgence_in_judgment"
+      ]
+    },
+    {
+      "label": "选方块2闪交给李傕",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_diamond2_jink_to_lijue",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "选方块2闪交给李傕",
+        "count": 6,
+        "slot": 6,
+        "card": "方块2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_hide_give_lijue_text",
+        "g539_played_diamond5_hide",
+        "g539_diamond2_jink_to_lijue"
+      ]
+    },
+    {
+      "label": "确认方块2闪交给李傕",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g539_hide_give_lijue_text",
+        "g539_played_diamond5_hide",
+        "g539_diamond2_jink_raised_for_lijue"
+      ]
+    },
+    {
+      "label": "选方块7杀交给势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_diamond7_slash_to_weiyan",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "选方块7杀交给势魏延",
+        "count": 5,
+        "slot": 4,
+        "card": "方块7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_hide_give_weiyan_text",
+        "g539_played_diamond5_hide",
+        "g539_diamond7_slash_to_weiyan"
+      ]
+    },
+    {
+      "label": "确认方块7杀交给势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g539_hide_give_weiyan_text",
+        "g539_played_diamond5_hide",
+        "g539_diamond7_slash_raised_for_weiyan"
+      ]
+    },
+    {
+      "label": "选择红桃5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_heart5_ready_slot2",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "选择红桃5瞒天过海",
+        "count": 4,
+        "slot": 2,
+        "card": "红桃5瞒天过海",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_heart5_ready_slot2"
+      ]
+    },
+    {
+      "label": "红桃5瞒天过海先点左上势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g539_hide_select_multiple_target_prompt",
+          "g539_heart5_raised_slot2",
+          "g539_weiyan_selected_second"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g539_weiyan_target_identity",
+        "g539_hide_select_multiple_target_prompt",
+        "g539_heart5_raised_slot2"
+      ]
+    },
+    {
+      "label": "红桃5瞒天过海再点右上李傕",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6697916666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g539_hide_select_multiple_target_prompt",
+          "g539_heart5_raised_slot2",
+          "g539_weiyan_selected_second",
+          "g539_lijue_selected_second"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g539_hide_select_multiple_target_prompt",
+        "g539_heart5_raised_slot2",
+        "g539_weiyan_selected_second",
+        "g539_lijue_target_identity"
+      ]
+    },
+    {
+      "label": "核对两人同时亮框，确定红桃5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g539_lijue_selected_second",
+        "g539_hide_select_multiple_target_prompt",
+        "g539_heart5_raised_slot2",
+        "g539_weiyan_selected_second"
+      ]
+    },
+    {
+      "label": "第二轮李傕面板取装备区黑桃2藤甲",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_lijue_has_spade2_vine",
+      "expect": [
+        "g539_hide_panel_title",
+        "g539_lijue_has_spade2_vine",
+        "g539_first_hand_back"
+      ]
+    },
+    {
+      "label": "第二轮势魏延面板取判定区红桃6乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_weiyan_heart6_indulgence_in_judgment",
+      "expect": [
+        "g539_hide_panel_title",
+        "g539_weiyan_back_stays_in_second_panel"
+      ],
+      "auxiliary": [
+        "g539_weiyan_heart6_indulgence_in_judgment"
+      ]
+    },
+    {
+      "label": "选黑桃2藤甲交给李傕放入手牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_vine_armor_to_lijue",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 17,
+        "label": "选黑桃2藤甲交给李傕放入手牌",
+        "count": 5,
+        "slot": 4,
+        "card": "黑桃2藤甲",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_hide_give_lijue_text",
+        "g539_played_heart5_hide",
+        "g539_vine_armor_to_lijue"
+      ]
+    },
+    {
+      "label": "确认黑桃2藤甲交给李傕放入手牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g539_hide_give_lijue_text",
+        "g539_played_heart5_hide",
+        "g539_vine_armor_raised_for_lijue"
+      ]
+    },
+    {
+      "label": "选方块6杀交给势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_diamond6_slash_to_weiyan",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 19,
+        "label": "选方块6杀交给势魏延",
+        "count": 4,
+        "slot": 2,
+        "card": "方块6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_hide_give_weiyan_text",
+        "g539_played_heart5_hide",
+        "g539_diamond6_slash_to_weiyan"
+      ]
+    },
+    {
+      "label": "确认方块6杀交给势魏延",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g539_hide_give_weiyan_text",
+        "g539_played_heart5_hide",
+        "g539_diamond6_slash_raised_for_weiyan"
+      ]
+    },
+    {
+      "label": "将红桃6乐不思蜀拖至右上李傕",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.3307291666666667,
+          0.8537037037037037
+        ],
+        "end": [
+          0.6697916666666667,
+          0.17407407407407408
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 21,
+        "label": "将红桃6乐不思蜀拖至右上李傕",
+        "count": 3,
+        "slot": 3,
+        "card": "红桃6乐不思蜀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_heart6_indulgence_ready",
+        "g539_lijue_target_identity"
+      ]
+    },
+    {
+      "label": "核对乐不思蜀挂在李傕判定区，结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g539_lijue_with_indulgence_icon",
+        "g539_diamond9_wine_retained"
+      ]
+    },
+    {
+      "label": "迎驾选第二槽方块Q桃作弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g539_diamondq_peach_yingjia_cost",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 23,
+        "label": "迎驾选第二槽方块Q桃作弃牌",
+        "count": 2,
+        "slot": 2,
+        "card": "方块Q桃",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g539_yingjia_discard_and_extra_turn",
+        "g539_diamondq_peach_yingjia_cost",
+        "g539_diamond9_wine_retained"
+      ]
+    },
+    {
+      "label": "点左上势魏延作为额外回合目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_orange_confirm",
+          "g539_native_yingjia_cost_raised",
+          "g539_native_weiyan_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g539_native_yingjia_cost_raised",
+        "g539_native_weiyan_clear"
+      ]
+    },
+    {
+      "label": "核对势魏延亮框后点橙色确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "battle_orange_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_orange_confirm"
+      ],
+      "auxiliary": [
+        "g539_yingjia_orange_confirm",
+        "g539_yingjia_discard_and_extra_turn",
+        "g539_native_yingjia_cost_raised",
+        "g539_native_weiyan_selected"
+      ]
+    },
+    {
+      "label": "李傕濒死时点取消，保留方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g539_lijue_defeated"
+        ],
+        [
+          "g539_mantian_guohai_victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g539_lijue_final_rescue_mark",
+        "g539_lijue_final_rescue_text",
+        "g539_lijue_dying_after_weiyan_slash"
+      ]
+    }
+  ],
+  "kind": "recipe"
+}

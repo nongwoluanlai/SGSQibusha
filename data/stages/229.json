@@ -1,0 +1,549 @@
+{
+  "stage": 229,
+  "title": "不入虎穴",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=9",
+  "locators": {
+    "g229_back_first": {
+      "region": [
+        0.1265625,
+        0.3861111111111111,
+        0.20104166666666667,
+        0.4898148148148148
+      ],
+      "template": "ui/3d6cab52b2c4a98414f5efbe7412773e76caf7fb67675640cdc57c7ac7bfdf4f.webp",
+      "max_distance": 0.092
+    },
+    "g229_back_first_live0614e": {
+      "region": [
+        0.128125,
+        0.34629629629629627,
+        0.21927083333333333,
+        0.5703703703703704
+      ],
+      "template": "ui/9b53f380d181dbb15b575d731e7dddbd9becd4b6aa7c540461f3e3b3d3e049c9.webp",
+      "max_distance": 0.084
+    },
+    "g229_back_second": {
+      "region": [
+        0.23125,
+        0.34629629629629627,
+        0.32395833333333335,
+        0.5694444444444444
+      ],
+      "template": "ui/553ad4b6d243dfcc5022287db2a06b371f9f01be2908a794e8ecd3cee9f6bfe8.webp",
+      "max_distance": 0.084
+    },
+    "g229_draw": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/2be09ed58a5235dfb639aa2f0d7e993575ae91a0d0feff721b577f256219f3f2.webp",
+      "max_distance": 0.081
+    },
+    "g229_draw_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/2be09ed58a5235dfb639aa2f0d7e993575ae91a0d0feff721b577f256219f3f2.webp",
+      "max_distance": 0.081
+    },
+    "g229_duel": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "max_distance": 0.081
+    },
+    "g229_jink_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/cb7003ca6caad4e33570173fe624b998aed7aaa2d98b8360e88fd5e8105f0170.webp",
+      "max_distance": 0.081
+    },
+    "g229_jink_up_high": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.153125,
+        0.8101851851851852
+      ],
+      "template": "ui/cb7003ca6caad4e33570173fe624b998aed7aaa2d98b8360e88fd5e8105f0170.webp",
+      "max_distance": 0.081
+    },
+    "g229_open_duel_prompt": {
+      "region": [
+        0.3463541666666667,
+        0.7092592592592593,
+        0.6114583333333333,
+        0.737037037037037
+      ],
+      "template": "ui/e9355b215f89f1d11650094c3850fb8e33c9709c14b666bba84237a9239d8cb3.webp",
+      "max_distance": 0.112
+    },
+    "g229_reply_slash": {
+      "region": [
+        0.33697916666666666,
+        0.7092592592592593,
+        0.6510416666666666,
+        0.737037037037037
+      ],
+      "template": "ui/4ebae6d65d348a582f00b2ac3c083af5c799afccdd83d2141da632b399c62a85.webp",
+      "max_distance": 0.112
+    },
+    "g229_ruban_identity": {
+      "region": [
+        0.27239583333333334,
+        0.05092592592592592,
+        0.3260416666666667,
+        0.24351851851851852
+      ],
+      "template": "ui/3c599a22678dab6afbebda995ff6e4d3a5b7f24e3a6e3f9fdfa53c19f6cd2407.webp",
+      "max_distance": 0.115
+    },
+    "g229_ruban_rescue": {
+      "region": [
+        0.3307291666666667,
+        0.7101851851851851,
+        0.625,
+        0.737037037037037
+      ],
+      "template": "ui/913e208a395e292c6b3ab614a9152e4dbc93f6a0cd37c74698194c23e5e26a21.webp",
+      "max_distance": 0.112
+    },
+    "g229_ruban_selected": {
+      "region": [
+        0.27395833333333336,
+        0.337037037037037,
+        0.39479166666666665,
+        0.35555555555555557
+      ],
+      "selected_glow": 0.071
+    },
+    "g229_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/bf4dd45231d657c0a69b90b6878f53070698daea5f342fad3a65ae25883f341e.webp",
+      "max_distance": 0.081
+    },
+    "g229_sun_luban_green_live0614e": {
+      "region": [
+        0.28541666666666665,
+        0.17222222222222222,
+        0.43125,
+        0.33611111111111114
+      ],
+      "template": "ui/d4ce90ae8a655702136551f5eb36312b4ebe35d022363ea35c01ef774591502d.webp",
+      "max_distance": 0.084
+    },
+    "g229_wine": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "max_distance": 0.081
+    },
+    "g229_wine_table": {
+      "region": [
+        0.4869791666666667,
+        0.4444444444444444,
+        0.54375,
+        0.49444444444444446
+      ],
+      "template": "ui/f5b8f12d4ad7960ab75ed29c7464e7d6ab7d4376419fb6ed0c723e19fd7ae464.webp",
+      "max_distance": 0.085
+    },
+    "g229_wine_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "max_distance": 0.081
+    },
+    "g229_yaoming_choose": {
+      "region": [
+        0.30833333333333335,
+        0.7092592592592593,
+        0.6802083333333333,
+        0.737037037037037
+      ],
+      "template": "ui/8b00a3aaae020709ffcd3c1abbc6e7c1a1986c2ef576cf6ce5dc1d31e6d0ab72.webp",
+      "max_distance": 0.108
+    },
+    "g229_yaoming_choose_step2_0231": {
+      "region": [
+        0.26614583333333336,
+        0.7166666666666667,
+        0.7,
+        0.7453703703703703
+      ],
+      "template": "ui/6a50ee49f269dcc1beccd10afb89dd3056b5476cc3e19059c25cf4201487beba.webp",
+      "max_distance": 0.084
+    },
+    "g229_yaoming_discard": {
+      "region": [
+        0.1765625,
+        0.6185185185185185,
+        0.41822916666666665,
+        0.6953703703703704
+      ],
+      "template": "ui/2a3b468a0905e0996b4db3a1833845b0e206dd0f921717a544a15924572be818.webp",
+      "max_distance": 0.084
+    },
+    "g229_yaoming_draw": {
+      "region": [
+        0.4552083333333333,
+        0.6185185185185185,
+        0.6479166666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/0b35e18764f60a1ed650be357a700c41310dacf61b068dfc78e11d99c030a3a6.webp",
+      "max_distance": 0.084
+    },
+    "g229_yaoming_panel": {
+      "region": [
+        0.4640625,
+        0.26666666666666666,
+        0.5557291666666667,
+        0.3055555555555556
+      ],
+      "template": "ui/22cfab127edc1a9b8fdba08893e051d7bd782f417354aaa4c06d0708c27d548e.webp",
+      "max_distance": 0.105
+    },
+    "g229_yaoming_panel_live0614e": {
+      "region": [
+        0.459375,
+        0.25462962962962965,
+        0.55625,
+        0.31666666666666665
+      ],
+      "template": "ui/ef64e673ea6a3cecaac9818313393af80d8222d55c1b48f4ed84e4a08203b757.webp",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g229_native_yaoming_picker": {
+      "countdown_layout": "judgment"
+    },
+    "g229_native_yaoming_first_occupied": {
+      "region": [
+        0.1390625,
+        0.35555555555555557,
+        0.16302083333333334,
+        0.37962962962962965
+      ],
+      "min_brightness": 0.52
+    },
+    "g229_native_yaoming_second_occupied": {
+      "region": [
+        0.24114583333333334,
+        0.35555555555555557,
+        0.26458333333333334,
+        0.37962962962962965
+      ],
+      "min_brightness": 0.52
+    },
+    "g229_native_yaoming_third_empty": {
+      "region": [
+        0.34375,
+        0.35555555555555557,
+        0.36875,
+        0.37962962962962965
+      ],
+      "max_brightness": 0.38
+    },
+    "g229_native_jink_raised_after_yaoming": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "取消孙鲁班决斗出杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g229_open_duel_prompt"
+      ],
+      "skip_if": [
+        "g229_yaoming_discard",
+        "g229_yaoming_draw"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "邀名选弃一名角色一张手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g229_yaoming_discard",
+      "expect": [
+        "g229_yaoming_discard",
+        "g229_yaoming_draw"
+      ]
+    },
+    {
+      "label": "确认弃左上孙鲁班手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g229_ruban_selected",
+        "g229_yaoming_choose"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g229_ruban_selected",
+          "g229_yaoming_choose_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "在邀名面板点右侧第二张背面手牌",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "g229_native_yaoming_picker",
+        "g229_native_yaoming_first_occupied",
+        "g229_native_yaoming_second_occupied",
+        "g229_native_yaoming_third_empty"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g229_native_jink_raised_after_yaoming"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g229_yaoming_panel_live0614e",
+        "g229_back_first_live0614e",
+        "g229_back_second",
+        "g229_sun_luban_green_live0614e"
+      ],
+      "tap": [
+        0.25104166666666666,
+        0.4861111111111111
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "count": 2,
+        "slot": 2,
+        "layout": "wide_single_row"
+      }
+    },
+    {
+      "label": "确认自动抬起的方片J闪",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g229_native_jink_raised_after_yaoming"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g229_reply_slash",
+          "g229_jink_up_high"
+        ]
+      ]
+    },
+    {
+      "label": "选择红桃7无中生有",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g229_draw",
+      "expect": [
+        "battle_idle",
+        "g229_draw"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "选择红桃7无中生有",
+        "count": 2,
+        "slot": 1,
+        "card": "红桃7无中生有",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认使用无中生有",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g229_draw_up"
+      ]
+    },
+    {
+      "label": "将已核对的手牌拖到已知合法角色",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.2140625,
+          0.8777777777777778
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 380
+      },
+      "expect": [
+        "battle_idle",
+        "g229_duel",
+        "g229_ruban_identity"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "将已核对的手牌拖到已知合法角色",
+        "count": 3,
+        "slot": 2,
+        "card": "方块A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "选择方片9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g229_wine",
+      "expect": [
+        "battle_idle",
+        "g229_wine"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "选择方片9酒",
+        "count": 2,
+        "slot": 2,
+        "card": "方块9酒",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认使用方片9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g229_wine_up"
+      ]
+    },
+    {
+      "label": "将已核对的手牌拖到已知合法角色",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.11354166666666667,
+          0.8777777777777778
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 380
+      },
+      "expect": [
+        "battle_idle",
+        "g229_slash"
+      ],
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "将已核对的手牌拖到已知合法角色",
+        "count": 1,
+        "slot": 1,
+        "card": "方块9杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g229_wine_table"
+      ]
+    },
+    {
+      "label": "孙鲁班濒死时取消求桃",
+      "timeout": 23,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g229_ruban_rescue"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "rehearsed"
+}

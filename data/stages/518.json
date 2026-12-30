@@ -1,0 +1,487 @@
+{
+  "stage": 518,
+  "title": "英魂佑吴",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=118",
+  "requires_manual": false,
+  "locators": {
+    "card_slash_club_2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_club_2_disabled": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "disabled"
+    },
+    "card_slash_club_3_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_3_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_archers_heart_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "ready"
+    },
+    "card_archers_heart_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "raised"
+    },
+    "card_wine_diamond_9_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "ready"
+    },
+    "card_wine_diamond_9_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_diamond_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_diamond_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_club_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_club_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "raised"
+    },
+    "g518_d6_slash_auto_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.16510416666666666,
+        0.799074074074074
+      ],
+      "template": "ui/54c2e4f6035b9989947a59886b982431564bc8f660eb91d6bec8f99de3cedfa3.webp",
+      "max_distance": 0.14
+    },
+    "g518_d6_slash_held": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/1ae99bc6561f3a7eae3dd75eaa66278a43648cab1ce07602f3458f1dbe5dc1cb.webp",
+      "max_distance": 0.14
+    },
+    "g518_d6_slash_response_prompt": {
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6447916666666667,
+        0.75
+      ],
+      "template": "ui/790449cc2195a4b744eb18cd7e950574e679ad2c42eaa49c9581131c853aebd6.webp",
+      "max_distance": 0.14
+    },
+    "g518_dA_duel_on_table_against_zhugeliang": {
+      "region": [
+        0.4192708333333333,
+        0.39351851851851855,
+        0.503125,
+        0.4685185185185185
+      ],
+      "template": "ui/6ca4fa4a5e24ef173e32af9c090dbcffd1b418b080c8352fb98f296e348fd2d6.webp",
+      "max_distance": 0.14
+    },
+    "g518_dA_duel_raised": {
+      "region": [
+        0.17864583333333334,
+        0.737037037037037,
+        0.26927083333333335,
+        0.8018518518518518
+      ],
+      "template": "ui/02b964030cb11c25b507b32fe88a9a01e6a0ee77cdd30eba8e9f3914d6653ff4.webp",
+      "max_distance": 0.14
+    },
+    "g518_dA_duel_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/7300c4bf03b612107467f7210bfc1fa767ffcbb4f89c9fe965f731fbd08bf166.webp",
+      "max_distance": 0.14
+    },
+    "g518_duel_target_prompt": {
+      "region": [
+        0.21875,
+        0.7138888888888889,
+        0.38125,
+        0.7472222222222222
+      ],
+      "template": "ui/5782ea01bc0aaf7befaa6f325f30e37c138178be2c1f165623bcd0d57912ee1a.webp",
+      "max_distance": 0.14
+    },
+    "g518_duel_zhugeliang_selected": {
+      "region": [
+        0.4296875,
+        0.2759259259259259,
+        0.571875,
+        0.35648148148148145
+      ],
+      "template": "ui/50fa8a874bf51e4a52a13f464466d3874b3d1bcd644214c094b17ae77afd3dac.webp",
+      "max_distance": 0.14
+    },
+    "g518_yinghun_draw_one_discard_two": {
+      "region": [
+        0.5265625,
+        0.6175925925925926,
+        0.6510416666666666,
+        0.6796296296296296
+      ],
+      "template": "ui/bd699540726e092c0bde8ae840680f715c31fd47ef901fc3af901762a18b0d7d.webp",
+      "max_distance": 0.14
+    },
+    "g518_yinghun_draw_two_discard_one": {
+      "region": [
+        0.35208333333333336,
+        0.6175925925925926,
+        0.4708333333333333,
+        0.6796296296296296
+      ],
+      "template": "ui/1c44c5844e3192ca374bcb9913951e0a29377ae315179cc960a8c0579785440e.webp",
+      "max_distance": 0.14
+    },
+    "g518_yinghun_prompt": {
+      "region": [
+        0.17916666666666667,
+        0.7138888888888889,
+        0.64375,
+        0.7472222222222222
+      ],
+      "template": "ui/a4947ab4158263f742fd3dc6d3206edc157b44825614ae28cbfad59e886b05b6.webp",
+      "max_distance": 0.14
+    },
+    "g518_yinghun_prompt_step2_0231": {
+      "region": [
+        0.18072916666666666,
+        0.7175925925925926,
+        0.7942708333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/6f0858813efcb8039868abf36f704c7c547172e51c929db89d969f5b31b5f1cd.webp",
+      "max_distance": 0.14
+    },
+    "g518_yinghun_zhugeliang_selected": {
+      "region": [
+        0.43125,
+        0.2657407407407407,
+        0.5734375,
+        0.3592592592592593
+      ],
+      "selected_glow": 0.05
+    },
+    "g518_zhugeliang_dead": {
+      "region": [
+        0.46458333333333335,
+        0.06481481481481481,
+        0.5557291666666667,
+        0.3074074074074074
+      ],
+      "template": "ui/37fa83ce18d768abac72af345bfdfcd837dc120567dd447db5dd211d845dab74.webp",
+      "max_distance": 0.11
+    },
+    "g518_zhugeliang_dying_prompt": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.75
+      ],
+      "template": "ui/f04d8c454af6f427d379edf5c66afb77f57ac8e06e8bf88cf5771383134e37ad.webp",
+      "max_distance": 0.14
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "英魂已自动指定唯一反贼诸葛亮，点确定",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g518_yinghun_prompt_step2_0231",
+          "g518_yinghun_zhugeliang_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g518_yinghun_draw_two_discard_one",
+          "g518_yinghun_draw_one_discard_two"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g518_yinghun_prompt",
+        "g518_yinghun_zhugeliang_selected"
+      ]
+    },
+    {
+      "label": "选左侧「摸2弃1」，保留诸葛亮手里的黑桃4杀",
+      "timeout": 16,
+      "settle": 0.6,
+      "tap": [
+        0.41,
+        0.651
+      ],
+      "expect": [
+        "battle_countdown",
+        "g518_yinghun_draw_two_discard_one"
+      ],
+      "auxiliary": [
+        "g518_yinghun_draw_one_discard_two",
+        "g518_yinghun_draw_two_discard_one"
+      ]
+    },
+    {
+      "label": "摸2弃1防吞点重试",
+      "timeout": 4,
+      "settle": 0.5,
+      "tap": [
+        0.41,
+        0.651
+      ],
+      "expect": [
+        "battle_countdown"
+      ],
+      "skip_if": [
+        [
+          "battle_idle"
+        ],
+        [
+          "battle_disabled_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽方块A决斗",
+      "timeout": 16,
+      "settle": 0.4,
+      "tap": [
+        0.207,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g518_dA_duel_ready",
+        "g518_d6_slash_held"
+      ]
+    },
+    {
+      "label": "选择决斗防吞点重试",
+      "timeout": 4,
+      "settle": 0.5,
+      "tap": [
+        0.207,
+        0.875
+      ],
+      "expect": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认决斗目标为自动选中的诸葛亮",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g518_duel_zhugeliang_selected",
+        "g518_duel_target_prompt",
+        "g518_dA_duel_raised"
+      ]
+    },
+    {
+      "label": "确认决斗响应已自动抬起的方块6杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g518_d6_slash_response_prompt",
+        "g518_d6_slash_auto_raised"
+      ]
+    },
+    {
+      "label": "取消诸葛亮濒死求桃",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g518_zhugeliang_dead"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g518_zhugeliang_dying_prompt",
+        "g518_dA_duel_on_table_against_zhugeliang"
+      ]
+    }
+  ],
+  "kind": "recipe"
+}

@@ -1,0 +1,1329 @@
+{
+  "stage": 525,
+  "title": "入主巴蜀",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=125",
+  "requires_manual": false,
+  "locators": {
+    "card_slash_club_2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_club_2_disabled": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "disabled"
+    },
+    "card_slash_club_3_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_3_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_archers_heart_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "ready"
+    },
+    "card_archers_heart_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "raised"
+    },
+    "card_wine_diamond_9_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "ready"
+    },
+    "card_wine_diamond_9_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_diamond_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_diamond_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_club_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_club_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "raised"
+    },
+    "g525_club2_slash_for_zhangfei": {
+      "template": "ui/67a3d06307740dd8a5225b507db7336813b69107d6169b57e2d1749d6b84307f.webp",
+      "region": [
+        0.5958333333333333,
+        0.762962962962963,
+        0.65,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_club2_slash_selected_for_zhangfei": {
+      "template": "ui/129e1c2082f0fa9d970b81ae7c7c2322f9fc8c48d63c0e4dad578e7c48435e0d.webp",
+      "region": [
+        0.5958333333333333,
+        0.75,
+        0.65,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond2_jink_for_fazheng": {
+      "template": "ui/0f6e413b2500a31eb79441ea3ce330575bdc25c0b221446b963707a43fe4f4fe.webp",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond2_jink_for_zhangfei": {
+      "template": "ui/d09152606923e1e629bf24323db60c7ba2609b999c3a15ef1677fad8f70546d6.webp",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond2_jink_selected_for_fazheng": {
+      "template": "ui/498dab3da059ec3ef53df2fe4d636a760de0670720809fae45b735cb58bd71b3.webp",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond2_jink_selected_for_zhangfei": {
+      "template": "ui/1bbc982bdd27b630a0c258ea8889efbcc0fa84835c0c55a2fa66cdbc118dbb37.webp",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond3_jink_kept": {
+      "template": "ui/aed3c37e1df898cfb31ef58b1136c5e5a7ead6e280db167a612f9e87e0d9af0c.webp",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond4_jink_kept": {
+      "template": "ui/0745f3f5440922a10d3ae83d2a029f5306b9c07f4b202cc43e4837e53ab32254.webp",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond6_slash_for_zhangfei": {
+      "template": "ui/1f2aef469db1cbb444cdb3ea90f57d95157e9e9f5ec4e998094078fcd8b957aa.webp",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond6_slash_selected_for_zhangfei": {
+      "template": "ui/5920edbbd2f7078d5c2ae45bdcb0db19e647e1a11303d3cd0c02054ae99ceff4.webp",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond9_wine_ready": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.26510416666666664,
+        0.8342592592592593
+      ],
+      "template": "ui/c017401f23890a13bdf58578f018b5e350356f192edd1a6ff02b98ffc601654e.webp",
+      "max_distance": 0.14
+    },
+    "g525_diamond9_wine_selected": {
+      "template": "ui/dc53c4e638c8f7f9ea95816c4537fdc2341083573b9ec0d18b40d2e7672fd99b.webp",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond_ace_duel_ready": {
+      "template": "ui/fa22877e7d4ef3722b949d62fb26ae361fc734a39d42ce7487b7d0527788fd34.webp",
+      "region": [
+        0.3880208333333333,
+        0.762962962962963,
+        0.4421875,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond_ace_duel_selected": {
+      "template": "ui/f8e010f0819a557be1642479160e8a312d8853e7bc6fc79ecd9d4efcdde753af.webp",
+      "region": [
+        0.3880208333333333,
+        0.75,
+        0.4421875,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond_jack_jink_for_fazheng": {
+      "template": "ui/bd59dd1e10fae7fa1875174d6b476271dd0d2b85ac931cffeb325c843646233d.webp",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond_jack_jink_selected_for_fazheng": {
+      "template": "ui/24c3842175104f14ce9c13d5c09775ae55704753526f3a6b68bbd50aa920ae2a.webp",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond_king_slash_for_zhangfei": {
+      "template": "ui/5631d6f3713a64ec709b1acb254f417f5f9043475e48596c48d8688811b235be.webp",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_diamond_king_slash_selected_for_zhangfei": {
+      "template": "ui/bc387b2a59130bdedcd4fc015cac582ece21d43d7f1fee32394bbacefbcb91ef.webp",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_duel_target_prompt": {
+      "template": "ui/c84f4bc6a5ef67bfe938e7845ca55eb80fb5719a5eb68dd628eaddaa13811605.webp",
+      "region": [
+        0.215625,
+        0.7138888888888889,
+        0.778125,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_fazheng_selected_for_rende": {
+      "region": [
+        0.16822916666666668,
+        0.4166666666666667,
+        0.1796875,
+        0.4740740740740741
+      ],
+      "selected_glow": 0.05
+    },
+    "g525_fazheng_targetable": {
+      "template": "ui/aff70fe404402825d7e6bd1d35bd0582e0e5d7dee5760219203861f33d484beb.webp",
+      "region": [
+        0.049479166666666664,
+        0.24259259259259258,
+        0.0859375,
+        0.3675925925925926
+      ],
+      "max_distance": 0.11
+    },
+    "g525_fire_slash_select_target": {
+      "template": "ui/296edbf50f3965b84879399c31fcadd3415e977afc860e61a3263830a8eb6460.webp",
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.640625,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_first_rende_prompt": {
+      "template": "ui/da14e96d116105bb72c946afed5c6c3706867090075b8827a845af3453b2c031.webp",
+      "region": [
+        0.221875,
+        0.7138888888888889,
+        0.75625,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_heart10_slash_for_zhangfei": {
+      "template": "ui/d771561d9928e9286f62e8a9b3e15e3d44f53a8025311b558384510512129705.webp",
+      "region": [
+        0.3880208333333333,
+        0.762962962962963,
+        0.4421875,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_heart10_slash_selected_for_zhangfei": {
+      "template": "ui/733f8fead7559f5ce5c844388d59405270a7b323263e89be326f36420d9c4fbb.webp",
+      "region": [
+        0.3880208333333333,
+        0.75,
+        0.4421875,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_iron_chain_target_prompt": {
+      "template": "ui/fbdceb9cd19f12b8081f2a98efced815bf42ae4c10aee801956e901470655173.webp",
+      "region": [
+        0.20989583333333334,
+        0.7138888888888889,
+        0.5307291666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_machao_defeated": {
+      "template": "ui/433319d0aecc2525c8470b3585a9e3aecd4b404ef94a70bc0b8100238df9dd55.webp",
+      "region": [
+        0.46458333333333335,
+        0.06296296296296296,
+        0.5338541666666666,
+        0.28425925925925927
+      ],
+      "max_distance": 0.14
+    },
+    "g525_machao_dying": {
+      "template": "ui/299e74fecef6e8e772985b6b71fa548668a85ebf9b6351c1a8a25149d4ec112a.webp",
+      "region": [
+        0.334375,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_rende_button": {
+      "template": "ui/2b96813b7578ad5827723ea0a0aff1e1f60a0305ca5f39b60ff09eae18ae4766.webp",
+      "region": [
+        0.76875,
+        0.8564814814814815,
+        0.8567708333333334,
+        0.9138888888888889
+      ],
+      "max_distance": 0.11
+    },
+    "g525_rende_fire_slash_option": {
+      "template": "ui/22b6bcc93bdeb6aa10d9b3977da7c977fd7902791f37c15337fa540120172f29.webp",
+      "region": [
+        0.39739583333333334,
+        0.3824074074074074,
+        0.4953125,
+        0.4527777777777778
+      ],
+      "max_distance": 0.095
+    },
+    "g525_rende_virtual_card_menu": {
+      "template": "ui/b19d3246db21736b7e8315a7a75ca073ee3a55108d79d860140ede18e9da2bbb.webp",
+      "region": [
+        0.4119791666666667,
+        0.7425925925925926,
+        0.5921875,
+        0.7731481481481481
+      ],
+      "max_distance": 0.1
+    },
+    "g525_rende_virtual_fire_slash": {
+      "template": "ui/37d2401ef8aa0558f0107a24867db30ba88fbd20102bacf397e7919f12d20cda.webp",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_second_rende_button": {
+      "template": "ui/3cd6ce4ccb79a3986cb03dd451539f54fbfdf7b58b8d1942f5bbc94f4d8605db.webp",
+      "region": [
+        0.76875,
+        0.8564814814814815,
+        0.8567708333333334,
+        0.9166666666666666
+      ],
+      "max_distance": 0.12
+    },
+    "g525_second_rende_cards_raised": {
+      "template": "ui/920c6dd77765ccd4a9be0eb6ba11d43a58d279b102f8e1bca506843566ac5145.webp",
+      "region": [
+        0.36822916666666666,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_spade_jack_iron_chain_ready": {
+      "template": "ui/f62f3def3cd3408b8045baf265111e31fbe2cefc665dfad2c1b5494baaff0d64.webp",
+      "region": [
+        0.3880208333333333,
+        0.762962962962963,
+        0.4421875,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g525_spade_jack_iron_chain_selected": {
+      "template": "ui/8720bb252605847e99246a2850daa44d0451f2dab1a285e23a145e6d8839569f.webp",
+      "region": [
+        0.3880208333333333,
+        0.75,
+        0.4421875,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g525_wuyi_chain_targetable": {
+      "template": "ui/24145a3e25cffee8b56c52fb3ef6b96097026ccec68d46272644b7cf7fdb1408.webp",
+      "region": [
+        0.18229166666666666,
+        0.1175925925925926,
+        0.21302083333333333,
+        0.20833333333333334
+      ],
+      "max_distance": 0.115
+    },
+    "g525_wuyi_defeated": {
+      "template": "ui/5355e75f4b170ea3f88f26d2b00f6308f7010b8937e18ceac64ea6be6ee6a525.webp",
+      "region": [
+        0.20572916666666666,
+        0.1638888888888889,
+        0.28020833333333334,
+        0.39351851851851855
+      ],
+      "max_distance": 0.14
+    },
+    "g525_wuyi_dying": {
+      "template": "ui/b2256622c7c192e4c31229de797eb9698f5c378c5889b786f983290a6cdc68b4.webp",
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_wuyi_is_chained": {
+      "template": "ui/e2ccd450f9c5b2425af2b25a1a4c6695c71f25db8772127e60e979f63197b093.webp",
+      "region": [
+        0.18229166666666666,
+        0.1824074074074074,
+        0.309375,
+        0.22685185185185186
+      ],
+      "max_distance": 0.1
+    },
+    "g525_wuyi_selected_for_chain": {
+      "template": "ui/a28c5cd4fd045a30ea224d84d997d625bc26b2c4e42cf60d4b59f7a2464dacaf.webp",
+      "region": [
+        0.17760416666666667,
+        0.24444444444444444,
+        0.20260416666666667,
+        0.3675925925925926
+      ],
+      "max_distance": 0.14
+    },
+    "g525_wuyi_selected_for_fire": {
+      "template": "ui/9053e89afcadf3643d1cae1cfa4f19ccde62c46bc2a785bebd9726ce743d3821.webp",
+      "region": [
+        0.18072916666666666,
+        0.24259259259259258,
+        0.20416666666666666,
+        0.3592592592592593
+      ],
+      "max_distance": 0.1
+    },
+    "g525_wuyi_targetable_for_fire": {
+      "template": "ui/8f6fa8cbf85d4b3ee1b8c4c3e7ae20d8707211497deb62a7c6c3cf8ade7b3ac8.webp",
+      "region": [
+        0.18645833333333334,
+        0.1037037037037037,
+        0.22916666666666666,
+        0.17685185185185184
+      ],
+      "max_distance": 0.115
+    },
+    "g525_yanyan_chain_targetable": {
+      "template": "ui/5d61cd9d16d1d35d1a1ca50667d600c02a183ebdba68fe11a7c93331a94e2d28.webp",
+      "region": [
+        0.6890625,
+        0.10648148148148148,
+        0.7197916666666667,
+        0.20277777777777778
+      ],
+      "max_distance": 0.115
+    },
+    "g525_yanyan_defeated": {
+      "template": "ui/4a88d8b476d0b73b9a4787f35cd62d7ecca7eef0d6d613d5ea36f2165bcbdfe1.webp",
+      "region": [
+        0.7140625,
+        0.15925925925925927,
+        0.8005208333333333,
+        0.3824074074074074
+      ],
+      "max_distance": 0.14
+    },
+    "g525_yanyan_dying": {
+      "template": "ui/ed95143919dad04e6e39a1a1a75f4db0754fdfda918c78bcaa46e80b7893007f.webp",
+      "region": [
+        0.3625,
+        0.7138888888888889,
+        0.64375,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g525_yanyan_is_chained": {
+      "template": "ui/c19b2d8ea8c99d0f51da568d54c78891446592629c946f658640e404ab091772.webp",
+      "region": [
+        0.690625,
+        0.18981481481481483,
+        0.8192708333333333,
+        0.23148148148148148
+      ],
+      "max_distance": 0.1
+    },
+    "g525_yanyan_selected_for_chain": {
+      "template": "ui/d2fb2c25649f041d8d9c3f988383aecd51ff7e8ee8e1fe41a9627c0525003bfd.webp",
+      "region": [
+        0.8015625,
+        0.23703703703703705,
+        0.8265625,
+        0.375
+      ],
+      "max_distance": 0.14
+    },
+    "g525_yanyan_selected_for_duel": {
+      "template": "ui/85cff198c7eaca6c113ad688f8200b052f89aae6e110eb4b198e8fe4db020f87.webp",
+      "region": [
+        0.8015625,
+        0.23981481481481481,
+        0.8265625,
+        0.36944444444444446
+      ],
+      "max_distance": 0.14
+    },
+    "g525_yanyan_targetable_for_duel": {
+      "template": "ui/2ba2be977acea14a31bddf6b1b8df3ee2dda0f3e106fa817695ee0e350a3f823.webp",
+      "region": [
+        0.6916666666666667,
+        0.12777777777777777,
+        0.7286458333333333,
+        0.20092592592592592
+      ],
+      "max_distance": 0.13
+    },
+    "g525_zhangfei_available": {
+      "template": "ui/74a92f762e0125f4892f9f77a52b40a39d2d8e2021b2e18d5677812ac3995c98.webp",
+      "region": [
+        0.865625,
+        0.23148148148148148,
+        0.8989583333333333,
+        0.36203703703703705
+      ],
+      "max_distance": 0.12
+    },
+    "g525_zhangfei_selected_for_rende": {
+      "region": [
+        0.8578125,
+        0.27314814814814814,
+        0.8802083333333334,
+        0.4398148148148148
+      ],
+      "selected_glow": 0.05
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "native_525_rende_timer": {
+      "countdown_layout": "skill_choice"
+    },
+    "native_525_fire_slash_ready": {
+      "region": [
+        0.3984375,
+        0.38055555555555554,
+        0.49114583333333334,
+        0.45185185185185184
+      ],
+      "min_brightness": 0.52
+    },
+    "native_525_rende_club2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "native_525_rende_club2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready",
+    "native_525_rende_club2_raised",
+    "native_525_rende_club2_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择方块9酒",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond9_wine_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g525_diamond9_wine_ready"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选择方块9酒",
+        "count": 5,
+        "slot": 2,
+        "card": "♦9酒",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_diamond9_wine_ready"
+      ]
+    },
+    {
+      "label": "确认饮酒",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g525_diamond9_wine_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_spade_jack_iron_chain_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "选择黑桃J铁索连环",
+        "count": 4,
+        "slot": 4,
+        "card": "♠J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_spade_jack_iron_chain_ready"
+      ]
+    },
+    {
+      "label": "铁索先选择左上吴懿",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.24635416666666668,
+        0.23703703703703705
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g525_spade_jack_iron_chain_selected",
+          "g525_wuyi_selected_for_chain"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g525_spade_jack_iron_chain_selected",
+        "g525_iron_chain_target_prompt",
+        "g525_wuyi_chain_targetable"
+      ]
+    },
+    {
+      "label": "铁索再选择右上严颜",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.7520833333333333,
+        0.23703703703703705
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g525_spade_jack_iron_chain_selected",
+          "g525_wuyi_selected_for_chain",
+          "g525_yanyan_selected_for_chain"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g525_spade_jack_iron_chain_selected",
+        "g525_iron_chain_target_prompt",
+        "g525_wuyi_selected_for_chain",
+        "g525_yanyan_chain_targetable"
+      ]
+    },
+    {
+      "label": "核对吴懿、严颜同时亮框后确认",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g525_spade_jack_iron_chain_selected",
+        "g525_wuyi_selected_for_chain",
+        "g525_yanyan_selected_for_chain"
+      ]
+    },
+    {
+      "label": "确认两名敌将已经横置，再点仁德",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_rende_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g525_wuyi_is_chained",
+        "g525_yanyan_is_chained",
+        "g525_rende_button"
+      ]
+    },
+    {
+      "label": "仁德先选方块J闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond_jack_jink_for_fazheng",
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_diamond_jack_jink_for_fazheng"
+      ],
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "仁德先选方块J闪",
+        "count": 3,
+        "slot": 3,
+        "card": "♦J闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_first_rende_prompt"
+      ]
+    },
+    {
+      "label": "仁德再选方块2闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond2_jink_for_fazheng",
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_diamond2_jink_for_fazheng"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "仁德再选方块2闪",
+        "count": 3,
+        "slot": 2,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_diamond_jack_jink_selected_for_fazheng"
+      ]
+    },
+    {
+      "label": "两张闪抬起后点左侧界法正",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.38055555555555554
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g525_diamond2_jink_selected_for_fazheng",
+          "g525_diamond_jack_jink_selected_for_fazheng",
+          "g525_fazheng_selected_for_rende"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g525_diamond_jack_jink_selected_for_fazheng",
+        "g525_diamond2_jink_selected_for_fazheng",
+        "g525_fazheng_targetable"
+      ]
+    },
+    {
+      "label": "确认两张闪给界法正",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g525_diamond2_jink_selected_for_fazheng",
+        "g525_diamond_jack_jink_selected_for_fazheng",
+        "g525_fazheng_selected_for_rende"
+      ]
+    },
+    {
+      "label": "仁德面板点左列中间火杀",
+      "timeout": 21,
+      "settle": 0,
+      "tap": [
+        0.44479166666666664,
+        0.41574074074074074
+      ],
+      "expect": [
+        "native_525_rende_timer",
+        "native_525_fire_slash_ready"
+      ],
+      "auxiliary": [
+        "g525_rende_virtual_card_menu",
+        "g525_rende_fire_slash_option"
+      ]
+    },
+    {
+      "label": "点左上已横置的吴懿",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.2453125,
+        0.23425925925925925
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_rende_virtual_fire_slash",
+        "g525_fire_slash_select_target"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g525_rende_virtual_fire_slash",
+          "g525_wuyi_selected_for_fire"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g525_wuyi_targetable_for_fire"
+      ]
+    },
+    {
+      "label": "核对吴懿亮框并确认虚拟火杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g525_rende_virtual_fire_slash"
+      ],
+      "auxiliary": [
+        "g525_wuyi_selected_for_fire"
+      ]
+    },
+    {
+      "label": "吴懿求桃时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_wuyi_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g525_wuyi_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选奖励牌方块A决斗",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond_ace_duel_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g525_wuyi_defeated"
+      ],
+      "recorded_hand_slot": {
+        "step": 16,
+        "label": "选奖励牌方块A决斗",
+        "count": 5,
+        "slot": 4,
+        "card": "♦A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_diamond_ace_duel_ready"
+      ]
+    },
+    {
+      "label": "决斗点右上严颜",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.7489583333333333,
+        0.22962962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g525_diamond_ace_duel_selected",
+          "g525_yanyan_selected_for_duel"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g525_diamond_ace_duel_selected",
+        "g525_duel_target_prompt",
+        "g525_yanyan_targetable_for_duel"
+      ]
+    },
+    {
+      "label": "严颜亮框后确定决斗",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g525_diamond_ace_duel_selected",
+        "g525_yanyan_selected_for_duel"
+      ]
+    },
+    {
+      "label": "严颜濒死时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_yanyan_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g525_yanyan_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "严颜阵亡并得奖励牌后再次点仁德",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_second_rende_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g525_yanyan_defeated",
+        "g525_second_rende_button"
+      ]
+    },
+    {
+      "label": "仁德按牌头选择梅花2杀交给张飞",
+      "timeout": 21,
+      "settle": 0,
+      "tap": "native_525_rende_club2_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "native_525_rende_club2_ready"
+      ],
+      "auxiliary": [
+        "g525_club2_slash_for_zhangfei"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "native_525_rende_club2_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仁德选红桃10杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_heart10_slash_for_zhangfei",
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_heart10_slash_for_zhangfei"
+      ],
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "仁德选红桃10杀",
+        "count": 7,
+        "slot": 4,
+        "card": "♥10杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_club2_slash_selected_for_zhangfei"
+      ]
+    },
+    {
+      "label": "仁德选方块K杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond_king_slash_for_zhangfei",
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_diamond_king_slash_for_zhangfei"
+      ],
+      "recorded_hand_slot": {
+        "step": 23,
+        "label": "仁德选方块K杀",
+        "count": 7,
+        "slot": 2,
+        "card": "♦K杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_club2_slash_selected_for_zhangfei",
+        "g525_heart10_slash_selected_for_zhangfei"
+      ]
+    },
+    {
+      "label": "仁德选方块6杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond6_slash_for_zhangfei",
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_diamond6_slash_for_zhangfei"
+      ],
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "仁德选方块6杀",
+        "count": 7,
+        "slot": 1,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_club2_slash_selected_for_zhangfei",
+        "g525_heart10_slash_selected_for_zhangfei",
+        "g525_diamond_king_slash_selected_for_zhangfei"
+      ]
+    },
+    {
+      "label": "仁德选方块2闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g525_diamond2_jink_for_zhangfei",
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_diamond2_jink_for_zhangfei"
+      ],
+      "recorded_hand_slot": {
+        "step": 25,
+        "label": "仁德选方块2闪",
+        "count": 7,
+        "slot": 3,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g525_club2_slash_selected_for_zhangfei",
+        "g525_heart10_slash_selected_for_zhangfei",
+        "g525_diamond_king_slash_selected_for_zhangfei",
+        "g525_diamond6_slash_selected_for_zhangfei"
+      ]
+    },
+    {
+      "label": "五张牌都抬起后点右侧张飞",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.9255208333333333,
+        0.38055555555555554
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_zhangfei_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g525_zhangfei_selected_for_rende",
+          "g525_club2_slash_selected_for_zhangfei",
+          "g525_heart10_slash_selected_for_zhangfei",
+          "g525_diamond_king_slash_selected_for_zhangfei",
+          "g525_diamond6_slash_selected_for_zhangfei",
+          "g525_diamond2_jink_selected_for_zhangfei"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g525_second_rende_cards_raised",
+        "g525_club2_slash_selected_for_zhangfei",
+        "g525_heart10_slash_selected_for_zhangfei",
+        "g525_diamond_king_slash_selected_for_zhangfei",
+        "g525_diamond6_slash_selected_for_zhangfei",
+        "g525_diamond2_jink_selected_for_zhangfei"
+      ]
+    },
+    {
+      "label": "确认给张飞四杀一闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g525_zhangfei_selected_for_rende",
+        "g525_club2_slash_selected_for_zhangfei",
+        "g525_heart10_slash_selected_for_zhangfei",
+        "g525_diamond_king_slash_selected_for_zhangfei",
+        "g525_diamond6_slash_selected_for_zhangfei",
+        "g525_diamond2_jink_selected_for_zhangfei"
+      ]
+    },
+    {
+      "label": "确认仅留方块4和方块3两张闪后结束出牌",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_diamond4_jink_kept",
+        "g525_diamond3_jink_kept",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "界马超濒死时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g525_machao_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g525_machao_defeated"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "kind": "recipe"
+}

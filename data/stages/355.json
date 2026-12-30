@@ -1,0 +1,869 @@
+{
+  "stage": 355,
+  "title": "大江东去",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1jbNq62ERD/?p=1",
+  "locators": {
+    "g355_cao_cao_chain_q_selected": {
+      "region": [
+        0.16302083333333334,
+        0.31666666666666665,
+        0.18333333333333332,
+        0.5009259259259259
+      ],
+      "template": "ui/a26ef43d72932bfdb44648a1218f16d7947c2314b5f168bf85f6ffb243a9a2b2.webp",
+      "max_distance": 0.102
+    },
+    "g355_cao_cao_defeated": {
+      "region": [
+        0.04375,
+        0.18333333333333332,
+        0.18385416666666668,
+        0.5333333333333333
+      ],
+      "template": "ui/16a82b25e46f9ebedd3201925e993a864e897b90d068aa0616de357d3e863c46.webp",
+      "max_distance": 0.112
+    },
+    "g355_cao_cao_dying": {
+      "region": [
+        0.09375,
+        0.2777777777777778,
+        0.1296875,
+        0.42685185185185187
+      ],
+      "template": "ui/4808d4e3ad90e82eef802482e5dc81ac3b8eedd14e1975bf8de24b7e88a4455d.webp",
+      "max_distance": 0.113
+    },
+    "g355_cao_cao_rescue_prompt": {
+      "region": [
+        0.3770833333333333,
+        0.6972222222222222,
+        0.6270833333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/ab7dec85b7096e0c2acf6c06a9d09a32a613c19cf3db39f2d9994f53545d3955.webp",
+      "max_distance": 0.112
+    },
+    "g355_chain_j_table": {
+      "region": [
+        0.46510416666666665,
+        0.4101851851851852,
+        0.5322916666666667,
+        0.4888888888888889
+      ],
+      "template": "ui/55b12f6519e1b703f2f36de4fe112792db25d1739659f8a5fcd8a2f9dee33490.webp",
+      "max_distance": 0.12
+    },
+    "g355_club2_slash": {
+      "region": [
+        0.07395833333333333,
+        0.7638888888888888,
+        0.1515625,
+        0.8407407407407408
+      ],
+      "template": "ui/5ea3b325d729ac64ef536a559389167b70b2b6aa22f53087ae958a94e0cd19bb.webp",
+      "max_distance": 0.058
+    },
+    "g355_club2_slash_selected": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.1515625,
+        0.825
+      ],
+      "template": "ui/a458ea8e58b487c1dacce616552dfa15155bcfe7a5a401997dbb4e8f76a1b9a3.webp",
+      "max_distance": 0.058
+    },
+    "g355_end_after_all_chained": {
+      "region": [
+        0.6203125,
+        0.6305555555555555,
+        0.734375,
+        0.687962962962963
+      ],
+      "template": "ui/d9947889a427e3d0a521427baafacae4797bcbb5191c10ae809781c94b0c0038.webp",
+      "max_distance": 0.104
+    },
+    "g355_first_yanhui_prompt": {
+      "region": [
+        0.31979166666666664,
+        0.6962962962962963,
+        0.6302083333333334,
+        0.7351851851851852
+      ],
+      "template": "ui/d0b8aadbff59f58f7fc276f35c981048020359559b35e8f5a5ff84984240614a.webp",
+      "max_distance": 0.103
+    },
+    "g355_gan_ning_chain_j_selected": {
+      "region": [
+        0.858,
+        0.3,
+        0.875,
+        0.5
+      ],
+      "selected_glow": 0.04
+    },
+    "g355_giving_prompt": {
+      "region": [
+        0.334375,
+        0.6944444444444444,
+        0.6197916666666666,
+        0.7361111111111112
+      ],
+      "template": "ui/ca1bf178a5501a44e381bf4682e4fb42107c669239ef53a5bc4618249fb84626.webp",
+      "max_distance": 0.115
+    },
+    "g355_heart4_peach": {
+      "region": [
+        0.171875,
+        0.7648148148148148,
+        0.2640625,
+        0.837037037037037
+      ],
+      "template": "ui/0001539ae967f6bb1a3bfcb31bbab27ee6216405f867aeb98200443cebb86e67.webp",
+      "max_distance": 0.084
+    },
+    "g355_heart4_peach_selected": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.25,
+        0.825
+      ],
+      "template": "ui/68962ca3021dfa058f143b56ad6f14517bc7bb8a82c524a25181d737608ef121.webp",
+      "max_distance": 0.058
+    },
+    "g355_heart6_peach": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3484375,
+        0.8407407407407408
+      ],
+      "template": "ui/ba9c0a229a2ff4b095b12c7558541d2e90da7b39f11752f96f50f99a3b1ffb9a.webp",
+      "max_distance": 0.058
+    },
+    "g355_heart6_peach_during_yanhui": {
+      "region": [
+        0.3296875,
+        0.3101851851851852,
+        0.41354166666666664,
+        0.4787037037037037
+      ],
+      "template": "ui/86567a84780005c100c73333f1920e628736f3bb90f05db40cfe1adc46ab4ccf.webp",
+      "max_distance": 0.085
+    },
+    "g355_heart6_peach_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3484375,
+        0.825
+      ],
+      "template": "ui/e9f381b7e724ff9c684bf3cc11a3a6042e2de6c099232dd37593623665203f07.webp",
+      "max_distance": 0.058
+    },
+    "g355_keep_left_option": {
+      "region": [
+        0.2916666666666667,
+        0.6296296296296297,
+        0.475,
+        0.6916666666666667
+      ],
+      "template": "ui/33354207902618d065a63af43ad1621641a63550d6c984b4fe1fa70188a6f1ee.webp",
+      "max_distance": 0.095
+    },
+    "g355_spade_j_chain": {
+      "region": [
+        0.07395833333333333,
+        0.7638888888888888,
+        0.1515625,
+        0.8407407407407408
+      ],
+      "template": "ui/772c2ed14b0f92dab4cc7155652c11f81e8e9dfa0b094cc24674e74b2edc1803.webp",
+      "max_distance": 0.058
+    },
+    "g355_spade_j_chain_selected": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.1515625,
+        0.825
+      ],
+      "template": "ui/597971964a2d0285a8aebd9ef844c8fa27b3e17445a1655a9cf89d2e63a45cfb.webp",
+      "max_distance": 0.058
+    },
+    "g355_spade_q_chain": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25,
+        0.8407407407407408
+      ],
+      "template": "ui/d39da2fed8c55559a29f0e9c19d20d983c58fca9388bfa0bdd2c1510d6f46667.webp",
+      "max_distance": 0.058
+    },
+    "g355_spade_q_chain_on_table": {
+      "region": [
+        0.3875,
+        0.4925925925925926,
+        0.4713541666666667,
+        0.5694444444444444
+      ],
+      "template": "ui/4e699af18b01b568d93b9325973ee45206771d502c86e2005487115eb1d48d1f.webp",
+      "max_distance": 0.12
+    },
+    "g355_spade_q_chain_selected": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.25,
+        0.825
+      ],
+      "template": "ui/a23a6b02fd4f5e87a0a5fe273bfd3a3b185bfcf5f68d18d9219c53354f02b48a.webp",
+      "max_distance": 0.058
+    },
+    "g355_victory": {
+      "region": [
+        0.4140625,
+        0.17592592592592593,
+        0.5854166666666667,
+        0.42314814814814816
+      ],
+      "template": "ui/315fc854f6b4380af3383e3b1eea6f72105b5d285fac1e66af37269f25d09061.webp",
+      "max_distance": 0.12
+    },
+    "g355_xiongzi_options": {
+      "region": [
+        0.32916666666666666,
+        0.6962962962962963,
+        0.6140625,
+        0.7342592592592593
+      ],
+      "template": "ui/72d415657041efa8aa7c32c46d56426b8da0d1fd34156c47088160cd23c538f4.webp",
+      "max_distance": 0.111
+    },
+    "g355_yanhui_end_damage_prompt": {
+      "region": [
+        0.35,
+        0.6953703703703704,
+        0.6255208333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/a6f171b5aa95c60d12b282e87548ac1e767f86e354f8f847b98d2f06b31433d1.webp",
+      "max_distance": 0.11
+    },
+    "g355_yanhui_hand_panel": {
+      "region": [
+        0.4473958333333333,
+        0.20833333333333334,
+        0.5635416666666667,
+        0.2611111111111111
+      ],
+      "template": "ui/c5aac8f5b81dc972f3cb5e00e5f7935fe3f9b1085cdeb710d938498d7b258007.webp",
+      "max_distance": 0.101
+    },
+    "g355_zhang_liao_chain_q_selected": {
+      "region": [
+        0.409375,
+        0.15648148148148147,
+        0.4276041666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/6cbfce26a22d5c3290e112ffa4417aef3a198e9556460b087cfebf3197c0431d.webp",
+      "max_distance": 0.102
+    },
+    "g355_zhang_liao_dying": {
+      "region": [
+        0.32916666666666666,
+        0.11018518518518519,
+        0.3645833333333333,
+        0.18333333333333332
+      ],
+      "template": "ui/5af3f0f4e051766a7a9673ed8bb4a39d16855dad027b346def695af8500f31fb.webp",
+      "max_distance": 0.13
+    },
+    "g355_zhang_liao_end_damage_selected": {
+      "region": [
+        0.409375,
+        0.15648148148148147,
+        0.4276041666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/c066514eb01ab6a05f73d771b4db4fb839b81b23ed6a0b29c1131197ad01a795.webp",
+      "max_distance": 0.101
+    },
+    "g355_zhang_liao_first_selected": {
+      "region": [
+        0.409375,
+        0.15648148148148147,
+        0.4276041666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/41d5b4f497fc3d0142c614d47c15bf0f6cc19c5f2b78ba118d55e728fdd6b4c0.webp",
+      "max_distance": 0.107
+    },
+    "g355_zhang_liao_rescue_prompt": {
+      "region": [
+        0.38177083333333334,
+        0.6944444444444444,
+        0.6286458333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/3ce75c16ac754703c9ebcfbcfc64289e3aec7615851f5dfacfee31c3accf6eda.webp",
+      "max_distance": 0.115
+    },
+    "g355_zhang_liao_second_selected": {
+      "region": [
+        0.409375,
+        0.15648148148148147,
+        0.4276041666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/381dde8fa495bfeeef3170b6f6a86de40adb9e1fe520c0375fbddfbddfe2a8a5.webp",
+      "max_distance": 0.108
+    },
+    "g355_zhang_liao_yanhui_selected": {
+      "region": [
+        0.409375,
+        0.15648148148148147,
+        0.4276041666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/bda450d36352008395406ec150e8d5c883bdcd099cb1a48213e9e207d8a92160.webp",
+      "max_distance": 0.103
+    },
+    "g355_zhou_yu_chain_j_selected": {
+      "region": [
+        0.6927083333333334,
+        0.15462962962962962,
+        0.7104166666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/184c2207b070704f421927d426dc65f08a4bf5a9369d2d0fed49b2d8bea8b365.webp",
+      "max_distance": 0.108
+    },
+    "g355_zhou_yu_dying": {
+      "region": [
+        0.6302083333333334,
+        0.11018518518518519,
+        0.6692708333333334,
+        0.25462962962962965
+      ],
+      "template": "ui/990c8be840b73c027d5e6d6603cdaf4ac64e7b0a81f6ee08d112fa533b56d88e.webp",
+      "max_distance": 0.12
+    },
+    "g355_zhou_yu_rescue_prompt": {
+      "region": [
+        0.384375,
+        0.6944444444444444,
+        0.6265625,
+        0.7342592592592593
+      ],
+      "template": "ui/f6cf086ca306761af7e2c02655695c5e8b6b2a64e2b4a5ec3a16a51e14d39b74.webp",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g355_table_picker_single_row_cancel_progress": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "g355_table_picker_725_449_72_present": {
+      "region": [
+        0.34010416666666665,
+        0.3212962962962963,
+        0.41510416666666666,
+        0.38425925925925924
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "actions": [
+    {
+      "label": "雄姿选左边保留选项1",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": "g355_keep_left_option",
+      "expect": [
+        "g355_keep_left_option",
+        "g355_xiongzi_options"
+      ]
+    },
+    {
+      "label": "第一次炽沄先点红桃6桃",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": "g355_heart6_peach",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_giving_prompt",
+        "g355_heart6_peach"
+      ],
+      "recorded_hand_slot": {
+        "step": 2,
+        "label": "第一次炽沄先点红桃6桃",
+        "count": 3,
+        "slot": 3,
+        "card": "♥6桃",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "再点红桃4桃，两张一起给同一目标",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": "g355_heart4_peach",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_giving_prompt",
+        "g355_heart6_peach_selected",
+        "g355_heart4_peach"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g355_giving_prompt",
+          "g355_heart6_peach_selected",
+          "g355_heart4_peach"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "再点红桃4桃，两张一起给同一目标",
+        "count": 3,
+        "slot": 2,
+        "card": "♥4桃",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "两张桃已选，指定左上界张辽",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.35572916666666665,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_giving_prompt",
+        "g355_heart6_peach_selected",
+        "g355_heart4_peach_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g355_heart6_peach_selected",
+          "g355_heart4_peach_selected",
+          "g355_zhang_liao_first_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认将红桃6桃与红桃4桃一并交给界张辽",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_giving_prompt",
+        "g355_heart6_peach_selected",
+        "g355_heart4_peach_selected",
+        "g355_zhang_liao_first_selected"
+      ]
+    },
+    {
+      "label": "第二次炽沄点梅花2杀，保留两张铁索",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": "g355_club2_slash",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_giving_prompt",
+        "g355_club2_slash"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "第二次炽沄点梅花2杀，保留两张铁索",
+        "count": 3,
+        "slot": 1,
+        "card": "♣2杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "梅花2杀已选，再选左上界张辽",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.35572916666666665,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_giving_prompt",
+        "g355_club2_slash_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g355_club2_slash_selected",
+          "g355_zhang_liao_second_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把梅花2杀交给界张辽",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_giving_prompt",
+        "g355_club2_slash_selected",
+        "g355_zhang_liao_second_selected"
+      ]
+    },
+    {
+      "label": "先选右边黑桃Q铁索连环",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": "g355_spade_q_chain",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g355_spade_q_chain"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "先选右边黑桃Q铁索连环",
+        "count": 2,
+        "slot": 2,
+        "card": "♠Q铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "黑桃Q铁索第一目标选左上界张辽",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.35572916666666665,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_spade_q_chain_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g355_spade_q_chain_selected",
+          "g355_zhang_liao_chain_q_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黑桃Q铁索第二目标选左侧主公曹操",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.11197916666666667,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_spade_q_chain_selected",
+        "g355_zhang_liao_chain_q_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g355_spade_q_chain_selected",
+          "g355_zhang_liao_chain_q_selected",
+          "g355_cao_cao_chain_q_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认同时横置界张辽和曹操",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_spade_q_chain_selected",
+        "g355_zhang_liao_chain_q_selected",
+        "g355_cao_cao_chain_q_selected"
+      ]
+    },
+    {
+      "label": "确定焰洄查看自动保留的左上界张辽",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_first_yanhui_prompt"
+      ],
+      "auxiliary": [
+        "g355_spade_q_chain_on_table",
+        "g355_zhang_liao_yanhui_selected"
+      ]
+    },
+    {
+      "label": "焰洄选择界张辽手牌3/5红桃6桃",
+      "settle": 0,
+      "timeout": 14,
+      "expect": [
+        "g355_table_picker_single_row_cancel_progress",
+        "g355_table_picker_725_449_72_present"
+      ],
+      "auxiliary": [
+        "g355_yanhui_hand_panel",
+        "g355_heart6_peach_during_yanhui"
+      ],
+      "tap": [
+        0.3776041666666667,
+        0.41574074074074074
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 3,
+        "count": 5,
+        "layout": "single_row_cancel"
+      }
+    },
+    {
+      "label": "再选剩下的黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": "g355_spade_j_chain",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g355_spade_j_chain"
+      ],
+      "recorded_hand_slot": {
+        "step": 15,
+        "label": "再选剩下的黑桃J铁索连环",
+        "count": 1,
+        "slot": 1,
+        "card": "♠J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "黑桃J铁索选上偏右的忠臣",
+      "timeout": 18,
+      "settle": 0.11,
+      "tap": [
+        0.6458333333333334,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_spade_j_chain_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g355_spade_j_chain_selected",
+          "g355_zhou_yu_chain_j_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黑桃J铁索第二目标选右侧内奸",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9255208333333333,
+        0.37222222222222223
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_spade_j_chain_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g355_spade_j_chain_selected",
+          "g355_zhou_yu_chain_j_selected",
+          "g355_gan_ning_chain_j_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g355_zhou_yu_chain_j_selected"
+      ]
+    },
+    {
+      "label": "确认横置上偏右忠臣及右侧内奸",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_spade_j_chain_selected",
+        "g355_gan_ning_chain_j_selected"
+      ],
+      "auxiliary": [
+        "g355_zhou_yu_chain_j_selected"
+      ]
+    },
+    {
+      "label": "四人都横置后结束出牌",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6995,
+        0.659
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g355_end_after_all_chained",
+        "g355_chain_j_table"
+      ]
+    },
+    {
+      "label": "确认焰洄对左上界张辽造成火伤",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g355_yanhui_end_damage_prompt"
+      ],
+      "auxiliary": [
+        "g355_zhang_liao_end_damage_selected"
+      ]
+    },
+    {
+      "label": "取消界张辽的濒死救援",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_zhang_liao_rescue_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g355_zhou_yu_rescue_prompt",
+          "g355_zhou_yu_dying"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g355_zhang_liao_dying"
+      ]
+    },
+    {
+      "label": "连环后取消上偏右武将的濒死救援",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_zhou_yu_rescue_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g355_cao_cao_rescue_prompt",
+          "g355_cao_cao_dying"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g355_zhou_yu_dying"
+      ]
+    },
+    {
+      "label": "连环后取消左侧主公的濒死救援",
+      "timeout": 18,
+      "settle": 0.35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g355_cao_cao_rescue_prompt"
+      ],
+      "skip_if": [
+        [
+          "g355_cao_cao_defeated"
+        ],
+        [
+          "g355_victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g355_cao_cao_dying"
+      ]
+    }
+  ],
+  "kind": "rehearsed"
+}

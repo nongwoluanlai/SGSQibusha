@@ -1,0 +1,1609 @@
+{
+  "stage": 530,
+  "title": "复兴之梦",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=130",
+  "requires_manual": false,
+  "locators": {
+    "card_slash_club_2_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_2_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_club_2_disabled": {
+      "video_compatible": true,
+      "hand_template": "ui/e5cc78e36c47e9f653830c083e86047221ef7058e14b9bd6a954e8c05b155095.webp",
+      "hand_state": "disabled"
+    },
+    "card_slash_club_3_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_club_3_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/73f963ca9da97e72920e39f7798036da60565cf0044cad75556b605a212bf4ff.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_diamond_6_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_diamond_6_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/84d5b6191ff257527f281994b5278ee13a83b25e60903db7879ffe9d9858f177.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "card_archers_heart_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "ready"
+    },
+    "card_archers_heart_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a40fc06977ac4af7ada413adfecca1616e8be6377f89a5cf55a605b3449abb09.webp",
+      "hand_state": "raised"
+    },
+    "card_wine_diamond_9_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "ready"
+    },
+    "card_wine_diamond_9_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/c7810282290d04c4d89788d61b0a6dac6ea5581d2cd7a516756f1ec754f722d8.webp",
+      "hand_state": "raised"
+    },
+    "card_borrow_club_q_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "ready"
+    },
+    "card_borrow_club_q_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/d6c028ba7a5af2f91ef77ed463c87381a4c6f6e257405f440c647c567c1c7593.webp",
+      "hand_state": "raised"
+    },
+    "card_ancient_blade_spade_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "ready"
+    },
+    "card_ancient_blade_spade_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/eba18b9d76e94ec87f0b92d4351759d8a129a2ff5d03c8674b7a7f37b2a98439.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_diamond_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_diamond_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/5ced619206eebcdcc80f551742ae7124acdc0b8a536af162c19c1eda40dd343d.webp",
+      "hand_state": "raised"
+    },
+    "card_duel_club_a_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "ready"
+    },
+    "card_duel_club_a_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/a9bd366e0997ba0a2bf5c03d33da3ecfc3acaa8e3d32507811a32400e2aa9191.webp",
+      "hand_state": "raised"
+    },
+    "g530_borrow_armed_attacker_and_victim": {
+      "template": "ui/a81b6fd999a6da44f8328a43c131112ea630ef272c312e34cdefaa5ce044e6dd.webp",
+      "region": [
+        0.21302083333333333,
+        0.7138888888888889,
+        0.7520833333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g530_caocao_chain_target": {
+      "template": "ui/1767a93938cb72462e2c11c37404153aa57eaac22673aaef57c91990964db9ec.webp",
+      "region": [
+        0.6932291666666667,
+        0.10185185185185185,
+        0.7182291666666667,
+        0.17685185185185184
+      ],
+      "max_distance": 0.11
+    },
+    "g530_caocao_defeated": {
+      "template": "ui/370c56742687eb83ec11988b8ac4f24db76719c7947086dc30a532fa6dad3b0a.webp",
+      "region": [
+        0.7125,
+        0.10648148148148148,
+        0.7989583333333333,
+        0.37777777777777777
+      ],
+      "max_distance": 0.14
+    },
+    "g530_caocao_dying_prompt": {
+      "template": "ui/f2f6d09a49d732e194a0ea4bd92f8b3affbcd052945296ceba28b5bcf39b8220.webp",
+      "region": [
+        0.36822916666666666,
+        0.7138888888888889,
+        0.4354166666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_caocao_is_available_for_wusheng_slash": {
+      "template": "ui/debd1bb59d0e190ae21d50c0d19efb740fdad9a2aea22f86a6bf3d9ad80ecf48.webp",
+      "region": [
+        0.6916666666666667,
+        0.10648148148148148,
+        0.7296875,
+        0.17222222222222222
+      ],
+      "max_distance": 0.113
+    },
+    "g530_caocao_is_chained": {
+      "template": "ui/077d61d695132fb56ebfb6d58648fdcfe10647cfdd881077f509aae75e42b42d.webp",
+      "region": [
+        0.7067708333333333,
+        0.18981481481481483,
+        0.8078125,
+        0.23148148148148148
+      ],
+      "max_distance": 0.1
+    },
+    "g530_caocao_selected_for_iron_chain": {
+      "template": "ui/9343d5a8ff133ad2c030c67e9a73472219b38710fd6d3867de8b9bb7c8852349.webp",
+      "region": [
+        0.6786458333333333,
+        0.20833333333333334,
+        0.6916666666666667,
+        0.3592592592592593
+      ],
+      "max_distance": 0.099
+    },
+    "g530_caocao_selected_for_wusheng_slash": {
+      "template": "ui/b687bf3e841608a5609230fbd0bbb693c8929b5c1f36d6bdd3f02ed805434078.webp",
+      "region": [
+        0.6770833333333334,
+        0.20833333333333334,
+        0.6916666666666667,
+        0.3648148148148148
+      ],
+      "max_distance": 0.103
+    },
+    "g530_club7_southern_barbarians_ready": {
+      "template": "ui/c383452f51afdd3db1f6a025a2b8a508afccf2a767d41caaf97383f860c7b6e0.webp",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_club7_southern_barbarians_selected": {
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "selected_glow": 0.05
+    },
+    "g530_club_queen_borrow_ready": {
+      "template": "ui/4d941fcbb5dc28901c93f1d25e8239187f6481166559f5ae5281d8f42c4fa774.webp",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_club_queen_borrow_selected": {
+      "template": "ui/81844a1414f9a607ca76eb79f20b2408588a08ba7b6ae4d97b50626598eae05a.webp",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_club_queen_counterspell_raised": {
+      "template": "ui/f7918cf70ff5abff7fe2216681d1261ec5f4b671945ffa2eb5cdb3c690d024cc.webp",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_chain_on_caocao": {
+      "template": "ui/6272fe01f6640a160b7b2c00999a7bd085f219b111f58c5844cda5fb5c540baa.webp",
+      "region": [
+        0.32135416666666666,
+        0.7138888888888889,
+        0.5630208333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_chain_on_xiahou": {
+      "template": "ui/547323fb391eb4f21685d6468c46018147b3f3489560d8f68507fa054614013e.webp",
+      "region": [
+        0.32135416666666666,
+        0.7138888888888889,
+        0.5630208333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_chain_on_yiji": {
+      "template": "ui/4d267511880a3735e767ebfed1afb3c6fcb1afaa1ff0feb3feae6f4b1b15e577.webp",
+      "region": [
+        0.32135416666666666,
+        0.7138888888888889,
+        0.5630208333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_invasion_on_caocao": {
+      "template": "ui/fde652d284058ddadafbbf9ac96d594079bf58ab09b255d74533356a2e20e056.webp",
+      "region": [
+        0.32135416666666666,
+        0.7138888888888889,
+        0.5630208333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_invasion_on_huangzhong": {
+      "template": "ui/0a9b54c33b01b08da0a098d59b4d85ee5130574897ced4bdffe9e8489b243c96.webp",
+      "region": [
+        0.41041666666666665,
+        0.7138888888888889,
+        0.5744791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_invasion_on_lord_liubei": {
+      "template": "ui/5cb19f38004555c2fe34023bfa17ed6f031690e49968f659f2b8994db097f672.webp",
+      "region": [
+        0.41041666666666665,
+        0.7138888888888889,
+        0.5744791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_counterspell_for_invasion_on_xiahou": {
+      "template": "ui/584858e0361de7d7e18b75e530ac170853ade60fed7503adad320b5560f4ffa8.webp",
+      "region": [
+        0.32135416666666666,
+        0.7138888888888889,
+        0.5630208333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_diamond4_jink_ready_as_slash": {
+      "template": "ui/892698d72413ce5a3b4c13488b5cc14e64303faf4ad3b1512793f92c2b9c57a5.webp",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_diamond4_jink_selected_as_slash": {
+      "template": "ui/62e060b4da7ba8b56b258b8f78b9464e69dcf17b26ea79b14c4a8acee8316cdd.webp",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_diamond_jack_jink_ready_for_yijue": {
+      "template": "ui/db465d032682bad5a3f6a093dc66baa32a8a2720c54f3cd6a2689f4c62b7c445.webp",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_diamond_jack_jink_selected_for_yijue": {
+      "template": "ui/29a8f13f93ddecdbb7a8549cc0f91821778b8fd1a327340759b59c95cd96599f.webp",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_fire_attack_target_prompt": {
+      "template": "ui/6252f2012242d2eaa313f7e4cc85b4d85c54ed242ddf0ccbd24786d88c8adcd7.webp",
+      "region": [
+        0.20572916666666666,
+        0.7138888888888889,
+        0.7489583333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g530_fire_attack_xiahou_spade_card_prompt": {
+      "template": "ui/326fb728fb427fa3dc1c5656d3cc06de0d5c7a5f5ef350166b1da902c6975e66.webp",
+      "region": [
+        0.34739583333333335,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_heart2_fire_attack_ready": {
+      "template": "ui/322852c59f2469726f7864cf3f714d9ac7892394d004d6276e05ac85c6763785.webp",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_heart2_fire_attack_selected": {
+      "template": "ui/7769edad6efc7263b1af8ab49493e3f084dc64cd9ca4745aa0e35dcacfc8ee16.webp",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_huangzhong_dying_prompt": {
+      "template": "ui/cb23d6b0624d436e8a12c26ccc772c1dd8a309891cbe4e10ebc0279d39fe3048.webp",
+      "region": [
+        0.36822916666666666,
+        0.7138888888888889,
+        0.4354166666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_huangzhong_has_green_dragon_blade": {
+      "template": "ui/2d731815a434db59acb501c4a71e9f8de5fee8edb0e14903c053160438c6fecc.webp",
+      "region": [
+        0.20677083333333332,
+        0.29444444444444445,
+        0.30052083333333335,
+        0.34629629629629627
+      ],
+      "max_distance": 0.11
+    },
+    "g530_huangzhong_selected_as_borrow_attacker": {
+      "template": "ui/8f502c73df3958e04e0878eb159c5c3313b730d25c2415e5ddcd641b08461e6f.webp",
+      "region": [
+        0.171875,
+        0.18981481481481483,
+        0.18645833333333334,
+        0.3592592592592593
+      ],
+      "max_distance": 0.105
+    },
+    "g530_iron_chain_target_prompt": {
+      "template": "ui/e40f30fb2cd60026d98474ad2208fa25f7a434b347bcf4144bb32bc112eacaa3.webp",
+      "region": [
+        0.290625,
+        0.7138888888888889,
+        0.7078125,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g530_southern_barbarians_cast_prompt": {
+      "template": "ui/bfc7a53d1bbb7e30b3888e674e1441400e2da9b3075f75a7229277146e83e735.webp",
+      "region": [
+        0.29322916666666665,
+        0.7138888888888889,
+        0.7036458333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g530_spade4_thunder_slash_ready_as_fire_discard": {
+      "template": "ui/ed8886b4ebe703aebb99904d60d2921b0e5c9462e20e30f18a9392540945e8bc.webp",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_spade4_thunder_slash_selected_as_fire_discard": {
+      "template": "ui/36a3c9444edf3ece2c91a02f80c2195ac1ea6ebbf5c409cd0e5e681202b3dc6a.webp",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_spade_jack_chain_ready": {
+      "template": "ui/dfd58e30e070e3b8d1c4c82b1a7ef0dfc21ac24a5b94e2298d6bd28cbc7e4e02.webp",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.14
+    },
+    "g530_spade_jack_chain_selected": {
+      "template": "ui/6648aa38a54e4784860255eca41c374fe293bf7b99a2af04f132f3bd2cfb8779.webp",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_spade_queen_chain_ready": {
+      "region": [
+        0.53125,
+        0.7638888888888888,
+        0.6067708333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/862059136bb076c2dcdd7edeb15f0441dc6f1c98d63312f5c3df12cc67c05cb6.webp",
+      "max_distance": 0.14
+    },
+    "g530_spade_queen_chain_selected": {
+      "template": "ui/7cebf579e122eabc866dce849f0b3ed5edc67abe843dd3173862c4663b648c12.webp",
+      "region": [
+        0.671875,
+        0.75,
+        0.7260416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14
+    },
+    "g530_wusheng_red_card_as_slash_prompt": {
+      "template": "ui/922519309b3875f0f4a077606a20ee0b224d889b3b9d31a1eb2e305e1e2f6ece.webp",
+      "region": [
+        0.309375,
+        0.7138888888888889,
+        0.6947916666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_wusheng_skill_enabled": {
+      "template": "ui/796c8f262fc36fe3669e7dfc41a103b67d22d8994935f66d5c6a96a60b2fde3d.webp",
+      "region": [
+        0.76875,
+        0.8592592592592593,
+        0.8505208333333333,
+        0.9111111111111111
+      ],
+      "max_distance": 0.102
+    },
+    "g530_xiahou_available_for_fire_attack": {
+      "template": "ui/3e9fb91a75fdad52fcaf7204bf68c8ce319f60b53cd43ca3006cae4a3c6c1e2a.webp",
+      "region": [
+        0.43854166666666666,
+        0.03148148148148148,
+        0.5395833333333333,
+        0.10185185185185185
+      ],
+      "max_distance": 0.11
+    },
+    "g530_xiahou_available_for_iron_chain": {
+      "template": "ui/e7107fe1890c7f3039c29507af1674b87c31ce1dd78ea47b03b25075dfad0329.webp",
+      "region": [
+        0.4354166666666667,
+        0.044444444444444446,
+        0.4635416666666667,
+        0.14814814814814814
+      ],
+      "max_distance": 0.107
+    },
+    "g530_xiahou_available_for_yijue": {
+      "template": "ui/f9bb52af7a133035fed542f889cb68b6cc5eb1b6a9f01b92868efd7cce7c59f8.webp",
+      "region": [
+        0.43854166666666666,
+        0.03148148148148148,
+        0.5411458333333333,
+        0.125
+      ],
+      "max_distance": 0.112
+    },
+    "g530_xiahou_defeated": {
+      "template": "ui/88571837309db5354e80308b86346ed18492c213841872cd7fcba669a5e215ae.webp",
+      "region": [
+        0.45729166666666665,
+        0.05462962962962963,
+        0.5421875,
+        0.29444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_xiahou_dying_prompt": {
+      "template": "ui/d514b25d2431967e612f1b81b814acaf4fe946d2f36f6174a8aaef2787081b83.webp",
+      "region": [
+        0.34739583333333335,
+        0.7138888888888889,
+        0.6552083333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.14
+    },
+    "g530_xiahou_is_chained": {
+      "template": "ui/79e8e915ed1c07fa965682f89ab32482facb93083480b015f1d0e158bfb74320.webp",
+      "region": [
+        0.45,
+        0.1537037037037037,
+        0.5572916666666666,
+        0.19814814814814816
+      ],
+      "max_distance": 0.102
+    },
+    "g530_xiahou_one_hp_after_linked_fire_slash": {
+      "template": "ui/f25b7620f19adeb2380eff24654368b5bd8051559e4f00f5d936b07e604b40ce.webp",
+      "region": [
+        0.4354166666666667,
+        0.20277777777777778,
+        0.453125,
+        0.3148148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g530_xiahou_selected_for_fire_attack": {
+      "template": "ui/d63138b5d208b828e02d54d2668118d5cebd0f323b7060abc469c1cc605d0336.webp",
+      "region": [
+        0.4239583333333333,
+        0.2111111111111111,
+        0.4354166666666667,
+        0.3277777777777778
+      ],
+      "max_distance": 0.105
+    },
+    "g530_xiahou_selected_for_iron_chain": {
+      "template": "ui/92e0c3b4cf666cc00b7c24bf176a7d83213f0478354aff87ccacb0bdfb173204.webp",
+      "region": [
+        0.4239583333333333,
+        0.20277777777777778,
+        0.4354166666666667,
+        0.33055555555555555
+      ],
+      "max_distance": 0.104
+    },
+    "g530_xiahou_selected_for_yijue": {
+      "region": [
+        0.4239583333333333,
+        0.21388888888888888,
+        0.4354166666666667,
+        0.33055555555555555
+      ],
+      "selected_glow": 0.05
+    },
+    "g530_xiahou_yijue_status": {
+      "template": "ui/61d590b8150af9e700ef2618f63593914f32b837cef119d09bc4e24fed7912ab.webp",
+      "region": [
+        0.4515625,
+        0.19814814814814816,
+        0.5453125,
+        0.23703703703703705
+      ],
+      "max_distance": 0.14
+    },
+    "g530_yiji_available_as_borrow_victim": {
+      "template": "ui/ea26ff6730935d9dec8f6c5beea8df2ac01e3ae949035f9ee70e88f15522df44.webp",
+      "region": [
+        0.9036458333333334,
+        0.23703703703703705,
+        0.9739583333333334,
+        0.31296296296296294
+      ],
+      "max_distance": 0.12
+    },
+    "g530_yiji_is_chained": {
+      "template": "ui/144f495e81665b72e41ec5dcba02c6af56f35423fcbcdcf8d5344851c7db39f2.webp",
+      "region": [
+        0.884375,
+        0.3277777777777778,
+        0.9838541666666667,
+        0.37222222222222223
+      ],
+      "max_distance": 0.1
+    },
+    "g530_yiji_selected_as_borrow_victim": {
+      "template": "ui/08e946dd0281bfa47df3574b965a265d3c833b57ff24f52b5aa8d44046f6cfd9.webp",
+      "region": [
+        0.859375,
+        0.34629629629629627,
+        0.8739583333333333,
+        0.48148148148148145
+      ],
+      "max_distance": 0.107
+    },
+    "g530_yiji_selected_for_iron_chain": {
+      "template": "ui/2d2127bda91ba83d467ae4a5a363f9c5e24650b29c3819078988699227bbe5cb.webp",
+      "region": [
+        0.859375,
+        0.34629629629629627,
+        0.8739583333333333,
+        0.47962962962962963
+      ],
+      "max_distance": 0.14
+    },
+    "g530_yiji_vine_armor": {
+      "template": "ui/a5c17ba4f305d4f5292bda0d607c680ac99f595a203d41392455e45448574a4b.webp",
+      "region": [
+        0.8875,
+        0.5,
+        0.9677083333333333,
+        0.5444444444444444
+      ],
+      "max_distance": 0.11
+    },
+    "g530_yijue_select_discard_and_target": {
+      "template": "ui/8cdeb3f3330c6429f76df3ef15eec448adec38a4b5bb36af47c3ad74e8fec181.webp",
+      "region": [
+        0.1921875,
+        0.7138888888888889,
+        0.7828125,
+        0.7444444444444445
+      ],
+      "max_distance": 0.104
+    },
+    "g530_yijue_skill_enabled": {
+      "template": "ui/d8191356f5514d4a721bad50359cac7565d102d1fffc0128a919bc6c76c7c8e6.webp",
+      "region": [
+        0.76875,
+        0.7787037037037037,
+        0.8520833333333333,
+        0.825925925925926
+      ],
+      "max_distance": 0.14
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    },
+    "g530_spade4_thunder_slash_selected_as_fire_discard__raised_slot_standard_1_1": {
+      "template": "ui/36a3c9444edf3ece2c91a02f80c2195ac1ea6ebbf5c409cd0e5e681202b3dc6a.webp",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.14,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g530_spade4_thunder_slash_selected_as_fire_discard__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选八张起手中倒数第二张黑桃Q铁索连环",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_spade_queen_chain_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g530_spade_queen_chain_ready"
+        ]
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选八张起手中倒数第二张黑桃Q铁索连环",
+        "count": 8,
+        "slot": 7,
+        "card": "♠Q铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_spade_queen_chain_ready"
+      ]
+    },
+    {
+      "label": "黑桃Q铁索先点右上曹操",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.7473958333333334,
+        0.23703703703703705
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_spade_queen_chain_selected",
+          "g530_caocao_selected_for_iron_chain"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_spade_queen_chain_selected",
+        "g530_caocao_chain_target",
+        "g530_iron_chain_target_prompt"
+      ]
+    },
+    {
+      "label": "保留曹操为第一目标，再点正上夏侯惇",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.5015625,
+        0.17222222222222222
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_spade_queen_chain_selected",
+          "g530_caocao_selected_for_iron_chain",
+          "g530_xiahou_selected_for_iron_chain"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_xiahou_available_for_iron_chain",
+        "g530_spade_queen_chain_selected",
+        "g530_caocao_selected_for_iron_chain"
+      ]
+    },
+    {
+      "label": "确认曹操和夏侯惇两名目标亮框后使用黑桃Q铁索",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_spade_queen_chain_selected",
+        "g530_caocao_selected_for_iron_chain",
+        "g530_xiahou_selected_for_iron_chain"
+      ]
+    },
+    {
+      "label": "铁索即将对曹操生效时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g530_counterspell_for_chain_on_xiahou"
+        ],
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g530_xiahou_is_chained",
+          "g530_caocao_is_chained"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_counterspell_for_chain_on_caocao"
+      ]
+    },
+    {
+      "label": "铁索另对夏侯惇弹出无懈询问时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g530_xiahou_is_chained",
+          "g530_caocao_is_chained"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_counterspell_for_chain_on_xiahou"
+      ]
+    },
+    {
+      "label": "确认两名反贼已横置，再选黑桃J铁索",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_spade_jack_chain_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "确认两名反贼已横置，再选黑桃J铁索",
+        "count": 7,
+        "slot": 2,
+        "card": "♠J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_xiahou_is_chained",
+        "g530_caocao_is_chained",
+        "g530_spade_jack_chain_ready"
+      ]
+    },
+    {
+      "label": "第二张铁索只点最右穿藤甲的界伊籍",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.9270833333333334,
+        0.3851851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_spade_jack_chain_selected",
+          "g530_yiji_selected_for_iron_chain"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_spade_jack_chain_selected",
+        "g530_iron_chain_target_prompt",
+        "g530_yiji_vine_armor"
+      ]
+    },
+    {
+      "label": "确认仅界伊籍亮框，使用黑桃J铁索",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_spade_jack_chain_selected",
+        "g530_yiji_selected_for_iron_chain"
+      ]
+    },
+    {
+      "label": "界伊籍铁索询问点取消，保留抬起的无懈",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g530_yiji_is_chained"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_counterspell_for_chain_on_yiji"
+      ]
+    },
+    {
+      "label": "界伊籍横置后点右下义绝",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_yijue_skill_enabled",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g530_yiji_is_chained",
+        "g530_yijue_skill_enabled"
+      ]
+    },
+    {
+      "label": "义绝弃牌选第一张方块J闪，录像试选的黑桃4雷杀留手",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_diamond_jack_jink_ready_for_yijue",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_yijue_select_discard_and_target",
+          "g530_diamond_jack_jink_selected_for_yijue"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "义绝弃牌选第一张方块J闪，录像试选的黑桃4雷杀留手",
+        "count": 6,
+        "slot": 1,
+        "card": "♦J闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_yijue_select_discard_and_target",
+        "g530_diamond_jack_jink_ready_for_yijue"
+      ]
+    },
+    {
+      "label": "方块J闪已抬起，点正上夏侯惇作义绝目标",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4984375,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_yijue_select_discard_and_target",
+          "g530_diamond_jack_jink_selected_for_yijue",
+          "g530_xiahou_selected_for_yijue"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_xiahou_available_for_yijue",
+        "g530_yijue_select_discard_and_target",
+        "g530_diamond_jack_jink_selected_for_yijue"
+      ]
+    },
+    {
+      "label": "核对方块J闪和夏侯惇亮框后确认义绝",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_yijue_select_discard_and_target",
+        "g530_diamond_jack_jink_selected_for_yijue",
+        "g530_xiahou_selected_for_yijue"
+      ]
+    },
+    {
+      "label": "义绝落在夏侯惇后选梅花7南蛮入侵",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_club7_southern_barbarians_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 15,
+        "label": "义绝落在夏侯惇后选梅花7南蛮入侵",
+        "count": 5,
+        "slot": 3,
+        "card": "♣7南蛮入侵",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_xiahou_yijue_status",
+        "g530_club7_southern_barbarians_ready"
+      ]
+    },
+    {
+      "label": "确认使用南蛮，界伊籍藤甲自动防住",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_club7_southern_barbarians_selected",
+        "g530_southern_barbarians_cast_prompt"
+      ]
+    },
+    {
+      "label": "南蛮对曹操的无懈询问点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g530_counterspell_for_invasion_on_xiahou"
+        ],
+        [
+          "battle_active_confirm",
+          "g530_counterspell_for_invasion_on_huangzhong"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_counterspell_for_invasion_on_caocao"
+      ]
+    },
+    {
+      "label": "曹操受伤后，南蛮对夏侯惇的短暂无懈窗口也取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_counterspell_for_invasion_on_huangzhong"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_counterspell_for_invasion_on_xiahou"
+      ]
+    },
+    {
+      "label": "黄忠南蛮询问点取消，即使无懈已亮绿",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g530_huangzhong_dying_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g530_counterspell_for_invasion_on_lord_liubei",
+          "g530_club_queen_counterspell_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_counterspell_for_invasion_on_huangzhong",
+        "g530_club_queen_counterspell_raised"
+      ]
+    },
+    {
+      "label": "黄忠濒死时取消自己的求桃，等待界伊籍急援用桃",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_counterspell_for_invasion_on_lord_liubei",
+          "g530_club_queen_counterspell_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_huangzhong_dying_prompt"
+      ]
+    },
+    {
+      "label": "仅当南蛮明确对主公刘备生效时确认用梅花Q无懈",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_counterspell_for_invasion_on_lord_liubei",
+        "g530_club_queen_counterspell_raised"
+      ]
+    },
+    {
+      "label": "主公安全后选手中梅花Q借刀杀人",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_club_queen_borrow_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "主公安全后选手中梅花Q借刀杀人",
+        "count": 3,
+        "slot": 3,
+        "card": "♣Q借刀杀人",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_club_queen_borrow_ready"
+      ]
+    },
+    {
+      "label": "借刀第一目标点持青龙偃月刀的黄忠",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.24791666666666667,
+        0.22962962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g530_club_queen_borrow_selected",
+          "g530_huangzhong_selected_as_borrow_attacker"
+        ],
+        [
+          "battle_active_confirm",
+          "g530_club_queen_borrow_selected",
+          "g530_huangzhong_selected_as_borrow_attacker",
+          "g530_yiji_selected_as_borrow_victim"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_club_queen_borrow_selected",
+        "g530_borrow_armed_attacker_and_victim",
+        "g530_huangzhong_has_green_dragon_blade"
+      ]
+    },
+    {
+      "label": "选定黄忠后点最右侧界伊籍挨杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3851851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_club_queen_borrow_selected",
+          "g530_huangzhong_selected_as_borrow_attacker",
+          "g530_yiji_selected_as_borrow_victim"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_yiji_available_as_borrow_victim",
+        "g530_club_queen_borrow_selected",
+        "g530_borrow_armed_attacker_and_victim",
+        "g530_huangzhong_selected_as_borrow_attacker"
+      ]
+    },
+    {
+      "label": "核对黄忠出杀、界伊籍挨杀再确认借刀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_club_queen_borrow_selected",
+        "g530_huangzhong_selected_as_borrow_attacker",
+        "g530_yiji_selected_as_borrow_victim"
+      ]
+    },
+    {
+      "label": "连环火伤结束后选红桃2火攻",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_heart2_fire_attack_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "连环火伤结束后选红桃2火攻",
+        "count": 2,
+        "slot": 2,
+        "card": "♥2火攻",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_xiahou_one_hp_after_linked_fire_slash",
+        "g530_heart2_fire_attack_ready"
+      ]
+    },
+    {
+      "label": "红桃2火攻点正上夏侯惇",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.17222222222222222
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_heart2_fire_attack_selected",
+          "g530_xiahou_selected_for_fire_attack"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_xiahou_available_for_fire_attack",
+        "g530_heart2_fire_attack_selected",
+        "g530_fire_attack_target_prompt"
+      ]
+    },
+    {
+      "label": "核对夏侯惇亮框后确认火攻",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_heart2_fire_attack_selected",
+        "g530_xiahou_selected_for_fire_attack"
+      ]
+    },
+    {
+      "label": "根据展示的黑桃3酒，选手中唯一黑桃4雷杀弃置",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g530_spade4_thunder_slash_ready_as_fire_discard",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g530_fire_attack_xiahou_spade_card_prompt",
+          "g530_spade4_thunder_slash_selected_as_fire_discard"
+        ]
+      ],
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 29,
+        "label": "根据展示的黑桃3酒，选手中唯一黑桃4雷杀弃置",
+        "count": 1,
+        "slot": 1,
+        "card": "♠4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_fire_attack_xiahou_spade_card_prompt",
+        "g530_spade4_thunder_slash_ready_as_fire_discard"
+      ]
+    },
+    {
+      "label": "核对黑桃4雷杀已抬起后确认弃置",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_fire_attack_xiahou_spade_card_prompt",
+        "g530_spade4_thunder_slash_selected_as_fire_discard"
+      ]
+    },
+    {
+      "label": "夏侯惇濒死取消求桃，等待阵亡与三张闪奖励",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g530_xiahou_defeated",
+          "g530_wusheng_skill_enabled"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_xiahou_dying_prompt"
+      ]
+    },
+    {
+      "label": "确认夏侯惇阵亡后点右下武圣",
+      "timeout": 21,
+      "settle": 0.5,
+      "tap": "g530_wusheng_skill_enabled",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g530_xiahou_defeated",
+        "g530_wusheng_skill_enabled"
+      ]
+    },
+    {
+      "label": "武圣启用后选最右边的方块4闪作杀",
+      "timeout": 21,
+      "settle": 0.5,
+      "tap": [
+        0.305,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": null,
+      "prefer_skip": true,
+      "recorded_hand_slot": {
+        "step": 33,
+        "label": "武圣启用后选最右边的方块4闪作杀",
+        "count": 3,
+        "slot": 3,
+        "card": "♦4闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g530_wusheng_red_card_as_slash_prompt",
+        "g530_xiahou_defeated",
+        "g530_diamond4_jink_ready_as_slash"
+      ]
+    },
+    {
+      "label": "方块4闪当杀后点右上曹操",
+      "timeout": 21,
+      "settle": 0.5,
+      "tap": [
+        0.7473958333333334,
+        0.24444444444444444
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_caocao_is_available_for_wusheng_slash",
+        "g530_wusheng_red_card_as_slash_prompt",
+        "g530_diamond4_jink_selected_as_slash"
+      ]
+    },
+    {
+      "label": "核对方块4闪和曹操亮框后确认武圣杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g530_wusheng_red_card_as_slash_prompt",
+        "g530_diamond4_jink_selected_as_slash",
+        "g530_caocao_selected_for_wusheng_slash"
+      ]
+    },
+    {
+      "label": "曹操濒死时点取消中央按钮，等两名反贼均阵亡结算",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g530_caocao_defeated",
+          "g530_xiahou_defeated"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g530_caocao_dying_prompt",
+        "g530_xiahou_defeated"
+      ]
+    }
+  ],
+  "kind": "recipe"
+}

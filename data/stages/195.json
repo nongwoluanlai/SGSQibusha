@@ -1,0 +1,423 @@
+{
+  "stage": 195,
+  "title": "佳人子丹",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=6",
+  "locators": {
+    "g195_duel_diamond_a_fixed_slot": {
+      "region": [
+        0.07135416666666666,
+        0.7583333333333333,
+        0.12291666666666666,
+        0.8083333333333333
+      ],
+      "template": "ui/a39a08fd89068e8402318ba2370bb6c37d2591b4247742af1cba4e930a626b6d.webp",
+      "max_distance": 0.082,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 3
+      },
+      "slot_hint": 139,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "drag_duel_to_zhuge.png"
+      }
+    },
+    "g195_duel_response_prompt": {
+      "region": [
+        0.34375,
+        0.7148148148148148,
+        0.640625,
+        0.7324074074074074
+      ],
+      "template": "ui/1d9cd01e523eeb4c8f756052a2aa636ba377ac9f1a6956ecb724be0a931e989d.webp",
+      "max_distance": 0.1
+    },
+    "g195_first_sidi_prompt": {
+      "region": [
+        0.3390625,
+        0.7138888888888889,
+        0.640625,
+        0.7305555555555555
+      ],
+      "template": "ui/587684dd821b06859d781ccd0208ba07c5ad466b0d1c0da34a5135a268248d0e.webp",
+      "max_distance": 0.095
+    },
+    "g195_first_sidi_prompt_step2_0231": {
+      "region": [
+        0.190625,
+        0.7166666666666667,
+        0.484375,
+        0.7453703703703703
+      ],
+      "template": "ui/4b5beb62168dfe8e576b1c1016cd4c67ea75913def08084d03a0bea19043dbed.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "accept_first_sidi.png"
+      }
+    },
+    "g195_initial_jink_2_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g195_jink_d2_raised": {
+      "region": [
+        0.16875,
+        0.7425925925925926,
+        0.21302083333333333,
+        0.8037037037037037
+      ],
+      "template": "ui/f68a19093e394a2f48eec42cbb5ea11b31e8c920cfae64abfdb277232531fd4b.webp",
+      "max_distance": 0.1
+    },
+    "g195_native_sidi_use_short_prompt": {
+      "region": [
+        0.22291666666666668,
+        0.7157407407407408,
+        0.3807291666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/00adcd55f68bd1917755f211d012f64b6518c211aa222215e7d5f7e0a5e944ef.webp",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "submit_sidi_slash.png"
+      }
+    },
+    "g195_sidi_d9_raised": {
+      "region": [
+        0.07239583333333334,
+        0.7398148148148148,
+        0.12239583333333333,
+        0.787962962962963
+      ],
+      "template": "ui/82f6317cbd420af39b1f7e411c048ac0752088ef8cde1c808fc9f68ef75d23f5.webp",
+      "max_distance": 0.08
+    },
+    "g195_sidi_d9_ready": {
+      "region": [
+        0.07239583333333334,
+        0.7583333333333333,
+        0.12239583333333333,
+        0.8111111111111111
+      ],
+      "template": "ui/ce3fb8c6cdc4ab1bacfb71820929dc6708c27db285c96cc5fa64f35dcbef45e1.webp",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "choose_sidi_slash.png"
+      }
+    },
+    "g195_sidi_temporary_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g195_sidi_temporary_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g195_sidi_use_prompt": {
+      "region": [
+        0.2109375,
+        0.7148148148148148,
+        0.734375,
+        0.7361111111111112
+      ],
+      "template": "ui/7f3cd5e1fe068edb74b1aa93f34438248015fb30a7765375a40153d25064f495.webp",
+      "max_distance": 0.11
+    },
+    "g195_sidi_use_prompt_live0614c": {
+      "region": [
+        0.22395833333333334,
+        0.7157407407407408,
+        0.7796875,
+        0.7472222222222222
+      ],
+      "template": "ui/cebe1b42e340a30b35a4ec17e5c45d2153f7f027a3a73b1eeb31e015e14c7993.webp",
+      "max_distance": 0.084
+    },
+    "g195_slash_s3_raised": {
+      "region": [
+        0.07239583333333334,
+        0.7444444444444445,
+        0.12135416666666667,
+        0.7972222222222223
+      ],
+      "template": "ui/fe4dbd04866dbcc6bb6d9bab9b63785ac3708f1c9eb320f7f2511d6794870169.webp",
+      "max_distance": 0.082
+    },
+    "g195_zhuge_dead_mark": {
+      "region": [
+        0.628125,
+        0.08333333333333333,
+        0.7067708333333333,
+        0.2638888888888889
+      ],
+      "template": "ui/9990e396a6ce79991ce3d85de85e775c16ccb44ecdd5234b154af42685d917ae.webp",
+      "max_distance": 0.105
+    },
+    "g195_zhuge_dying_prompt": {
+      "region": [
+        0.3489583333333333,
+        0.7166666666666667,
+        0.6328125,
+        0.7333333333333333
+      ],
+      "template": "ui/e7d060f1a91f8a9fe6c9a91a8715be07b9318c511c9a94c64030bd10bae4199c.webp",
+      "max_distance": 0.11
+    },
+    "g195_zhuge_right_portrait": {
+      "region": [
+        0.6234375,
+        0.06759259259259259,
+        0.7244791666666667,
+        0.24722222222222223
+      ],
+      "template": "ui/9a24befdcd52cbcd09de4e711c44b28d437094d8aa885597a3fff61be85ec87d.webp",
+      "max_distance": 0.14,
+      "alternates": [
+        {
+          "template": "ui/g195_zhuge_new.png",
+          "max_distance": 0.18
+        }
+      ]
+    },
+    "g195_zhuge_slash_prompt": {
+      "region": [
+        0.33645833333333336,
+        0.7166666666666667,
+        0.60625,
+        0.7444444444444445
+      ],
+      "template": "ui/f871dc17a5955cb8ef51529171da919248a0639824e58757f43364384ef0cc22.webp",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "answer_diamond_two_jink.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "decline_dying_zhuge.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "确认已经自动抬起的方块2闪",
+      "timeout": 24,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g195_zhuge_slash_prompt",
+        "g195_initial_jink_2_of_2_raised"
+      ],
+      "expect_any": [
+        [
+          "g195_zhuge_slash_prompt",
+          "g195_jink_d2_raised",
+          "battle_active_confirm"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "确定发动司敌并收取桌面方块9杀",
+      "timeout": 24,
+      "settle": 0.1,
+      "expect": [
+        "g195_first_sidi_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g195_first_sidi_prompt_step2_0231",
+          "battle_active_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g195_native_sidi_use_short_prompt",
+          "g195_sidi_temporary_slot_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g195_native_sidi_use_short_prompt",
+          "g195_sidi_temporary_slot_raised"
+        ],
+        [
+          "g195_sidi_use_prompt",
+          "g195_sidi_d9_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择司敌牌方块9杀",
+      "timeout": 24,
+      "settle": 0.1,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g195_native_sidi_use_short_prompt",
+        "g195_sidi_temporary_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "g195_sidi_use_prompt",
+          "g195_sidi_d9_ready",
+          "battle_disabled_confirm"
+        ],
+        [
+          "g195_sidi_use_prompt_live0614c",
+          "g195_sidi_d9_ready",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g195_native_sidi_use_short_prompt",
+          "g195_sidi_temporary_slot_raised"
+        ],
+        [
+          "g195_sidi_use_prompt",
+          "g195_sidi_d9_raised",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以方块9杀限制赵云",
+      "timeout": 24,
+      "settle": 0.1,
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g195_native_sidi_use_short_prompt",
+        "g195_sidi_temporary_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "g195_sidi_use_prompt",
+          "g195_sidi_d9_raised",
+          "battle_active_confirm"
+        ]
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "把方块A决斗拖至右上诸葛亮",
+      "timeout": 24,
+      "settle": 0.1,
+      "swipe": {
+        "end": [
+          0.6666666666666666,
+          0.16574074074074074
+        ],
+        "milliseconds": 280,
+        "start": [
+          0.10885416666666667,
+          0.875
+        ]
+      },
+      "expect": [
+        "battle_idle",
+        "g195_duel_diamond_a_fixed_slot",
+        "g195_zhuge_right_portrait"
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "把方块A决斗拖至右上诸葛亮",
+        "count": 3,
+        "slot": 1,
+        "card": "♦A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      }
+    },
+    {
+      "label": "确认以已抬起的黑桃3杀回应决斗",
+      "timeout": 24,
+      "settle": 0.1,
+      "expect": [
+        "g195_duel_response_prompt",
+        "g195_slash_s3_raised",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "取消诸葛亮求桃",
+      "timeout": 24,
+      "settle": 0.1,
+      "expect": [
+        "g195_zhuge_dying_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g195_zhuge_dead_mark"
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [],
+  "kind": "recipe"
+}

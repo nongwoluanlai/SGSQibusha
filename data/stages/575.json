@@ -1,0 +1,515 @@
+{
+  "stage": 575,
+  "title": "世之名将",
+  "source": "ext_v270",
+  "status": "replay_ready",
+  "skills": [
+    "峻攻",
+    "等力"
+  ],
+  "requires_manual": false,
+  "max_attempts": 1,
+  "locators": {
+    "ext575_jungong_btn": {
+      "region": [
+        0.77,
+        0.833333,
+        0.8425,
+        0.893333
+      ],
+      "template": "ui/ext575/jungong_btn.png",
+      "max_distance": 0.12
+    },
+    "ext575_lose1_btn": {
+      "region": [
+        0.4325,
+        0.613333,
+        0.5725,
+        0.675556
+      ],
+      "template": "ui/ext575/lose1_btn.png",
+      "max_distance": 0.12
+    },
+    "ext575_lose2_btn": {
+      "region": [
+        0.4325,
+        0.613333,
+        0.5725,
+        0.675556
+      ],
+      "template": "ui/ext575/lose2_btn.png",
+      "max_distance": 0.12
+    },
+    "ext575_qilin_dilu": {
+      "region": [
+        0.38875,
+        0.372222,
+        0.46,
+        0.561111
+      ],
+      "template": "ui/ext575/qilin_dilu.png",
+      "max_distance": 0.12
+    },
+    "ext575_dengli_prompt": {
+      "region": [
+        0.409375,
+        0.713333,
+        0.590625,
+        0.742222
+      ],
+      "template": "ui/ext575/dengli_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext575_qilin_prompt": {
+      "region": [
+        0.38125,
+        0.713333,
+        0.61875,
+        0.742222
+      ],
+      "template": "ui/ext575/qilin_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext575_fan_prompt": {
+      "region": [
+        0.38125,
+        0.713333,
+        0.61875,
+        0.742222
+      ],
+      "template": "ui/ext575/fan_prompt.png",
+      "max_distance": 0.14
+    },
+    "ext575_bow_ready": {
+      "hand_template": "ui/ext575/card_h5_qilin.png",
+      "hand_state": "ready",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_bow_raised": {
+      "hand_template": "ui/ext575/card_h5_qilin.png",
+      "hand_state": "raised",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_s4_ready": {
+      "hand_template": "ui/ext575/card_s4_thunder.png",
+      "hand_state": "ready",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_s4_raised": {
+      "hand_template": "ui/ext575/card_s4_thunder.png",
+      "hand_state": "raised",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_fan_ready": {
+      "hand_template": "ui/ext575/card_dA_fan.png",
+      "hand_state": "ready",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_fan_raised": {
+      "hand_template": "ui/ext575/card_dA_fan.png",
+      "hand_state": "raised",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_xbow_ready": {
+      "hand_template": "ui/ext575/card_dA_xbow.png",
+      "hand_state": "ready",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_xbow_raised": {
+      "hand_template": "ui/ext575/card_dA_xbow.png",
+      "hand_state": "raised",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_d6_ready": {
+      "hand_template": "ui/ext575/card_d6_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_d6_raised": {
+      "hand_template": "ui/ext575/card_d6_slash.png",
+      "hand_state": "raised",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_s5_ready": {
+      "hand_template": "ui/ext575/card_s5_thunder.png",
+      "hand_state": "ready",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    },
+    "ext575_s5_raised": {
+      "hand_template": "ui/ext575/card_s5_thunder.png",
+      "hand_state": "raised",
+      "rank_distance": 0.045,
+      "face_distance": 0.055
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃5麒麟弓",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_bow_ready"
+      ],
+      "tap": "ext575_bow_ready",
+      "settle": 0.25,
+      "timeout": 18.0
+    },
+    {
+      "label": "确认装备麒麟弓",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_bow_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "选择黑桃4雷杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_s4_ready"
+      ],
+      "tap": "ext575_s4_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "选择雷杀目标许褚",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext575_s4_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext575_s4_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "确认对许褚使用黑桃4雷杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_s4_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "第1次发动等力",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_dengli_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5
+    },
+    {
+      "label": "确认发动麒麟弓",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_qilin_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "麒麟弓弃置许褚的卢",
+      "expect": [
+        "ext575_qilin_dilu"
+      ],
+      "tap": "ext575_qilin_dilu",
+      "settle": 0.6
+    },
+    {
+      "label": "第1次点击峻攻",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_jungong_btn"
+      ],
+      "tap": "ext575_jungong_btn",
+      "settle": 0.35
+    },
+    {
+      "label": "峻攻1选择流失1点体力",
+      "expect": [
+        "ext575_lose1_btn"
+      ],
+      "tap": "ext575_lose1_btn",
+      "settle": 0.35
+    },
+    {
+      "label": "峻攻1选择虚拟杀目标许褚",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "峻攻1确认出杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5
+    },
+    {
+      "label": "第2次发动等力",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_dengli_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "选择方块A朱雀羽扇",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_fan_ready"
+      ],
+      "tap": "ext575_fan_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "确认装备朱雀羽扇",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_fan_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "第2次点击峻攻",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_jungong_btn"
+      ],
+      "tap": "ext575_jungong_btn",
+      "settle": 0.35
+    },
+    {
+      "label": "峻攻2选择流失2点体力",
+      "expect": [
+        "ext575_lose2_btn"
+      ],
+      "tap": "ext575_lose2_btn",
+      "settle": 0.35
+    },
+    {
+      "label": "峻攻2选择虚拟杀目标许褚",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "峻攻2确认出杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5
+    },
+    {
+      "label": "确认发动朱雀羽扇转火杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_fan_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "选择方块A诸葛连弩",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_xbow_ready"
+      ],
+      "tap": "ext575_xbow_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_xbow_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "选择方块6杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_d6_ready"
+      ],
+      "tap": "ext575_d6_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "选择方块6杀目标许褚",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext575_d6_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext575_d6_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "确认打出方块6杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_d6_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "第3次发动等力",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_dengli_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.6
+    },
+    {
+      "label": "选择黑桃5雷杀",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "ext575_s5_ready"
+      ],
+      "tap": "ext575_s5_ready",
+      "settle": 0.25
+    },
+    {
+      "label": "选择黑桃5雷杀目标许褚",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "ext575_s5_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "ext575_s5_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.5,
+        0.175556
+      ],
+      "settle": 0.25
+    },
+    {
+      "label": "确认打出黑桃5雷杀",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_s5_raised"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.4
+    },
+    {
+      "label": "第4次发动等力",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "ext575_dengli_prompt"
+      ],
+      "tap": "battle_active_confirm",
+      "settle": 0.5
+    },
+    {
+      "label": "许褚濒死取消求桃",
+      "expect": [
+        "battle_countdown",
+        "battle_cancel_button"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": "battle_cancel_button",
+      "settle": 0.5,
+      "timeout": 15.0
+    }
+  ]
+}

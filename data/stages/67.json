@@ -1,0 +1,1292 @@
+{
+  "stage": 67,
+  "title": "定军山之战",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=7",
+  "locators": {
+    "card_slash_fire_heart_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_fire_heart_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/6d88950209ed12d09999034a4864501412f57c972270912177f5c2ab5f12cc40.webp",
+      "hand_state": "raised"
+    },
+    "card_slash_thunder_spade_4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "ready"
+    },
+    "card_slash_thunder_spade_4_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/f3c9ce73554a78e3738416746197ad89ad0032c1a22e2b36389d8fd2ae8db072.webp",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "ready"
+    },
+    "card_chain_spade_j_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/4a6b7b1305bb89af1fb7f47fa59c8b4a9aa360a9bec19985d4fc7cb5458cbdea.webp",
+      "hand_state": "raised"
+    },
+    "g67_crossbow_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/58b38a7b347fac4be740a8cc3fdbcf5fb945c8193887c6a65aeef1bc2b1b8848.webp",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_crossbow_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/58b38a7b347fac4be740a8cc3fdbcf5fb945c8193887c6a65aeef1bc2b1b8848.webp",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_exnihilo_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/c8abe0a53f11183e94e370b5e0e5d4c0711b73dc5a538470534348aaa1f90fa4.webp",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_exnihilo_up_fixed": {
+      "region": [
+        0.1734375,
+        0.737037037037037,
+        0.24479166666666666,
+        0.8101851851851852
+      ],
+      "template": "ui/f4d6b52dac565e6d5028c402287f0c013dfc89837f8f9518aeaba97e07d87de9.webp",
+      "max_distance": 0.08
+    },
+    "g67_incoming_first_prompt": {
+      "region": [
+        0.4869791666666667,
+        0.40370370370370373,
+        0.5130208333333334,
+        0.4925925925925926
+      ],
+      "template": "ui/90fe85bd85d4bc37e8ccdec64996703e777c5eb6055d3babb00afe4c730843a8.webp",
+      "max_distance": 0.103
+    },
+    "g67_incoming_second_prompt": {
+      "region": [
+        0.5375,
+        0.41388888888888886,
+        0.5677083333333334,
+        0.4888888888888889
+      ],
+      "template": "ui/33ae9038b9bdfd12c3619da6092c8623359d86fbc2486cf56d372b42af7e5d90.webp",
+      "max_distance": 0.103
+    },
+    "g67_jink2_selectable": {
+      "region": [
+        0.0796875,
+        0.7638888888888888,
+        0.09739583333333333,
+        0.8027777777777778
+      ],
+      "min_brightness": 0.55
+    },
+    "g67_jink3_selectable": {
+      "region": [
+        0.17864583333333334,
+        0.7638888888888888,
+        0.19739583333333333,
+        0.8027777777777778
+      ],
+      "min_brightness": 0.55
+    },
+    "g67_jink4_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/e085accc9c93d2b211c125780ab3535861dbe5effadd16abde6c1a07bc19e9ad.webp",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_liegong_fire_table": {
+      "region": [
+        0.5385416666666667,
+        0.39351851851851855,
+        0.5677083333333334,
+        0.4648148148148148
+      ],
+      "template": "ui/97b2ac8ce7c73c04cab050f04a149343dff9840b0575fbabdda436b2f63c2aff.webp",
+      "max_distance": 0.088
+    },
+    "g67_liegong_native_cyan": {
+      "region": [
+        0.4119791666666667,
+        0.7166666666666667,
+        0.45677083333333335,
+        0.7435185185185185
+      ],
+      "template": "ui/2c25ea08acfbb1f02af4d257fafa637b95e635e47e7ec8cc0d7efd86b2ef0829.webp",
+      "cyan_text": true,
+      "max_distance": 0.4
+    },
+    "g67_liegong_qu": {
+      "region": [
+        0.3567708333333333,
+        0.7046296296296296,
+        0.6432291666666666,
+        0.7296296296296296
+      ],
+      "template": "ui/19c4ef6d776447fe3dcdb49a797c9f4c55014e90e157650150d99db53afaf59d.webp",
+      "max_distance": 0.082
+    },
+    "g67_liegong_xia": {
+      "region": [
+        0.35260416666666666,
+        0.7046296296296296,
+        0.6458333333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/2923f9dea09f4baf80eb4a60f8f89d65f94b742c18b78e49c5ca4faf768b2941.webp",
+      "max_distance": 0.08
+    },
+    "g67_native_snatch_title": {
+      "template": "ui/685a30234776563c85ace7d7023b8663bd5565d4d9768c85b1ffd61026b6264d.webp",
+      "region": [
+        0.4270833333333333,
+        0.16296296296296298,
+        0.5677083333333334,
+        0.20555555555555555
+      ],
+      "max_distance": 0.095
+    },
+    "g67_native_spear_response": {
+      "region": [
+        0.7744791666666667,
+        0.8462962962962963,
+        0.8458333333333333,
+        0.8861111111111111
+      ],
+      "template": "ui/3c1d41e11b40347ac0703354ddef1b5ab6bb98b19c0935b41ccfcbb3286c2700.webp",
+      "max_distance": 0.085
+    },
+    "g67_native_spear_selected_prompt": {
+      "region": [
+        0.7666666666666667,
+        0.8361111111111111,
+        0.85,
+        0.9009259259259259
+      ],
+      "template": "ui/23aaf021a9c2cbf45bf54104892e3ec10cc25f733a32d0c0ddc3042e55104ac5.webp",
+      "max_distance": 0.09
+    },
+    "g67_peach_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/1b1536e789cbbdaa97c23a3e8194906842f466521713f2cbea5e6fd2123ad2b5.webp",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_provide_slash": {
+      "region": [
+        0.42083333333333334,
+        0.7055555555555556,
+        0.5239583333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/dcf2da815a5642b59e4e290c8210e10c6b84188b5124826145eb9ec0df7ca085.webp",
+      "max_distance": 0.074
+    },
+    "g67_qu_dead": {
+      "region": [
+        0.615625,
+        0.05648148148148148,
+        0.71875,
+        0.3055555555555556
+      ],
+      "template": "ui/2d172b431954170c293ce6d8509124abf07d3d0be7250667922e5e6795aa7e5f.webp",
+      "max_distance": 0.113
+    },
+    "g67_qu_dying": {
+      "region": [
+        0.3515625,
+        0.7046296296296296,
+        0.6666666666666666,
+        0.7296296296296296
+      ],
+      "template": "ui/a03ced9eea78075e8ea1c14924394e026129880d7a9ca1dc51cddde85d62ea48.webp",
+      "max_distance": 0.082
+    },
+    "g67_qu_selected": {
+      "region": [
+        0.6145833333333334,
+        0.325,
+        0.6822916666666666,
+        0.34629629629629627
+      ],
+      "selected_glow": 0.1
+    },
+    "g67_qu_unselected": {
+      "region": [
+        0.6145833333333334,
+        0.325,
+        0.6822916666666666,
+        0.34629629629629627
+      ],
+      "unselected_glow": 0.1
+    },
+    "g67_response_bar": {
+      "countdown_layout": "battle"
+    },
+    "g67_shensu_slash": {
+      "region": [
+        0.33541666666666664,
+        0.7157407407407408,
+        0.528125,
+        0.7462962962962963
+      ],
+      "template": "ui/c238e2810a540b41769036808d2350640438e763e5f686e83cdfdd0b49af3831.webp",
+      "max_distance": 0.091
+    },
+    "g67_slash_prompt": {
+      "region": [
+        0.35989583333333336,
+        0.7046296296296296,
+        0.6484375,
+        0.7296296296296296
+      ],
+      "template": "ui/5a992e16a3fbd57bedf9d80946c9fd5d17d038e35dc61fafcc669cc41b93ab59.webp",
+      "max_distance": 0.092
+    },
+    "g67_snatch_peach_panel": {
+      "region": [
+        0.12708333333333333,
+        0.3074074074074074,
+        0.2078125,
+        0.375
+      ],
+      "template": "ui/56be0142763f387a5e436e999888b9c641a6256026045033576fc39477fd4c96.webp",
+      "max_distance": 0.085
+    },
+    "g67_snatch_raised": {
+      "video_compatible": true,
+      "hand_template": "ui/9f86e44dee221d33eff47664101e832d04783793ff243b5a1e287fbf5c9e3cac.webp",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_snatch_ready": {
+      "video_compatible": true,
+      "hand_template": "ui/9f86e44dee221d33eff47664101e832d04783793ff243b5a1e287fbf5c9e3cac.webp",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g67_snatch_title": {
+      "region": [
+        0.41770833333333335,
+        0.06111111111111111,
+        0.575,
+        0.11481481481481481
+      ],
+      "template": "ui/b0ced3d674e095153f90971b45627eaf14ad476664005d9eda7ae7aea405d751.webp",
+      "max_distance": 0.092
+    },
+    "g67_spear_active_jink4_up": {
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1390625,
+        0.8064814814814815
+      ],
+      "template": "ui/bd8373cf70694dfc70ecff21effb3a4a391d5b71b3f8730a92a1422e58f5f933.webp",
+      "max_distance": 0.08
+    },
+    "g67_spear_active_peach_up": {
+      "region": [
+        0.3697916666666667,
+        0.7453703703703703,
+        0.4359375,
+        0.8064814814814815
+      ],
+      "template": "ui/0274778bae57d2bb32bfd098edc233a9864d707714c1d8e027e69ec0ad8ba705.webp",
+      "max_distance": 0.08
+    },
+    "g67_spear_choose": {
+      "region": [
+        0.3609375,
+        0.7055555555555556,
+        0.6692708333333334,
+        0.7314814814814815
+      ],
+      "template": "ui/887cffd27b1eab85c7b6f2566e0743aa84972eb323d01de40cd44b5ae77b20c6.webp",
+      "max_distance": 0.085
+    },
+    "g67_spear_play_on": {
+      "region": [
+        0.8291666666666667,
+        0.8564814814814815,
+        0.9072916666666667,
+        0.9064814814814814
+      ],
+      "template": "ui/09ccff973e050a4bb93ecd72a569142c4ba6c1f72e9d88c996e022f51366cfc3.webp",
+      "max_distance": 0.108
+    },
+    "g67_spear_resp_jink2_flat": {
+      "region": [
+        0.07447916666666667,
+        0.7546296296296297,
+        0.14791666666666667,
+        0.7870370370370371
+      ],
+      "template": "ui/e3483651c3ab3cbddf84c2b62a0de1a37143019ac18e454a97d0e68bf48fab08.webp",
+      "max_distance": 0.05
+    },
+    "g67_spear_resp_jink2_up": {
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.13489583333333333,
+        0.8064814814814815
+      ],
+      "template": "ui/9de34288daf22fd95baf4ed6d8d2476068359dba04133596527611b208e67013.webp",
+      "max_distance": 0.08
+    },
+    "g67_spear_resp_jink3_flat": {
+      "region": [
+        0.17291666666666666,
+        0.7546296296296297,
+        0.24635416666666668,
+        0.7870370370370371
+      ],
+      "template": "ui/90732bf7ada68b4380ea1ea0287caf19b519630c22b9d9718b8098800197f0b1.webp",
+      "max_distance": 0.05
+    },
+    "g67_spear_resp_jink3_up": {
+      "region": [
+        0.17239583333333333,
+        0.7462962962962963,
+        0.23645833333333333,
+        0.8064814814814815
+      ],
+      "template": "ui/3cc12d88689eeea5a2731b7636365762b316639570c83449023e2f6660ba3ee2.webp",
+      "max_distance": 0.08
+    },
+    "g67_spear_response_on": {
+      "region": [
+        0.8291666666666667,
+        0.8564814814814815,
+        0.9072916666666667,
+        0.9064814814814814
+      ],
+      "template": "ui/38a692c2ad1aef2848513643ed16456726a58a39c9a7747eef80cea75da8dc78.webp",
+      "max_distance": 0.108
+    },
+    "g67_xia_dead": {
+      "region": [
+        0.4432291666666667,
+        0.08425925925925926,
+        0.496875,
+        0.26481481481481484
+      ],
+      "template": "ui/f077d5babb9cc7820c80cfe67869a7880cd9e202259d6984aa846791568d41aa.webp",
+      "max_distance": 0.137
+    },
+    "g67_xia_dying": {
+      "region": [
+        0.3515625,
+        0.7046296296296296,
+        0.6666666666666666,
+        0.7296296296296296
+      ],
+      "template": "ui/a25e59475b023a1740fc95fe3084de8018a0a383f8b4832bff3e38dfabded61b.webp",
+      "max_distance": 0.082
+    },
+    "g67_xia_selected": {
+      "region": [
+        0.43802083333333336,
+        0.325,
+        0.5197916666666667,
+        0.34629629629629627
+      ],
+      "selected_glow": 0.1
+    },
+    "g67_xia_unselected": {
+      "region": [
+        0.43802083333333336,
+        0.325,
+        0.5197916666666667,
+        0.34629629629629627
+      ],
+      "unselected_glow": 0.1
+    },
+    "g67_xuanhuo_option": {
+      "region": [
+        0.29791666666666666,
+        0.6148148148148148,
+        0.4947916666666667,
+        0.6787037037037037
+      ],
+      "template": "ui/6d55b99d82201521bf32b909f5743be4e62e2aeb9b0ebe9053e72078cf01a644.webp",
+      "max_distance": 0.07
+    },
+    "g67_xuanhuo_prompt": {
+      "region": [
+        0.31979166666666664,
+        0.7055555555555556,
+        0.7552083333333334,
+        0.7287037037037037
+      ],
+      "template": "ui/c8b645ed0f3444e906a60c034bdea6d00d997aeb40fde9177cd1bb3fabaa398c.webp",
+      "max_distance": 0.087
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/82915728ecf8698029db8c178949d9d77df678ebb7687a760c10099b41f5e175.webp",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "夏侯渊第一次杀，保留闪并承伤",
+      "timeout": 25,
+      "settle": 2.0,
+      "expect": [
+        "guide_cancel",
+        "g67_incoming_first_prompt"
+      ],
+      "skip_if": [
+        [
+          "g67_xuanhuo_option"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_shensu_slash"
+      ],
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "夏侯渊第二次杀，继续保留闪",
+      "timeout": 25,
+      "settle": 0,
+      "expect": [
+        "guide_cancel",
+        "g67_incoming_second_prompt"
+      ],
+      "skip_if": [
+        [
+          "g67_xuanhuo_option"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_shensu_slash"
+      ],
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "点击眩惑左项，对夏侯渊使用一张杀",
+      "timeout": 27,
+      "settle": 0.12,
+      "tap": "g67_xuanhuo_option",
+      "expect": [
+        "g67_xuanhuo_option"
+      ],
+      "auxiliary": [
+        "g67_xuanhuo_prompt"
+      ]
+    },
+    {
+      "label": "眩惑应杀时使用丈八蛇矛",
+      "timeout": 14,
+      "settle": 0,
+      "tap": "g67_native_spear_response",
+      "expect": [
+        "g67_native_spear_response",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g67_spear_response_on",
+        "g67_provide_slash",
+        "g67_response_bar"
+      ]
+    },
+    {
+      "label": "在丈八应杀中先选方块3闪",
+      "timeout": 14,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g67_jink3_selectable"
+      ],
+      "auxiliary": [
+        "g67_spear_resp_jink3_flat",
+        "g67_spear_choose"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "在丈八应杀中先选方块3闪",
+        "count": 5,
+        "slot": 2,
+        "card": "♦3闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "保持方块3闪抬起，再选方块2闪",
+      "timeout": 14,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g67_jink2_selectable"
+      ],
+      "auxiliary": [
+        "g67_spear_resp_jink2_flat",
+        "g67_spear_choose",
+        "g67_spear_resp_jink3_up"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "保持方块3闪抬起，再选方块2闪",
+        "count": 5,
+        "slot": 1,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "确认两张闪转换为杀，按眩惑锁定的夏侯渊出杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "g67_spear_choose",
+        "g67_spear_resp_jink3_up",
+        "g67_spear_resp_jink2_up"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择第三槽方块3顺手牵羊",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g67_snatch_ready"
+      ],
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 8,
+        "label": "选择第三槽方块3顺手牵羊",
+        "count": 5,
+        "slot": 3,
+        "card": "♦3顺手牵羊",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "指定中央偏左的夏侯渊",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.4765625,
+        0.16018518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g67_snatch_raised",
+        "g67_xia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g67_snatch_raised",
+          "g67_xia_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对夏侯渊使用顺手牵羊",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "g67_snatch_raised",
+        "g67_xia_selected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "只取顺手牵羊面板上方方块Q桃",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "g67_native_snatch_title"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g67_peach_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_snatch_peach_panel",
+        "g67_snatch_title"
+      ],
+      "tap": [
+        0.17447916666666666,
+        0.33611111111111114
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      }
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_idle",
+        "g67_peach_ready"
+      ],
+      "auxiliary": [
+        "card_chain_spade_j_ready"
+      ],
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_hand_slot": {
+        "step": 12,
+        "label": "选择黑桃J铁索连环",
+        "count": 5,
+        "slot": 3,
+        "card": "♠J铁索连环",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "铁索第一目标夏侯渊",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.4765625,
+        0.16018518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "g67_xia_unselected",
+        "g67_qu_unselected"
+      ]
+    },
+    {
+      "label": "铁索第二目标右上麹义",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g67_xia_selected",
+        "g67_qu_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g67_xia_selected",
+          "g67_qu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两人均已选中时确认铁索",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g67_xia_selected",
+        "g67_qu_selected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "出牌阶段主动点击丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.8067708333333333,
+        0.8666666666666667
+      ],
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g67_spear_play_on"
+      ]
+    },
+    {
+      "label": "先选方块Q桃用于丈八转换",
+      "timeout": 14,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g67_native_spear_selected_prompt"
+      ],
+      "auxiliary": [
+        "g67_peach_ready",
+        "g67_spear_choose",
+        "g67_jink4_ready"
+      ],
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_hand_slot": {
+        "step": 17,
+        "label": "先选方块Q桃用于丈八转换",
+        "count": 4,
+        "slot": 4,
+        "card": "♦Q桃",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "保持桃抬起，再选择方块4闪",
+      "timeout": 14,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g67_native_spear_selected_prompt"
+      ],
+      "auxiliary": [
+        "g67_jink4_ready",
+        "g67_spear_choose",
+        "g67_spear_active_peach_up"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_hand_slot": {
+        "step": 18,
+        "label": "保持桃抬起，再选择方块4闪",
+        "count": 4,
+        "slot": 1,
+        "card": "♦4闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "丈八转换杀指定夏侯渊",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.4765625,
+        0.16018518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g67_spear_active_peach_up",
+        "g67_spear_active_jink4_up",
+        "g67_xia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g67_spear_active_peach_up",
+          "g67_spear_active_jink4_up",
+          "g67_xia_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块Q桃与方块4闪转换杀夏侯渊",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "g67_spear_active_peach_up",
+        "g67_spear_active_jink4_up",
+        "g67_xia_selected"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "对夏侯渊发动第一次烈弓",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "battle_active_confirm",
+        "g67_liegong_native_cyan"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g67_liegong_xia"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g67_exnihilo_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择第二槽红桃7无中生有",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_idle",
+        "g67_crossbow_ready"
+      ],
+      "auxiliary": [
+        "g67_exnihilo_ready"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_hand_slot": {
+        "step": 22,
+        "label": "选择第二槽红桃7无中生有",
+        "count": 2,
+        "slot": 2,
+        "card": "♥7无中生有",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "确认无中生有摸火杀和雷杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "g67_exnihilo_up_fixed"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择第一槽方块A诸葛连弩",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g67_crossbow_ready"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "选择第一槽方块A诸葛连弩",
+        "count": 3,
+        "slot": 1,
+        "card": "♦A诸葛连弩",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "装备方块A诸葛连弩替换丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "g67_crossbow_raised"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "选择红桃4火杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready"
+      ],
+      "auxiliary": [
+        "card_slash_fire_heart_4_ready"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_hand_slot": {
+        "step": 26,
+        "label": "选择红桃4火杀",
+        "count": 2,
+        "slot": 2,
+        "card": "♥4火杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "指定右上麹义承受火杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_fire_heart_4_raised",
+        "g67_qu_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_fire_heart_4_raised",
+          "g67_qu_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_slash_prompt"
+      ]
+    },
+    {
+      "label": "确认向右上麹义出火杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised",
+        "g67_qu_selected"
+      ],
+      "auxiliary": [
+        "g67_slash_prompt"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "火杀对麹义发动烈弓",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "battle_active_confirm",
+        "g67_liegong_native_cyan"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g67_liegong_qu"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g67_xia_dying",
+          "guide_cancel"
+        ],
+        [
+          "battle_idle",
+          "g67_xia_dead",
+          "card_slash_thunder_spade_4_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_liegong_fire_table"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "夏侯渊濒死时无桃，取消或等待已自动略过",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g67_xia_dying"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g67_xia_dead",
+          "card_slash_thunder_spade_4_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    },
+    {
+      "label": "选仅剩的黑桃4雷杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_idle",
+        "g67_xia_dead"
+      ],
+      "auxiliary": [
+        "card_slash_thunder_spade_4_ready"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "fixed_hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_hand_slot": {
+        "step": 31,
+        "label": "选仅剩的黑桃4雷杀",
+        "count": 1,
+        "slot": 1,
+        "card": "♠4雷杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 4
+      }
+    },
+    {
+      "label": "指定右上麹义承受雷杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "g67_qu_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g67_qu_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_slash_prompt"
+      ]
+    },
+    {
+      "label": "确认对麹义使用黑桃4雷杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "g67_qu_selected"
+      ],
+      "auxiliary": [
+        "g67_slash_prompt"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "雷杀对麹义发动烈弓",
+      "timeout": 14,
+      "settle": 0,
+      "expect": [
+        "battle_active_confirm",
+        "g67_liegong_native_cyan"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g67_liegong_qu"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g67_qu_dying",
+          "guide_cancel"
+        ],
+        [
+          "g67_qu_dead"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g67_xia_dead"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "fixed_control": "battle_active_confirm"
+    },
+    {
+      "label": "麹义濒死时无桃，取消或等待已自动处理",
+      "timeout": 14,
+      "settle": 0.2,
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g67_qu_dying",
+        "g67_xia_dead"
+      ],
+      "skip_if": [
+        [
+          "g67_xia_dead",
+          "g67_qu_dead"
+        ]
+      ],
+      "prefer_skip": true,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "fixed_control": "guide_cancel"
+    }
+  ],
+  "compatible_hand": [
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "g67_crossbow_raised",
+    "g67_crossbow_ready",
+    "g67_exnihilo_ready",
+    "g67_jink4_ready",
+    "g67_peach_ready",
+    "g67_snatch_raised",
+    "g67_snatch_ready"
+  ],
+  "kind": "recipe"
+}
