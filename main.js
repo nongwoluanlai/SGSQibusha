@@ -52,6 +52,7 @@ dev.setScreenMode(cfg.screenMode);
 
 var floatWin = null;
 var floatStatusWin = null;
+var failGuideWin = null;
 var workThread = null;
 var stopFlag = false;
 var captureReady = false;
@@ -241,7 +242,7 @@ function showSettingsDialog() {
         var idx = dialogs.select('七步杀设置 (V1.0.0 · 全578关)', [
             '运行模式：' + (cfg.startFromOne ? ('从第' + cfg.startStageNo + '关开始顺序跑（含已通关测试）') : '仅自动刷未通关（默认）'),
             '死关跳过列表：' + (cfg.skipStagesText || '无'),
-            '失败暂时跳过关卡（' + tempList.length + '/7关，>7停）：' + (tempList.length ? tempList.join(',') : '空') + '（清理/编辑）',
+            '失败暂时跳过关卡（' + tempList.length + '/7关，满7停）：' + (tempList.length ? tempList.join(',') : '空') + '（清理/编辑）',
             '通关后自动领取破局犒赏：' + (cfg.autoClaimReward ? '开启' : '关闭'),
             '单关失败自动重打：' + cfg.maxRetries + ' 次（默认 0）',
             '重打仍失败时：' + (cfg.skipOnFail ? '记入暂跳并继续下一关' : '立即停止等待处理'),
@@ -286,7 +287,7 @@ function showSettingsDialog() {
                 toast('已保存死关跳过：' + (cfg.skipStagesText || '无'));
             }
         } else if (idx === 2) {
-            var act = dialogs.select('失败暂时跳过关卡管理（当前 ' + tempList.length + ' 关，超过 7 关自动停止）', [
+            var act = dialogs.select('失败暂时跳过关卡管理（当前 ' + tempList.length + ' 关，达到 7 关自动停止）', [
                 '清空全部失败暂时跳过关卡',
                 '手动编辑失败暂时跳过关号'
             ]);
@@ -358,6 +359,85 @@ function showSettingsDialog() {
 
 ui.btnSettings.click(showSettingsDialog);
 
+function closeFailGuidePopup() {
+    if (!failGuideWin) return;
+    try { failGuideWin.close(); } catch (e) {}
+    failGuideWin = null;
+}
+
+function showTooManyFailedPopup(failedList) {
+    var list = Array.isArray(failedList) ? failedList : parseSkipStages(cfg.tempSkippedStagesText);
+    var stageStr = list.length ? list.join(', ') : '无';
+    var guideText =
+        '当前已累计跳过失败关卡（' + list.length + ' 关）：' + stageStr + '\n\n' +
+        '1. 中间如果有失败关卡会自动跳过。遇到达到 7 关停止时，可以在「运行设置」里清理失败关卡（或直接点下方「清空暂跳」），然后把运行模式改为「从指定关号开始顺序跑」继续往后跑。\n\n' +
+        '2. 最后仍遇到问题的剩余关卡，可以复制关号反馈给我，我来修复。\n\n' +
+        '3. 说明：第一个版本大概会有十几关可能过不了；如果前面三四关就连续过不了，基本都是分辨率、背景或游戏内配置问题，建议优先排查画面设置或使用 MuMu 模拟器（1920×1080）。';
+
+    try {
+        closeFailGuidePopup();
+        failGuideWin = floaty.rawWindow(
+            <vertical bg="#F20F172A" padding="16 14" w="*" h="wrap_content">
+                <vertical bg="#1E293B" padding="16 14" w="*">
+                    <text id="tvGuideTitle" text="⚠ 失败关卡已达 7 关 · 已自动停止" textColor="#FBBF24" textSize="16sp" textStyle="bold" margin="0 0 0 8" />
+                    <ScrollView w="*" h="wrap_content">
+                        <text id="tvGuideBody" text="" textColor="#E2E8F0" textSize="13sp" lineSpacingExtra="3dp" />
+                    </ScrollView>
+                    <horizontal w="*" margin="0 12 0 0">
+                        <button id="btnGuideClear" text="清空暂跳" textColor="#0F172A" bg="#22C55E" textStyle="bold" textSize="13sp" layout_weight="1" h="40" margin="0 0 6 0" />
+                        <button id="btnGuideCopy" text="复制关号" textColor="#0F172A" bg="#F59E0B" textStyle="bold" textSize="13sp" layout_weight="1" h="40" margin="3 0 3 0" />
+                        <button id="btnGuideClose" text="我知道了" textColor="#F8FAFC" bg="#334155" textStyle="bold" textSize="13sp" layout_weight="1" h="40" margin="6 0 0 0" />
+                    </horizontal>
+                </vertical>
+            </vertical>
+        );
+        ui.post(function () {
+            if (!failGuideWin) return;
+            try {
+                failGuideWin.tvGuideTitle.setText('⚠ 失败关卡已达 ' + list.length + ' 关 · 已自动停止');
+                failGuideWin.tvGuideBody.setText(guideText);
+                var dm = context.getResources().getDisplayMetrics();
+                var curW = dm ? dm.widthPixels : device.width;
+                var curH = dm ? dm.heightPixels : device.height;
+                var popW = Math.min(Math.round(curW * 0.78), Math.round(curH * 1.15));
+                if (popW < 420) popW = Math.round(curW * 0.90);
+                try { failGuideWin.setSize(popW, -2); } catch (eSz) {}
+                ui.post(function () {
+                    if (!failGuideWin) return;
+                    try {
+                        var vh = failGuideWin.getHeight();
+                        if (!vh || vh <= 0) vh = Math.round(curH * 0.55);
+                        var px = Math.max(0, Math.round((curW - popW) * 0.5));
+                        var py = Math.max(12, Math.round((curH - vh) * 0.5));
+                        failGuideWin.setPosition(px, py);
+                    } catch (ePos) {}
+                }, 60);
+                failGuideWin.btnGuideClear.click(function () {
+                    cfg.tempSkippedStagesText = '';
+                    saveCfg();
+                    refreshStatus();
+                    toast('已清空失败暂时跳过关卡');
+                    closeFailGuidePopup();
+                });
+                failGuideWin.btnGuideCopy.click(function () {
+                    setClip('七步杀失败关卡(' + list.length + '关)：' + stageStr);
+                    toast('已复制失败关号：' + stageStr);
+                });
+                failGuideWin.btnGuideClose.click(function () {
+                    closeFailGuidePopup();
+                });
+            } catch (eBind) {
+                console.error('失败指引弹窗绑定异常:', eBind);
+            }
+        }, 50);
+    } catch (ePop) {
+        console.error('悬浮指引弹窗失败，降级 dialogs.alert:', ePop);
+        try {
+            dialogs.alert('失败关卡已达 ' + list.length + ' 关 · 已自动停止', guideText);
+        } catch (eDlg) {}
+    }
+}
+
 function setRunningUI(on) {
     if (!floatWin) return;
     ui.run(function () {
@@ -428,8 +508,10 @@ function startAllUnfinished() {
             var st = res.stats || { cleared: 0, failed: 0 };
             if (res.reason === 'too_many_failed') {
                 var warnMsg = res.message || nav.TOO_MANY_FAILED_MSG;
-                setHud(warnMsg, '');
+                var failedList = (res.tempSkippedStages && res.tempSkippedStages.length) ? res.tempSkippedStages : parseSkipStages(cfg.tempSkippedStagesText);
+                setHud(warnMsg, failedList.length + '关');
                 toast(warnMsg);
+                showTooManyFailedPopup(failedList);
             } else if (res.reason === 'only_skipped_left') {
                 var remStr = (res.remainingSkipped && res.remainingSkipped.length) ? res.remainingSkipped.join(',') : '';
                 setHud('已全部完成', remStr ? ('余跳过:' + remStr) : ('通' + st.cleared + ' 败' + st.failed));

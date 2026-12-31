@@ -30,7 +30,7 @@ var START_BTN_TAP = [960 / 1920, 875 / 1080];
 var VICTORY_COND_BEIGE_BOX = [0.34, 0.35, 0.66, 0.40];
 var VICTORY_COND_BTN_BOX = [0.450, 0.555, 0.548, 0.608];
 var VICTORY_COND_BTN_TAP = [0.500, 0.581];
-var TOO_MANY_FAILED_MSG = '失败关卡过多，可能是屏幕尺寸不搭，建议使用mumu模拟器';
+var TOO_MANY_FAILED_MSG = '失败关卡已达上限，已自动停止';
 
 /** 检测开局「胜利条件」弹窗及中央绿色「继续」按钮 */
 function hasVictoryConditionContinue(frame) {
@@ -469,7 +469,7 @@ function runAllUnfinished(opts) {
             }
         }
     }
-    if (maxTempSkipped > 0 && tempSkippedList.length > maxTempSkipped) {
+    if (maxTempSkipped > 0 && tempSkippedList.length >= maxTempSkipped) {
         onStatus(TOO_MANY_FAILED_MSG, '');
         onLog(TOO_MANY_FAILED_MSG + '（当前已暂跳 ' + tempSkippedList.length + ' 关：' + tempSkippedList.join(',') + '）');
         return { reason: 'too_many_failed', message: TOO_MANY_FAILED_MSG, stats: stats, tempSkippedStages: tempSkippedList };
@@ -1073,7 +1073,7 @@ function runAllUnfinished(opts) {
                         fShot.recycle();
                     } catch (eShot) {}
                 }
-                if (maxTempSkipped > 0 && tempSkippedList.length > maxTempSkipped) {
+                if (maxTempSkipped > 0 && tempSkippedList.length >= maxTempSkipped) {
                     onLog(TOO_MANY_FAILED_MSG + '（累计暂跳 ' + tempSkippedList.length + ' 关：' + tempSkippedList.join(',') + '）');
                     onStatus(TOO_MANY_FAILED_MSG, '');
                     exitBattleToList(dev, screenOf, globalCtx, shouldStop);
