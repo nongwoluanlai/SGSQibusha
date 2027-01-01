@@ -113,6 +113,7 @@ function Frame(image, rect, screenMode) {
         this.safePad = 0;
         this.handExtraSpan = 0;
         this.isNonStandard = false;
+        this.is195 = false;
     } else if (ar > BASE_AR + 0.04) {
         // 全面屏（18:9 / 19.5:9 / 20:9 / 21:9 等）：按高度等比缩放，禁止横向拉伸模板
         this.layoutMode = (this.screenMode === 'center16x9') ? 'center16x9' : 'wide';
@@ -132,6 +133,8 @@ function Frame(image, rect, screenMode) {
         }
         this.handExtraSpan = (this.layoutMode === 'wide') ? Math.max(0, (this.extraW - 2 * this.safePad) / this.scale) : 0;
         this.isNonStandard = true;
+        // 19.5:9 常见全面屏（如 2340×1080，ar ∈ [2.10, 2.20)，与 16:9 和 20:9 严格隔离）
+        this.is195 = (this.layoutMode === 'wide' && ar >= 2.10 && ar < 2.20);
     } else {
         // 平板/窄屏（16:10 / 4:3 等）：按宽度等比缩放，上下居中
         this.layoutMode = 'narrow';
@@ -145,6 +148,7 @@ function Frame(image, rect, screenMode) {
         this.safePad = 0;
         this.handExtraSpan = 0;
         this.isNonStandard = true;
+        this.is195 = false;
     }
 }
 
@@ -361,6 +365,12 @@ Frame.prototype.cvTemplateL1 = function (region, tplMat, tw, th, maxDist, search
         var padYBot = isRaisedHandZone
             ? 0
             : (isHandZone ? Math.max(6, Math.round(12 * this.scale)) : padYTop);
+        // 19.5:9 专属分支：1080p 宽屏手牌垂直/宽槽位偏差略大，仅在 is195 下适度放宽搜图窗，零影响 16:9/20:9
+        if (this.is195 && isHandZone) {
+            padX = Math.round((region[0] < 0.36 ? 60 : 210) * this.scale);
+            padYTop = isRaisedHandZone ? Math.max(24, Math.round(28 * this.scale)) : Math.max(14, Math.round(16 * this.scale));
+            padYBot = isRaisedHandZone ? 0 : Math.max(18, Math.round(20 * this.scale));
+        }
         var rx1 = Math.max(this.rect[0], sx - padX);
         var ry1 = Math.max(this.rect[1], sy - padYTop);
         var rx2 = Math.min(this.rect[0] + this.w, sx + rw + padX);

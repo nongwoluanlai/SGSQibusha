@@ -1803,7 +1803,8 @@ Screen.prototype.templateLocator = function (name, l) {
             var effH = tpl.h - ty0;
             var dhTop = (ty0 > 0 || effH <= 22) ? effH : Math.max(16, Math.floor(effH * 0.72));
             var dhList = (effH <= 28 && effH > dhTop) ? [effH, dhTop] : [dhTop];
-            var padX = isNativePrompt ? 8 : 28, padY = isNativePrompt ? 4 : 8;
+            var padX = isNativePrompt ? 8 : (this.frame.is195 ? 180 : 28);
+            var padY = isNativePrompt ? 4 : (this.frame.is195 ? 12 : 8);
             var sxD = Math.max(0, dx - padX);
             var syD = Math.max(0, dy + ty0 - padY);
             var exD = Math.min(fmatD.cols(), dx + tpl.w + padX);
@@ -1824,7 +1825,7 @@ Screen.prototype.templateLocator = function (name, l) {
                         if (mmD.maxVal >= 0.68 && dist <= maxDist + distSlackHi) {
                             matched = true;
                             this.debug[name] = 'prompt_ncc=' + mmD.maxVal.toFixed(3);
-                        } else if (mmD.maxVal >= 0.60) {
+                        } else if (mmD.maxVal >= (this.frame.is195 ? 0.56 : 0.60)) {
                             // 低清/撕裂模板（如 720p B站录像求桃条）在 0.60~0.68 区间必须额外核对最左 80px（武将名/前缀）>= 0.45，杜绝不同武将濒死混淆；
                             // 满屏超宽提示条（tpl.w>=1200，如 S498 灭吴 1741px，左右边缘为空桌面无字）改核对中段 50% 文本区！
                             var isFullWidthPrompt = (tpl.w >= 1200);
@@ -2754,7 +2755,7 @@ Screen.prototype.templateLocator = function (name, l) {
                                     } finally {
                                         subNameF.release();
                                     }
-                                    if (bestNameNcc < 0.36) dcNameOk = false;
+                                    if (bestNameNcc < (this.frame.is195 ? 0.28 : 0.36)) dcNameOk = false;
                                 }
                             }
                             if (dcNameOk) {

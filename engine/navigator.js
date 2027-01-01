@@ -585,7 +585,7 @@ function runAllUnfinished(opts) {
                 var hAllIn = sc.hit('list_all_tab_inactive')[0];
                 // 20:9 全面屏下列表左侧页签整体居中在 16:9 画布内，优先点模板实测中心，兜底用居中 16:9 坐标（避免 screenPoint 按左安全区映射点空）
                 tapTarget = hAllIn ? [hAllIn.x, hAllIn.y] : centerPoint16x9(frame, ALL_TAB_TAP);
-            } else if (sc.hit('list_all_tab').length > 0 || sc.hit('list_today_tab').length > 0) {
+            } else if (sc.hit('list_all_tab').length > 0 || sc.hit('list_today_tab').length > 0 || (sc.hit('list_search').length > 0 && sc.hit('list_filter_text').length > 0)) {
                 state = 'list';
                 filterChecked = isUnfinishedFilterChecked(frame);
                 if (seqMode) {
