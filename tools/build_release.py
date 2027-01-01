@@ -713,8 +713,8 @@ def main():
 
     with open(os.path.join(SRC_ROOT, 'project.json'), 'r', encoding='utf-8') as rf:
         proj = json.load(rf)
-    proj['versionName'] = '1.0.0'
-    proj['versionCode'] = 100
+    proj['versionName'] = '1.1.0'
+    proj['versionCode'] = 110
     proj['libs'] = ['OPENCV']
     with open(os.path.join(out_dir, 'project.json'), 'w', encoding='utf-8', newline='\n') as wf:
         json.dump(proj, wf, ensure_ascii=False, indent=2)

@@ -1,6 +1,6 @@
 "ui";
 // -*- coding: utf-8 -*-
-// 七步杀助手 - 乱来版 (AutoJS6 · V2.1.0 · 全 578 关预编译 + 一键自动刷未通关 + 自动跳过死关 104/332 + 自动领破局犒赏)
+// 七步杀助手 - 乱来版 (AutoJS6 · V1.1.0 · 全 580 关预编译 + 一键自动刷未通关 + 自动领破局犒赏)
 
 var dev = require('./engine/device.js');
 var replay = require('./engine/replay.js');
@@ -21,7 +21,7 @@ var cfg = {
     autoClaimReward: store.get('autoClaimReward', true),
     startFromOne: store.get('startFromOne', false),
     startStageNo: store.get('startStageNo', 1),
-    skipStagesText: store.get('skipStagesText', '104,332'),
+    skipStagesText: store.get('skipStagesText_v110', ''),
     tempSkippedStagesText: store.get('tempSkippedStages', ''),
     screenMode: store.get('screenMode', 'auto'),
     gameRect: null
@@ -31,7 +31,7 @@ function parseSkipStages(txt) {
     var out = [];
     String(txt || '').split(/[,，\s]+/).forEach(function (part) {
         var n = parseInt(part, 10);
-        if (!isNaN(n) && n >= 1 && n <= 578 && out.indexOf(n) < 0) out.push(n);
+        if (!isNaN(n) && n >= 1 && n <= 580 && out.indexOf(n) < 0) out.push(n);
     });
     return out;
 }
@@ -44,7 +44,7 @@ function saveCfg() {
     store.put('autoClaimReward', cfg.autoClaimReward);
     store.put('startFromOne', cfg.startFromOne);
     store.put('startStageNo', cfg.startStageNo);
-    store.put('skipStagesText', cfg.skipStagesText);
+    store.put('skipStagesText_v110', cfg.skipStagesText);
     store.put('tempSkippedStages', cfg.tempSkippedStagesText);
     store.put('screenMode', cfg.screenMode);
 }
@@ -66,7 +66,7 @@ ui.layout(
                 <vertical bg="#1E293B" padding="16 14" margin="0 0 0 12">
                     <horizontal gravity="center_vertical">
                         <text text="七步杀助手 · 乱来版" textColor="#38BDF8" textSize="22sp" textStyle="bold" layout_weight="1" />
-                        <text text="V1.0.0" textColor="#0F172A" bg="#38BDF8" textSize="11sp" textStyle="bold" padding="8 3" />
+                        <text text="V1.1.0" textColor="#0F172A" bg="#38BDF8" textSize="11sp" textStyle="bold" padding="8 3" />
                     </horizontal>
                     <text text="全关卡自动挑战 · 自动领取破局犒赏" textColor="#94A3B8" textSize="12sp" margin="0 6 0 0" />
                     <text text="开启下方权限后点击「打开悬浮控制条」，进入七步杀关卡列表或战斗页点「启动」即可自动通关。" textColor="#CBD5E1" textSize="12sp" margin="0 6 0 0" />
@@ -107,7 +107,7 @@ ui.layout(
                     <text text="二、一键通关控制" textColor="#E2E8F0" textSize="15sp" textStyle="bold" margin="0 0 8 0" />
                     <button id="btnLaunchFloat" text="打开悬浮控制条" textColor="#0F172A" bg="#22C55E" textStyle="bold" textSize="15sp" w="*" h="46" margin="0 0 0 8" />
                     <button id="btnSettings" text="运行设置" textColor="#E2E8F0" bg="#334155" textSize="13sp" w="*" h="42" />
-                    <text id="tvSkipInfo" text="当前跳过关号：104,332 · 自动领破局犒赏：开启" textColor="#94A3B8" textSize="11sp" margin="0 6 0 0" />
+                    <text id="tvSkipInfo" text="当前跳过关号：无 · 自动领破局犒赏：开启" textColor="#94A3B8" textSize="11sp" margin="0 6 0 0" />
                 </vertical>
 
                 {/* 推广区 */}
@@ -239,7 +239,7 @@ ui.btnWechat.click(function () {
 function showSettingsDialog() {
     threads.start(function () {
         var tempList = parseSkipStages(cfg.tempSkippedStagesText);
-        var idx = dialogs.select('七步杀设置 (V1.0.0 · 全578关)', [
+        var idx = dialogs.select('七步杀设置 (V1.1.0 · 全580关)', [
             '运行模式：' + (cfg.startFromOne ? ('从第' + cfg.startStageNo + '关开始顺序跑（含已通关测试）') : '仅自动刷未通关（默认）'),
             '死关跳过列表：' + (cfg.skipStagesText || '无'),
             '失败暂时跳过关卡（' + tempList.length + '/7关，满7停）：' + (tempList.length ? tempList.join(',') : '空') + '（清理/编辑）',
@@ -269,17 +269,17 @@ function showSettingsDialog() {
                 refreshStatus();
                 toast('已切换：从第 1 关开始顺序跑（含已通关）');
             } else if (rm === 2) {
-                var sn = dialogs.rawInput('输入顺序测试起始关号 (1~578)', String(cfg.startStageNo));
+                var sn = dialogs.rawInput('输入顺序测试起始关号 (1~580)', String(cfg.startStageNo));
                 if (sn !== null && !isNaN(parseInt(sn, 10))) {
                     cfg.startFromOne = true;
-                    cfg.startStageNo = Math.max(1, Math.min(578, parseInt(sn, 10)));
+                    cfg.startStageNo = Math.max(1, Math.min(580, parseInt(sn, 10)));
                     saveCfg();
                     refreshStatus();
                     toast('已切换：从第 ' + cfg.startStageNo + ' 关开始顺序跑');
                 }
             }
         } else if (idx === 1) {
-            var st = dialogs.rawInput('输入永久跳过的死关关号（逗号分隔，默认 104,332）', cfg.skipStagesText);
+            var st = dialogs.rawInput('输入永久跳过的死关关号（逗号分隔，默认为空）', cfg.skipStagesText);
             if (st !== null) {
                 cfg.skipStagesText = st.trim();
                 saveCfg();
@@ -347,9 +347,9 @@ function showSettingsDialog() {
                 toast('已切换屏幕适配：' + labels[mIdx].split('（')[0]);
             }
         } else if (idx === 9) {
-            var sno = dialogs.rawInput('输入要单关调试的关号 (1~578，需已进入该关战斗)', '33');
+            var sno = dialogs.rawInput('输入要单关调试的关号 (1~580，需已进入该关战斗)', '33');
             if (sno !== null && !isNaN(parseInt(sno, 10))) {
-                var n = Math.max(1, Math.min(578, parseInt(sno, 10)));
+                var n = Math.max(1, Math.min(580, parseInt(sno, 10)));
                 openFloatController();
                 startSingleStage(n);
             }
