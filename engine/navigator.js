@@ -488,20 +488,20 @@ function runAllUnfinished(opts) {
     var onStageDone = opts.onStageDone || null;
     var rewardClaimCount = 0;
     var lastDetailStage = opts.initialStage || null;
-    var seqStart = (opts.startFromStage && opts.startFromStage >= 1) ? Math.min(580, Math.floor(opts.startFromStage)) : 0;
+    var seqStart = (opts.startFromStage && opts.startFromStage >= 1) ? Math.min(585, Math.floor(opts.startFromStage)) : 0;
     var seqMode = seqStart > 0;
     var seqTarget = seqStart;
     var seqSearchedStage = 0;
     var seqSearchTries = 0;
     function advanceSeqTarget(fromNo) {
         if (fromNo !== undefined) seqTarget = fromNo;
-        while (seqTarget <= 580 && failedSet[seqTarget]) seqTarget++;
+        while (seqTarget <= 585 && failedSet[seqTarget]) seqTarget++;
         seqSearchedStage = 0;
         seqSearchTries = 0;
     }
     if (seqMode) {
         advanceSeqTarget(seqStart);
-        onLog('顺序测试模式已开启：从第 ' + seqTarget + ' 关起依次测试至第 580 关（含已通关，自动跳过死关/暂跳关）');
+        onLog('顺序测试模式已开启：从第 ' + seqTarget + ' 关起依次测试至第 585 关（含已通关，自动跳过死关/暂跳关）');
     }
 
     while (!shouldStop()) {
@@ -771,9 +771,9 @@ function runAllUnfinished(opts) {
         if (state === 'list') {
             unknownTicks = 0;
             if (seqMode) {
-                if (seqTarget > 580) {
+                if (seqTarget > 585) {
                     onStatus('顺序测试完成', '已通' + stats.cleared + ' 败' + stats.failed);
-                    onLog('已顺序测试至第 580 关，本轮结束！');
+                    onLog('已顺序测试至第 585 关，本轮结束！');
                     return { reason: 'all_cleared', stats: stats, tempSkippedStages: tempSkippedList };
                 }
                 if (filterChecked) {

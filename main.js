@@ -1,6 +1,6 @@
 "ui";
 // -*- coding: utf-8 -*-
-// 七步杀助手 - 乱来版 (AutoJS6 · V1.1.0 · 全 580 关预编译 + 一键自动刷未通关 + 自动领破局犒赏)
+// 七步杀助手 - 乱来版 (AutoJS6 · V1.1.0 · 全 585 关预编译 + 一键自动刷未通关 + 自动领破局犒赏)
 
 var dev = require('./engine/device.js');
 var replay = require('./engine/replay.js');
@@ -31,7 +31,7 @@ function parseSkipStages(txt) {
     var out = [];
     String(txt || '').split(/[,，\s]+/).forEach(function (part) {
         var n = parseInt(part, 10);
-        if (!isNaN(n) && n >= 1 && n <= 580 && out.indexOf(n) < 0) out.push(n);
+        if (!isNaN(n) && n >= 1 && n <= 585 && out.indexOf(n) < 0) out.push(n);
     });
     return out;
 }
@@ -239,7 +239,7 @@ ui.btnWechat.click(function () {
 function showSettingsDialog() {
     threads.start(function () {
         var tempList = parseSkipStages(cfg.tempSkippedStagesText);
-        var idx = dialogs.select('七步杀设置 (V1.1.0 · 全580关)', [
+        var idx = dialogs.select('七步杀设置 (V1.1.0 · 全585关)', [
             '运行模式：' + (cfg.startFromOne ? ('从第' + cfg.startStageNo + '关开始顺序跑（含已通关测试）') : '仅自动刷未通关（默认）'),
             '死关跳过列表：' + (cfg.skipStagesText || '无'),
             '失败暂时跳过关卡（' + tempList.length + '/7关，满7停）：' + (tempList.length ? tempList.join(',') : '空') + '（清理/编辑）',
@@ -269,10 +269,10 @@ function showSettingsDialog() {
                 refreshStatus();
                 toast('已切换：从第 1 关开始顺序跑（含已通关）');
             } else if (rm === 2) {
-                var sn = dialogs.rawInput('输入顺序测试起始关号 (1~580)', String(cfg.startStageNo));
+                var sn = dialogs.rawInput('输入顺序测试起始关号 (1~585)', String(cfg.startStageNo));
                 if (sn !== null && !isNaN(parseInt(sn, 10))) {
                     cfg.startFromOne = true;
-                    cfg.startStageNo = Math.max(1, Math.min(580, parseInt(sn, 10)));
+                    cfg.startStageNo = Math.max(1, Math.min(585, parseInt(sn, 10)));
                     saveCfg();
                     refreshStatus();
                     toast('已切换：从第 ' + cfg.startStageNo + ' 关开始顺序跑');
@@ -347,9 +347,9 @@ function showSettingsDialog() {
                 toast('已切换屏幕适配：' + labels[mIdx].split('（')[0]);
             }
         } else if (idx === 9) {
-            var sno = dialogs.rawInput('输入要单关调试的关号 (1~580，需已进入该关战斗)', '33');
+            var sno = dialogs.rawInput('输入要单关调试的关号 (1~585，需已进入该关战斗)', '33');
             if (sno !== null && !isNaN(parseInt(sno, 10))) {
-                var n = Math.max(1, Math.min(580, parseInt(sno, 10)));
+                var n = Math.max(1, Math.min(585, parseInt(sno, 10)));
                 openFloatController();
                 startSingleStage(n);
             }

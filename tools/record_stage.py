@@ -255,12 +255,10 @@ def main():
 
             if ev_code == "ABS_MT_POSITION_X":
                 cur_x = int(ev_val, 16)
-                if down and down_pos is None and cur_y is not None:
-                    down_pos = raw_to_screen(cur_x, cur_y, axis, w, h, pw, ph, rot)
             elif ev_code == "ABS_MT_POSITION_Y":
                 cur_y = int(ev_val, 16)
-                if down and down_pos is None and cur_x is not None:
-                    down_pos = raw_to_screen(cur_x, cur_y, axis, w, h, pw, ph, rot)
+            elif ev_code == "SYN_REPORT" and down and down_pos is None and cur_x is not None and cur_y is not None:
+                down_pos = raw_to_screen(cur_x, cur_y, axis, w, h, pw, ph, rot)
             elif ev_code == "ABS_MT_TRACKING_ID":
                 val_i = int(ev_val, 16)
                 if val_i == 0xFFFFFFFF:
@@ -275,6 +273,8 @@ def main():
                     down = True
                     down_time = time.time()
                     down_pos = None
+                    cur_x = None
+                    cur_y = None
                     down_frame, _ = fb.snapshot()
             elif ev_code == "BTN_TOUCH" and ev_val == "UP":
                 if down and cur_x is not None and cur_y is not None:
@@ -322,6 +322,8 @@ def main():
                 down = False
                 down_pos = None
                 down_frame = None
+                cur_x = None
+                cur_y = None
     finally:
         fb.stop()
         try:

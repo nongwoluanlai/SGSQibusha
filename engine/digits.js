@@ -147,7 +147,7 @@ function recognizeDigitsInBox(frame, normRegion, dataDir, anchorMode) {
 
     if (!out.length) return null;
     var num = parseInt(out, 10);
-    if (isNaN(num) || num < 1 || num > 580) return null;
+    if (isNaN(num) || num < 1 || num > 585) return null;
     return { stage: num, text: out, confidence: Math.round(minConfidence * 100) / 100 };
 }
 
